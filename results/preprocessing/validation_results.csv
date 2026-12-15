@@ -1,0 +1,7 @@
+Dataset,Invalid Emails,Invalid Phones,Duplicate Emails,Duplicate Phones,Duplicate Pairs
+n1000_sirketA,0,0,0,0,0
+n1000_sirketB,0,0,0,0,0
+n10000_sirketA,0,0,0,0,0
+n10000_sirketB,0,0,0,0,0
+n100000_sirketA,0,0,0,0,0
+n100000_sirketB,0,0,0,0,0

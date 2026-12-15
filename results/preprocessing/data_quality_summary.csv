@@ -1,0 +1,7 @@
+Dataset,Rows,Columns,Missing Values,Empty Strings,Duplicate Rows,Memory (MB)
+n1000_sirketA,1000,12,0,0,0,0.8
+n1000_sirketB,1000,12,0,0,0,0.81
+n10000_sirketA,10000,12,0,0,0,8.01
+n10000_sirketB,10000,12,0,0,0,8.12
+n100000_sirketA,100000,12,0,0,0,80.11
+n100000_sirketB,100000,12,0,0,0,81.28

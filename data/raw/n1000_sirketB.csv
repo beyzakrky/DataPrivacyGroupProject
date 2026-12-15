@@ -1,0 +1,1001 @@
+﻿musteri_id,ad,soyad,email,telefon,sehir,dogum_yili,cinsiyet,kayit_tarihi,toplam_harcama_tl,favori_kategori,tercih_kanal
+B0000001,Burak,Korkmaz,burak.korkmaz630@gmail.com,+905445446124,Samsun,1987,E,2020-03-15,910.22,Elektronik,Web
+B0000002,Furkan,Yıldırım,furkan.yildirim1275@hotmail.com,+905333968950,Kayseri,1972,E,2023-06-23,773.85,Kozmetik,Web
+B0000003,Ebru,Kılıç, ebru.kilic1271@icloud.com ,05010493154,Konya,1977,K,2025-01-30,3506.21,Ev Yaşam,Mobil Uygulama
+B0000004,Cem,Özkan,cem.ozkan143@yandex.com,+905305024508,İstanbul,1989,E,2021-05-03,297.96,Ev Yaşam,Mobil Uygulama
+B0000005,Volkan,Polat,volkan.polat1117@yandex.com,+905418963265,Ankara,1955,E,2016-04-02,334.86,Kozmetik,Web
+B0000006,Ayşe,Tekin,ayse.tekin583@yahoo.com,+905395930668,Ankara,1962,K,2016-09-28,4843.34,Spor,Mağaza
+B0000007,Emine,Kaya,emine.kaya86@outlook.com,+905425141065,Antalya,1956,K,2023-05-01,2930.09,Ev Yaşam,Web
+B0000008,Eren,Öztürk,eren.ozturk1092@icloud.com,+905307353807,Adana,1969,E,2020-03-13,1449.59,Kitap,Mobil Uygulama
+B0000009,Ebru,Kara,ebru.kara859@yandex.com,05360621288,Ankara,1964,K,2021-06-17,270.49,Elektronik,Mağaza
+B0000010,Selin,Şahin,selin.sahin605@icloud.com,+905453910091,İstanbul,1986,K,2020-06-19,719.24,Elektronik,Web
+B0000011,Eren,Doğan,eren.dogan264@hotmail.com,05521917303,İstanbul,1966,E,2021-09-11,2687.52,Elektronik,Web
+B0000012,Seda,Yıldız,seda.yildiz838@icloud.com,+905394154681,Antalya,1994,K,2016-06-29,6353.05,Ev Yaşam,Web
+B0000013,Fatma,Yıldırım,fatma.yildirim289@gmail.com,+905306465137,Antalya,1955,K,2019-10-20,613.78,Kitap,Mağaza
+B0000014,Fatma,Demir,fatma.demir764@yahoo.com,5390642625,Samsun,1977,K,2025-01-18,418.22,Spor,Mağaza
+B0000015,Burak,Eren,burak.eren482@outlook.com,0 (530) 303 10 13,İstanbul,1999,E,2019-06-17,153.15,Spor,Mağaza
+B0000016,Dilara,Arslan,dilara.arslan1402@gmail.com,+905422909326,Bursa,1984,K,2025-12-04,823.26,Elektronik,Mobil Uygulama
+B0000017,Gizem,Yıldırım,gizem.yildirim1546@gmail.com,+905467167702,İzmir,2005,K,2021-12-25,569.24,Ev Yaşam,Web
+B0000018,Burak,Aydın,burak.aydin244@yandex.com,5059035526,İstanbul,1994,E,2022-12-03,641.87,Spor,Web
+B0000019,Merve,Polat,MERVE.POLAT1274@YANDEX.COM,+905449204896,Trabzon,1970,K,2024-09-29,3324.4,Spor,Mobil Uygulama
+B0000020,Nur,Aydın,nur.aydin59@outlook.com,+905525387254,İstanbul,1984,K,2019-01-22,2536.81,Spor,Web
+B0000021,Hatice,Aslan,HATICE.ASLAN622@YANDEX.COM,+905539513138,İzmir,1969,K,2019-11-09,908.52,Kitap,Mobil Uygulama
+B0000022,Hüseyin,Kılıç,HUSEYIN.KILIC298@YAHOO.COM,5522168917,İstanbul,1980,E,2021-06-09,2713.81,Kozmetik,Mağaza
+B0000023,Esra,Türk,esra.turk792@yahoo.com,+905538770488,Bursa,1970,K,2025-10-07,2578.57,Elektronik,Web
+B0000024,Esra,Acar,esra.acar827@yahoo.com,05429136373,Ankara,1996,K,2024-12-12,2868.92,Kozmetik,Mobil Uygulama
+B0000025,Berk,Tekin,berk.tekin1554@outlook.com,+905390651523,Mersin,1986,E,2024-11-25,428.37,Kitap,Mağaza
+B0000026,Burak,Güneş,BURAK.GUNES968@OUTLOOK.COM,+905535967433,İstanbul,1973,E,2021-12-11,2425.8,Spor,Web
+B0000027,Hatice,Şimşek,hatice.simsek875@outlook.com,+905432818383,Bursa,1982,K,2016-02-17,2387.61,Kitap,Mobil Uygulama
+B0000028,Murat,Çetin, murat.cetin561@outlook.com ,+905515968674,İzmir,1957,E,2025-11-26,1323.23,Kitap,Mağaza
+B0000029,Mustafa,Kurt,mustafa.kurt1292@yahoo.com,+905460150235,Adana,1987,E,2024-10-10,1687.3,Ev Yaşam,Mağaza
+B0000030,Dilara,Kılıç,dilara.kilic1409@hotmail.com,05305492661,İstanbul,1995,K,2019-08-30,9441.19,Spor,Mobil Uygulama
+B0000031,Furkan,Şahin,furkan.sahin698@yahoo.com,+905353928166,Konya,1958,E,2024-06-21,137.82,Elektronik,Web
+B0000032,Hüseyin,Acar,huseyin.acar1599@icloud.com,0 (530) 814 50 65,Samsun,1970,E,2020-06-11,3394.88,Spor,Mobil Uygulama
+B0000033,Yasemin,Öztürk,yasemin.ozturk161@outlook.com,0 (530) 273 53 28,Ankara,1986,K,2017-11-04,194.18,Spor,Mağaza
+B0000034,Dilara,Koç,dilara.koc1218@yahoo.com,+905394975557,İzmir,1962,K,2023-11-15,3342.69,Ev Yaşam,Mobil Uygulama
+B0000035,Ahmet,Şimşek,ahmet.simsek863@yahoo.com,+905384765530,Bursa,2003,E,2021-05-04,3361.0,Kitap,Web
+B0000036,Zeynep,Acar,zeynep.acar555@hotmail.com,05463123326,Gaziantep,1979,K,2018-11-05,430.93,Kitap,Mobil Uygulama
+B0000037,Esra,Kılıç,esra.kilic1093@gmail.com,05444342032,Bursa,1974,K,2022-04-09,2410.01,Kitap,Mobil Uygulama
+B0000038,Berk,Koç,berk.koc642@yahoo.com,+905310764962,Kayseri,1997,E,2023-08-10,1469.66,Kozmetik,Mağaza
+B0000039,Elif,Kılıç,elif.kilic138@hotmail.com,+905451381282,Gaziantep,1994,K,2023-07-16,675.1,Elektronik,Mobil Uygulama
+B0000040,Barış,Güneş,baris.gunes187@hotmail.com,+905427717091,İzmir,1966,E,2017-09-23,1751.6,Kozmetik,Mağaza
+B0000041,Merve,Çetin,merve.cetin154@outlook.com,+905316053380,İstanbul,2001,K,2021-02-13,532.13,Kozmetik,Mağaza
+B0000042,Ayşe,Şahin,ayse.sahin213@hotmail.com,05435242048,Ankara,1989,K,2024-01-20,783.4,Elektronik,Mağaza
+B0000043,Derya,Çetin,derya.cetin1284@yahoo.com,+905300648892,Samsun,1978,K,2019-02-19,576.26,Elektronik,Mobil Uygulama
+B0000044,Tolga,Aksoy,tolga.aksoy1502@gmail.com,05327797651,Bursa,2001,E,2021-10-20,1621.87,Kitap,Mağaza
+B0000045,Fatma,Polat, fatma.polat1392@hotmail.com ,5300830474,İstanbul,1980,K,2017-07-26,2655.74,Elektronik,Mobil Uygulama
+B0000046,Yasemin,Özdemir,YASEMIN.OZDEMIR279@YAHOO.COM,+905382206051,Antalya,1964,K,2023-05-02,1210.33,Ev Yaşam,Mobil Uygulama
+B0000047,Aslı,Şimşek,asli.simsek457@gmail.com,+905334622556,Ankara,1971,K,2021-09-08,1331.8,Kozmetik,Mobil Uygulama
+B0000048,Sibel,Öztürk,sibel.ozturk749@hotmail.com,+905066964611,Konya,1962,K,2021-05-30,376.8,Kozmetik,Mobil Uygulama
+B0000049,Merve,Doğan,merve.dogan1632@icloud.com,+905015190329,Trabzon,1956,K,2021-01-17,1116.18,Elektronik,Mobil Uygulama
+B0000050,Selin,Aslan,selin.aslan44@outlook.com,5312827508,Diyarbakır,1975,K,2023-11-11,784.0,Ev Yaşam,Web
+B0000051,Ali,Erdoğan,ali.erdogan145@outlook.com,5319914561,Bursa,1977,E,2022-11-28,827.68,Kitap,Mobil Uygulama
+B0000052,Kemal,Bulut,kemal.bulut1428@yahoo.com,+905449914142,İstanbul,2004,E,2021-02-09,605.98,Kozmetik,Mobil Uygulama
+B0000053,Melike,Polat,melike.polat958@outlook.com,05447386545,Trabzon,1976,K,2024-01-24,2256.71,Spor,Mobil Uygulama
+B0000054,Merve,Yılmaz,merve.yilmaz865@yandex.com,+905330399777,İzmir,1957,K,2025-02-07,1794.27,Spor,Mağaza
+B0000055,Elif,Özkan,ELIF.OZKAN849@HOTMAIL.COM,+905521353405,Mersin,2003,K,2016-01-11,389.33,Ev Yaşam,Mobil Uygulama
+B0000056,Serkan,Demir,serkan.demir250@outlook.com,+905415640237,İstanbul,1983,E,2018-06-03,602.92,Ev Yaşam,Web
+B0000057,Seda,Yıldız,seda.yildiz839@outlook.com,05466739639,İstanbul,1966,K,2024-03-04,710.24,Kitap,Mağaza
+B0000058,İbrahim,Arslan,ibrahim.arslan663@yahoo.com,5019557992,İstanbul,1955,E,2020-02-07,1877.48,Kozmetik,Web
+B0000059,Pınar,Kaya,pinar.kaya489@icloud.com,5384524718,Adana,1989,K,2018-05-05,1397.11,Spor,Mobil Uygulama
+B0000060,Cem,Korkmaz,cem.korkmaz1149@outlook.com,+905314587991,İstanbul,1957,E,2016-06-25,1177.7,Kozmetik,Mobil Uygulama
+B0000061,Murat,Şahin,murat.sahin73@hotmail.com,+905321641341,İstanbul,1986,E,2018-09-29,10125.84,Kitap,Web
+B0000062,Enes,Polat,enes.polat140@hotmail.com,+905524315179,Gaziantep,1974,E,2025-10-05,708.27,Spor,Web
+B0000063,Seda,Türk,seda.turk1017@gmail.com,+905430789882,Trabzon,1977,K,2022-01-29,728.04,Kozmetik,Mobil Uygulama
+B0000064,Eren,Koç,EREN.KOC1051@OUTLOOK.COM,+905310119737,Konya,1988,E,2021-03-07,782.81,Kitap,Mağaza
+B0000065,Oğuz,Korkmaz,oguz.korkmaz123@yahoo.com,+905075477447,İzmir,1973,E,2016-08-13,716.72,Spor,Mağaza
+B0000066,Burcu,Eren,burcu.eren758@yahoo.com,5435363550,İstanbul,1957,K,2024-01-03,879.25,Elektronik,Mobil Uygulama
+B0000067,Melike,Çelik,melike.celik1035@hotmail.com,0 (559) 905 22 50,İstanbul,1960,K,2023-11-16,1378.58,Elektronik,Mobil Uygulama
+B0000068,Zeynep,Yılmaz,zeynep.yilmaz36@outlook.com,+905313056111,Ankara,1973,K,2017-02-03,2065.58,Spor,Mobil Uygulama
+B0000069,Mehmet,Doğan, mehmet.dogan345@yahoo.com ,05529475847,İzmir,1982,E,2023-08-28,730.36,Kozmetik,Mağaza
+B0000070,Hüseyin,Tekin,huseyin.tekin1642@gmail.com,5326816734,İstanbul,1962,E,2021-02-08,2507.5,Elektronik,Mobil Uygulama
+B0000071,Esra,Tekin,esra.tekin1027@yandex.com,+905067180212,Diyarbakır,1970,K,2021-01-31,393.14,Ev Yaşam,Mağaza
+B0000072,Gizem,Koç,gizem.koc1123@gmail.com,5537632878,İzmir,1958,K,2023-05-02,1240.29,Ev Yaşam,Web
+B0000073,Emine,Acar,emine.acar1374@icloud.com,+905071867837,Eskişehir,2004,K,2020-04-02,1149.8,Spor,Mobil Uygulama
+B0000074,Derya,Özdemir,derya.ozdemir1079@outlook.com,+905057547459,Gaziantep,1983,K,2019-05-26,111.06,Spor,Mobil Uygulama
+B0000075,Merve,Kılıç,merve.kilic1021@outlook.com,+905332898462,Ankara,1991,K,2023-07-18,2932.5,Kozmetik,Mağaza
+B0000076,Tuğba,Korkmaz,tugba.korkmaz462@hotmail.com,+905070003037,Ankara,1970,K,2016-03-31,153.53,Kitap,Mobil Uygulama
+B0000077,Fatma,Şimşek,FATMA.SIMSEK1654@GMAIL.COM,5358660311,İstanbul,1991,K,2021-03-30,494.59,Kitap,Mağaza
+B0000078,Derya,Aydın,derya.aydin772@hotmail.com,05438132806,İstanbul,1995,K,2019-05-05,390.69,Ev Yaşam,Web
+B0000079,Emine,Kara,emine.kara1643@hotmail.com,05381471359,Mersin,1991,K,2019-01-18,712.32,Kozmetik,Mağaza
+B0000080,Serkan,Şahin,serkan.sahin1592@yandex.com,5353417297,İstanbul,1982,E,2021-10-13,479.79,Kozmetik,Web
+B0000081,Merve,Polat,merve.polat435@hotmail.com,05424310387,Ankara,1965,K,2023-06-20,840.32,Kozmetik,Web
+B0000082,Hasan,Eren,hasan.eren617@gmail.com,+905305615759,İstanbul,1973,E,2023-11-28,1434.69,Elektronik,Mobil Uygulama
+B0000083,Eren,Korkmaz,eren.korkmaz536@outlook.com,05467045172,Eskişehir,2003,E,2021-11-15,270.75,Spor,Mobil Uygulama
+B0000084,Volkan,Doğan,volkan.dogan446@outlook.com,05459620501,Kayseri,1988,E,2022-12-11,748.94,Elektronik,Mağaza
+B0000085,Ayşe,Erdoğan,ayse.erdogan1110@icloud.com,5537697782,Trabzon,2003,K,2020-01-22,3816.3,Elektronik,Web
+B0000086,Can,Aksoy,can.aksoy1005@hotmail.com,+905387170575,Bursa,1966,E,2023-07-09,188.24,Kozmetik,Mobil Uygulama
+B0000087,Merve,Eren,merve.eren1664@icloud.com,+905448488795,Adana,2000,K,2018-11-10,310.81,Elektronik,Web
+B0000088,Derya,Koç,derya.koc278@gmail.com,+905516561811,Konya,1960,K,2025-05-21,994.14,Ev Yaşam,Mağaza
+B0000089,Hüseyin,Doğan,huseyin.dogan1200@gmail.com,+905318135940,İstanbul,1976,E,2023-05-08,3787.76,Elektronik,Mobil Uygulama
+B0000090,Gizem,Bulut,gizem.bulut1685@yahoo.com,+905464400109,Adana,1969,K,2020-12-17,659.58,Kitap,Mobil Uygulama
+B0000091,Büşra,Arslan,busra.arslan493@yandex.com,05438003839,Gaziantep,2000,K,2020-12-24,743.55,Kozmetik,Mobil Uygulama
+B0000092,Ahmet,Koç,ahmet.koc866@hotmail.com,+905552001773,Antalya,1984,E,2023-06-04,2412.96,Spor,Web
+B0000093,Pınar,Aslan,pinar.aslan631@gmail.com,+905532215652,Mersin,1987,K,2018-12-22,674.36,Kitap,Mobil Uygulama
+B0000094,Seda,Güneş,seda.gunes1688@yahoo.com,5529258521,İstanbul,1967,K,2019-09-12,473.2,Kitap,Mobil Uygulama
+B0000095,Ceren,Kaya,ceren.kaya578@outlook.com,0 (538) 985 11 06,Kayseri,1958,K,2021-11-15,194.75,Ev Yaşam,Mağaza
+B0000096,Seda,Özkan,SEDA.OZKAN1553@GMAIL.COM,+905050569834,Ankara,1984,K,2017-12-01,1746.9,Spor,Web
+B0000097,Ayşe,Aydın,ayse.aydin766@gmail.com,05464097112,Eskişehir,1966,K,2022-04-29,1136.4,Kitap,Web
+B0000098,Onur,Bulut, onur.bulut610@yandex.com ,05383181237,Samsun,1990,E,2016-07-20,2238.24,Kitap,Mağaza
+B0000099,Seda,Yıldırım,seda.yildirim184@icloud.com,0 (506) 650 78 28,İzmir,1969,K,2023-01-11,1780.03,Kozmetik,Web
+B0000100,Ceren,Çelik, ceren.celik1049@icloud.com ,05419166695,Adana,2001,K,2016-12-09,508.28,Spor,Mağaza
+B0000101,Merve,Kurt,merve.kurt1186@yahoo.com,05362434674,Bursa,1958,K,2018-09-04,368.08,Ev Yaşam,Mobil Uygulama
+B0000102,İbrahim,Kurt,ibrahim.kurt231@yahoo.com,+905514202465,İstanbul,1983,E,2024-02-16,2304.42,Kozmetik,Web
+B0000103,Eren,Doğan,eren.dogan974@hotmail.com,+905467829330,Mersin,1980,E,2025-12-15,4669.56,Kozmetik,Web
+B0000104,Mehmet,Korkmaz,mehmet.korkmaz1270@outlook.com,+905017232319,İstanbul,1964,E,2025-08-06,429.96,Elektronik,Web
+B0000105,Burcu,Doğan,burcu.dogan702@gmail.com,+905309080149,Gaziantep,1958,K,2025-02-21,591.68,Elektronik,Mağaza
+B0000106,Fatma,Aydın, fatma.aydin869@hotmail.com ,05426436758,Gaziantep,2003,K,2022-06-13,1416.4,Spor,Web
+B0000107,Emine,Eren,emine.eren1556@icloud.com,+905301243342,Denizli,1972,K,2022-02-11,232.54,Kitap,Mağaza
+B0000108,İrem,Aslan,irem.aslan1476@hotmail.com,0 (542) 352 60 06,Eskişehir,1975,K,2022-02-04,1020.27,Kozmetik,Mobil Uygulama
+B0000109,Merve,Aslan,merve.aslan769@yandex.com,5555128077,Bursa,1986,K,2018-05-20,1046.8,Kitap,Web
+B0000110,İrem,Polat,irem.polat534@yahoo.com,+905527211890,İstanbul,1964,K,2022-09-07,544.51,Kozmetik,Mağaza
+B0000111,Zeynep,Demir,zeynep.demir935@icloud.com,+905074654618,Bursa,1991,K,2025-10-16,725.65,Spor,Web
+B0000112,Hatice,Aydın,hatice.aydin190@hotmail.com,5073515676,İzmir,1983,K,2020-05-09,410.94,Ev Yaşam,Web
+B0000113,Ali,Çetin,ali.cetin604@yandex.com,+905554880672,Eskişehir,1984,E,2019-03-28,320.57,Elektronik,Mobil Uygulama
+B0000114,Mehmet,Erdoğan,mehmet.erdogan1371@yandex.com,+905429358309,Trabzon,1960,E,2019-11-10,869.92,Spor,Mağaza
+B0000115,İbrahim,Çelik,ibrahim.celik635@gmail.com,+905549840504,Samsun,1976,E,2022-09-15,452.58,Ev Yaşam,Mağaza
+B0000116,Nur,Kurt,nur.kurt293@outlook.com,05450082750,İzmir,1956,K,2017-05-15,592.75,Elektronik,Web
+B0000117,Selin,Doğan,selin.dogan1328@yahoo.com,+905440449248,Eskişehir,1955,K,2020-10-12,2518.51,Ev Yaşam,Web
+B0000118,Ahmet,Tekin,ahmet.tekin820@yahoo.com,5063031653,Gaziantep,1973,E,2025-12-30,4417.2,Kozmetik,Mobil Uygulama
+B0000119,Eren,Kaya,eren.kaya1594@yahoo.com,+905392011190,Ankara,1966,E,2019-06-23,755.61,Kozmetik,Mağaza
+B0000120,Elif,Güneş, elif.gunes1465@yahoo.com ,+905417478794,Kayseri,1971,K,2022-01-06,3191.65,Elektronik,Web
+B0000121,Berk,Aydın,berk.aydin1647@outlook.com,05019515380,Eskişehir,1958,E,2020-06-10,7193.9,Kozmetik,Web
+B0000122,Seda,Şahin,seda.sahin197@yandex.com,05015109670,Konya,1975,K,2020-11-07,1940.39,Ev Yaşam,Mobil Uygulama
+B0000123,Aslı,Polat,asli.polat892@yahoo.com,+905328498624,İzmir,1975,K,2025-09-21,430.18,Spor,Web
+B0000124,Gizem,Kaya,gizem.kaya1300@hotmail.com,05546764623,İstanbul,1956,K,2022-04-18,728.39,Spor,Mobil Uygulama
+B0000125,Esra,Kılıç,ESRA.KILIC487@YAHOO.COM,05071311580,Samsun,1986,K,2020-08-23,307.4,Kitap,Mağaza
+B0000126,Mustafa,Çetin,mustafa.cetin671@icloud.com,+905307004181,İstanbul,1978,E,2021-10-18,732.9,Elektronik,Mobil Uygulama
+B0000127,Gizem,Arslan,gizem.arslan1437@hotmail.com,5414786460,Mersin,1985,K,2024-11-26,5254.53,Spor,Mağaza
+B0000128,Büşra,Şahin,busra.sahin378@outlook.com,+905545568937,Trabzon,2000,K,2019-01-30,1162.28,Spor,Mobil Uygulama
+B0000129,Mustafa,Bulut,mustafa.bulut1588@hotmail.com,+905425347240,İstanbul,2002,E,2024-08-16,2143.74,Kozmetik,Web
+B0000130,Fatma,Kurt,fatma.kurt831@yandex.com,05597295065,İzmir,1990,K,2021-10-11,3001.33,Ev Yaşam,Mobil Uygulama
+B0000131,Berk,Kara,berk.kara780@yahoo.com,+905398756714,İstanbul,1973,E,2018-03-11,160.86,Spor,Web
+B0000132,Tolga,Şimşek,tolga.simsek280@outlook.com,05351218303,Konya,2006,E,2016-11-08,602.9,Ev Yaşam,Mağaza
+B0000133,Zeynep,Aydın, zeynep.aydin1582@yahoo.com ,+905536045123,İstanbul,1988,K,2018-05-19,387.71,Spor,Mobil Uygulama
+B0000134,İbrahim,Özkan, ibrahim.ozkan1427@hotmail.com ,+905441537155,İzmir,2000,E,2019-03-09,3381.91,Kitap,Mobil Uygulama
+B0000135,Hasan,Kurt,hasan.kurt840@yahoo.com,+905075397468,Adana,1975,E,2023-02-09,4227.67,Elektronik,Mobil Uygulama
+B0000136,Merve,Özdemir,merve.ozdemir747@yandex.com,+905058908065,Samsun,2000,K,2025-05-17,167.13,Kitap,Web
+B0000137,Onur,Şahin, onur.sahin1483@hotmail.com ,05363243407,Diyarbakır,1959,E,2019-05-22,4883.95,Kozmetik,Mobil Uygulama
+B0000138,Cem,Polat,cem.polat1102@icloud.com,5448366835,İzmir,1967,E,2024-03-12,3312.07,Kitap,Mobil Uygulama
+B0000139,Melike,Tekin,melike.tekin1278@icloud.com,5354335847,Antalya,1989,K,2025-10-21,4464.39,Ev Yaşam,Mağaza
+B0000140,Gizem,Kılıç,gizem.kilic505@outlook.com,05076716227,Antalya,1985,K,2022-01-01,927.18,Kozmetik,Mağaza
+B0000141,İrem,Kurt,irem.kurt1034@gmail.com,+905557279837,İzmir,1976,K,2020-01-28,219.53,Spor,Web
+B0000142,Nur,Tekin,nur.tekin29@gmail.com,05070197270,Antalya,1968,K,2025-11-18,900.3,Elektronik,Mobil Uygulama
+B0000143,Büşra,Aksoy,busra.aksoy315@yandex.com,+905461437684,Eskişehir,1987,K,2022-06-20,888.33,Kitap,Mağaza
+B0000144,Volkan,Erdoğan,volkan.erdogan1196@outlook.com,05382788231,Denizli,1968,E,2020-04-03,321.71,Ev Yaşam,Mobil Uygulama
+B0000145,Pınar,Güneş,pinar.gunes1043@hotmail.com,+905591600132,İstanbul,1974,K,2025-05-16,2009.91,Spor,Web
+B0000146,Berk,Şahin,BERK.SAHIN694@YAHOO.COM,5078167136,İstanbul,1976,E,2017-09-23,544.8,Kitap,Web
+B0000147,Mustafa,Güneş,mustafa.gunes1197@yahoo.com,05520302905,Kayseri,1999,E,2022-05-27,2330.64,Kitap,Mobil Uygulama
+B0000148,İrem,Korkmaz,irem.korkmaz1108@outlook.com,5333887695,Antalya,1977,K,2024-07-03,3640.82,Kozmetik,Web
+B0000149,Cem,Polat,cem.polat1122@hotmail.com,5399070632,İstanbul,1981,E,2024-02-09,150.72,Elektronik,Mağaza
+B0000150,Yasemin,Koç,yasemin.koc1391@outlook.com,+905072248312,Bursa,1958,K,2024-06-16,2487.44,Kitap,Web
+B0000151,Seda,Yıldız,seda.yildiz548@outlook.com,+905415106083,Ankara,1956,K,2020-11-14,332.1,Ev Yaşam,Web
+B0000152,Derya,Demir,derya.demir828@outlook.com,+905598869621,Antalya,1964,K,2018-06-11,1758.24,Elektronik,Mobil Uygulama
+B0000153,Seda,Polat,seda.polat1396@outlook.com,+905320853918,Eskişehir,1986,K,2023-11-23,573.88,Spor,Mağaza
+B0000154,Tolga,Demir,tolga.demir995@outlook.com,+905300248465,Trabzon,1960,E,2019-09-06,1727.94,Kitap,Web
+B0000155,Mustafa,Aydın,mustafa.aydin855@hotmail.com,+905412212856,Trabzon,1976,E,2025-09-02,887.96,Kozmetik,Mağaza
+B0000156,Cem,Özkan,cem.ozkan203@gmail.com,+905442394830,Antalya,1993,E,2023-02-01,5572.29,Spor,Web
+B0000157,Emre,Yılmaz,emre.yilmaz1457@outlook.com,0 (531) 491 18 04,Konya,1958,E,2016-06-11,855.79,Kozmetik,Mobil Uygulama
+B0000158,Yasemin,Aslan,yasemin.aslan330@gmail.com,05397153315,Samsun,1992,K,2017-08-14,199.16,Elektronik,Mağaza
+B0000159,Seda,Korkmaz, seda.korkmaz426@icloud.com ,05322802271,İzmir,1982,K,2019-05-29,840.46,Elektronik,Mağaza
+B0000160,Ceren,Yıldırım,ceren.yildirim13@gmail.com,+905443359388,İstanbul,1976,K,2024-07-01,536.44,Ev Yaşam,Mağaza
+B0000161,Barış,Yıldız,baris.yildiz375@yahoo.com,+905307904079,İstanbul,1988,E,2021-11-28,789.2,Kitap,Mobil Uygulama
+B0000162,Elif,Kılıç,elif.kilic391@yandex.com,+905536827335,İstanbul,1977,K,2023-01-28,483.3,Kitap,Mağaza
+B0000163,Mehmet,Çelik,mehmet.celik78@icloud.com,+905539994761,Kayseri,1996,E,2022-01-27,209.29,Kozmetik,Mobil Uygulama
+B0000164,Derya,Türk,derya.turk355@gmail.com,5324842334,Antalya,1967,K,2024-08-03,2187.4,Kitap,Web
+B0000165,Mustafa,Polat,mustafa.polat987@icloud.com,05307133508,İstanbul,1967,E,2020-10-19,3639.12,Elektronik,Mağaza
+B0000166,Pınar,Özkan,pinar.ozkan219@yahoo.com,+905439314179,Denizli,1969,K,2020-07-30,5856.46,Spor,Mağaza
+B0000167,Mehmet,Özkan,mehmet.ozkan323@outlook.com,+905057686099,İstanbul,1963,E,2019-10-07,967.0,Kozmetik,Web
+B0000168,Emre,Korkmaz,emre.korkmaz101@hotmail.com,+905076836444,İzmir,2005,E,2025-11-22,193.49,Ev Yaşam,Mobil Uygulama
+B0000169,Selin,Eren,selin.eren1053@icloud.com,+905435586067,Denizli,1976,K,2018-05-10,440.16,Spor,Mağaza
+B0000170,İrem,Polat,irem.polat450@hotmail.com,5366529514,Eskişehir,1960,K,2023-03-04,656.79,Ev Yaşam,Mağaza
+B0000171,Serkan,Şahin,serkan.sahin600@hotmail.com,5059358528,Kayseri,2006,E,2023-12-17,2553.68,Kozmetik,Web
+B0000172,Zeynep,Kara,zeynep.kara1420@icloud.com,5591701961,İstanbul,1964,K,2021-01-30,1210.63,Elektronik,Web
+B0000173,Onur,Özkan,onur.ozkan332@hotmail.com,+905529509184,Ankara,1997,E,2024-04-06,2207.94,Kozmetik,Mağaza
+B0000174,Esra,Şahin,esra.sahin1587@icloud.com,05468996040,Ankara,1993,K,2025-12-16,1051.95,Ev Yaşam,Mağaza
+B0000175,Hatice,Koç,hatice.koc1181@gmail.com,05414742221,İstanbul,1958,K,2019-06-06,1495.09,Elektronik,Mobil Uygulama
+B0000176,Yusuf,Aslan,yusuf.aslan1254@icloud.com,0 (533) 784 53 57,İstanbul,1995,E,2023-11-03,993.51,Spor,Mobil Uygulama
+B0000177,Hatice,Yıldız,hatice.yildiz692@yahoo.com,+905323577288,İstanbul,1968,K,2018-10-08,1028.12,Kozmetik,Mobil Uygulama
+B0000178,Can,Yıldız, can.yildiz942@yandex.com ,05365539181,İstanbul,1979,E,2017-09-25,394.17,Ev Yaşam,Mobil Uygulama
+B0000179,Volkan,Güneş,volkan.gunes570@yandex.com,05016592864,Eskişehir,1959,E,2019-12-16,2749.69,Elektronik,Mobil Uygulama
+B0000180,Selin,Özdemir,selin.ozdemir1044@yandex.com,+905413039279,Bursa,1981,K,2022-05-11,1128.32,Elektronik,Mağaza
+B0000181,Burcu,Güneş,burcu.gunes697@icloud.com,5355891810,Antalya,1970,K,2023-11-12,355.12,Spor,Mobil Uygulama
+B0000182,Selin,Yılmaz,selin.yilmaz1620@icloud.com,05358946859,Konya,1964,K,2016-11-19,8265.53,Spor,Web
+B0000183,Emine,Şimşek,emine.simsek950@gmail.com,+905467300720,Konya,1972,K,2022-02-28,525.68,Spor,Web
+B0000184,Gizem,Türk,gizem.turk1651@outlook.com,+905512883376,İstanbul,1972,K,2017-09-17,1405.4,Spor,Mağaza
+B0000185,Serkan,Demir,SERKAN.DEMIR112@GMAIL.COM,05050891869,Konya,1960,E,2017-09-25,1742.45,Kozmetik,Web
+B0000186,Emre,Aslan,emre.aslan736@yandex.com,5356363428,Mersin,1956,E,2017-03-20,4216.71,Ev Yaşam,Web
+B0000187,Emine,Öztürk, emine.ozturk88@icloud.com ,0 (539) 293 01 98,Ankara,1965,K,2019-07-15,1769.98,Ev Yaşam,Web
+B0000188,Sibel,Kurt,sibel.kurt1518@icloud.com,05079234088,Kayseri,1959,K,2019-06-21,2423.14,Kitap,Mobil Uygulama
+B0000189,Onur,Doğan, onur.dogan53@yahoo.com ,05534458821,İstanbul,1986,E,2025-07-28,774.64,Spor,Web
+B0000190,Burak,Erdoğan,burak.erdogan1217@yahoo.com,+905557764613,Adana,1961,E,2021-10-30,352.34,Elektronik,Mağaza
+B0000191,Ali,Aksoy,ali.aksoy234@outlook.com,+905535988172,Bursa,2004,E,2020-06-17,1026.67,Spor,Mağaza
+B0000192,Tuğba,Bulut, tugba.bulut162@yandex.com ,+905556920474,Konya,2004,K,2022-08-16,411.67,Elektronik,Web
+B0000193,Burcu,Çetin,burcu.cetin1513@gmail.com,+905396263933,İstanbul,1972,K,2020-06-05,1289.24,Elektronik,Mobil Uygulama
+B0000194,Derya,Koç, derya.koc361@outlook.com ,0 (533) 376 41 74,Ankara,1963,K,2023-06-18,1472.83,Spor,Mobil Uygulama
+B0000195,Aslı,Erdoğan,asli.erdogan56@yandex.com,+905335402029,Adana,1959,K,2022-08-29,3125.16,Kozmetik,Mobil Uygulama
+B0000196,Derya,Yılmaz,derya.yilmaz372@hotmail.com,+905385637647,İstanbul,1960,K,2024-02-26,1236.18,Kitap,Web
+B0000197,Kaan,Aksoy,kaan.aksoy532@gmail.com,0 (554) 641 47 71,Konya,2002,E,2023-08-02,959.39,Elektronik,Mobil Uygulama
+B0000198,Kemal,Çelik,kemal.celik283@hotmail.com,0 (501) 271 27 31,İstanbul,2000,E,2020-09-06,1109.72,Ev Yaşam,Mağaza
+B0000199,Aslı,Erdoğan,asli.erdogan952@gmail.com,0 (539) 411 10 06,Ankara,1969,K,2023-06-22,218.75,Kozmetik,Mobil Uygulama
+B0000200,Aslı,Koç,asli.koc1126@gmail.com,+905447140495,Konya,1973,K,2024-03-05,1589.83,Spor,Web
+B0000201,Ali,Korkmaz,ali.korkmaz1167@outlook.com,5468710210,Bursa,1975,E,2022-10-03,1754.28,Kozmetik,Mağaza
+B0000202,Merve,Türk,merve.turk1251@icloud.com,05418196324,Antalya,1974,K,2019-07-06,6152.19,Ev Yaşam,Mağaza
+B0000203,Selin,Aksoy,SELIN.AKSOY1431@HOTMAIL.COM,+905435726726,Konya,1968,K,2025-01-07,459.16,Kozmetik,Mobil Uygulama
+B0000204,Derya,Koç,derya.koc1010@yandex.com,+905016025085,Samsun,1967,K,2018-08-27,742.92,Spor,Web
+B0000205,Nur,Polat,nur.polat312@hotmail.com,+905447526978,Denizli,1986,K,2018-03-08,81.0,Elektronik,Mağaza
+B0000206,Cem,Öztürk,cem.ozturk528@yahoo.com,0 (551) 745 41 26,Adana,1994,E,2022-04-22,100.11,Spor,Web
+B0000207,Ebru,Arslan,EBRU.ARSLAN601@YAHOO.COM,5011984244,Ankara,1970,K,2017-02-08,4079.53,Elektronik,Mağaza
+B0000208,Volkan,Koç,volkan.koc1550@gmail.com,+905532845441,Ankara,2006,E,2021-05-04,805.83,Elektronik,Web
+B0000209,Eren,Kurt,eren.kurt1198@gmail.com,05329539345,İstanbul,1956,E,2018-08-27,1397.12,Ev Yaşam,Web
+B0000210,Ayşe,Erdoğan,ayse.erdogan384@gmail.com,0 (552) 402 98 95,Bursa,1977,K,2025-02-15,459.76,Kozmetik,Mağaza
+B0000211,Oğuz,Kaya,oguz.kaya503@gmail.com,+905434386163,Adana,1998,E,2024-06-09,327.24,Spor,Mağaza
+B0000212,Sibel,Kurt,sibel.kurt1104@gmail.com,+905013831235,İstanbul,1980,K,2023-04-05,493.15,Elektronik,Mağaza
+B0000213,Ebru,Eren,ebru.eren307@yandex.com,+905384626997,İstanbul,1986,K,2019-09-13,2170.7,Kitap,Web
+B0000214,Volkan,Türk,VOLKAN.TURK1248@GMAIL.COM,+905074072931,Konya,1984,E,2017-01-23,2833.47,Kozmetik,Mağaza
+B0000215,Ahmet,Yılmaz,ahmet.yilmaz1301@icloud.com,+905304171893,Samsun,2004,E,2023-04-19,2326.29,Elektronik,Mağaza
+B0000216,Berk,Yıldız,BERK.YILDIZ824@HOTMAIL.COM,+905332113555,İzmir,1979,E,2022-03-25,54.54,Kitap,Mağaza
+B0000217,Tuğba,Öztürk,tugba.ozturk1304@hotmail.com,+905311578635,Bursa,1992,K,2020-07-04,768.98,Ev Yaşam,Web
+B0000218,Fatma,Güneş,fatma.gunes475@icloud.com,+905540722044,Konya,1992,K,2016-01-30,1608.31,Kozmetik,Mağaza
+B0000219,İrem,Aksoy,irem.aksoy653@icloud.com,5316401604,Ankara,1975,K,2023-07-23,330.87,Spor,Mağaza
+B0000220,Oğuz,Demir,oguz.demir166@yahoo.com,+905466127847,İstanbul,1979,E,2023-02-07,557.02,Elektronik,Mobil Uygulama
+B0000221,Ali,Erdoğan,ali.erdogan1544@outlook.com,05466857284,Adana,1958,E,2023-06-25,791.24,Elektronik,Web
+B0000222,Emre,Koç,emre.koc146@hotmail.com,05077742575,Ankara,1985,E,2023-02-23,221.58,Ev Yaşam,Mağaza
+B0000223,Kemal,Şahin,kemal.sahin456@outlook.com,0 (546) 473 28 46,İstanbul,1957,E,2017-10-21,1072.92,Elektronik,Mağaza
+B0000224,Derya,Yıldız,derya.yildiz1680@icloud.com,05314522181,Ankara,1985,K,2022-05-11,706.76,Spor,Web
+B0000225,İrem,Kara,irem.kara712@yahoo.com,+905553207782,İstanbul,1965,K,2025-01-05,952.46,Ev Yaşam,Mağaza
+B0000226,Aslı,Kara,asli.kara793@gmail.com,05538401273,İstanbul,1997,K,2024-01-24,1677.03,Spor,Web
+B0000227,Hasan,Yılmaz,hasan.yilmaz15@yandex.com,+905428499999,İzmir,1958,E,2022-03-17,2992.06,Elektronik,Mağaza
+B0000228,Mustafa,Yıldırım, mustafa.yildirim46@outlook.com ,05456315544,Samsun,1982,E,2022-03-30,443.12,Spor,Mobil Uygulama
+B0000229,İbrahim,Kaya,ibrahim.kaya731@outlook.com,05399171860,Ankara,1958,E,2021-11-30,646.03,Kitap,Mağaza
+B0000230,Enes,Kurt,enes.kurt1364@gmail.com,+905066884748,Adana,1993,E,2017-04-30,400.74,Ev Yaşam,Mobil Uygulama
+B0000231,İrem,Şimşek,irem.simsek891@yahoo.com,0 (555) 940 71 80,Ankara,1998,K,2023-04-09,1656.38,Elektronik,Mobil Uygulama
+B0000232,Barış,Demir,baris.demir1234@icloud.com,+905056266155,Adana,1998,E,2018-09-24,402.43,Kitap,Mağaza
+B0000233,Ayşe,Tekin,AYSE.TEKIN371@HOTMAIL.COM,05524371971,Kayseri,1964,K,2023-04-27,1164.13,Elektronik,Mobil Uygulama
+B0000234,Hüseyin,Eren,huseyin.eren842@gmail.com,05334638635,İstanbul,1978,E,2022-04-20,1280.24,Kozmetik,Mobil Uygulama
+B0000235,Kemal,Bulut,kemal.bulut1370@yahoo.com,+905393678222,İstanbul,1958,E,2024-04-05,440.2,Spor,Mağaza
+B0000236,Serkan,Kara,serkan.kara2@yandex.com,0 (531) 534 33 64,İstanbul,1987,E,2019-08-12,1212.24,Kozmetik,Web
+B0000237,Berk,Arslan,berk.arslan474@yahoo.com,+905514212039,Bursa,1960,E,2020-09-17,1166.31,Kozmetik,Web
+B0000238,Sibel,Doğan,sibel.dogan1347@icloud.com,5055445100,Gaziantep,1978,K,2016-12-01,77.08,Ev Yaşam,Mobil Uygulama
+B0000239,Kaan,Korkmaz,kaan.korkmaz845@yahoo.com,+905316081778,Ankara,2002,E,2025-10-23,263.01,Spor,Mağaza
+B0000240,İrem,Polat,irem.polat1528@outlook.com,5528762388,İzmir,2001,K,2017-09-19,758.33,Spor,Mobil Uygulama
+B0000241,Burak,Türk,burak.turk43@yandex.com,0 (554) 813 18 76,Samsun,1962,E,2020-08-29,504.58,Kitap,Web
+B0000242,Ceren,Aslan,ceren.aslan17@outlook.com,+905335516367,Ankara,1972,K,2020-08-27,653.86,Elektronik,Web
+B0000243,Furkan,Bulut,furkan.bulut1210@icloud.com,+905511706129,İstanbul,1997,E,2016-05-10,483.21,Kozmetik,Mağaza
+B0000244,Barış,Kara,baris.kara581@icloud.com,+905439480726,Ankara,1961,E,2020-08-19,651.59,Elektronik,Mağaza
+B0000245,Ebru,Güneş,ebru.gunes1629@hotmail.com,05369280985,Bursa,1959,K,2020-09-01,531.48,Kitap,Mağaza
+B0000246,Seda,Bulut,seda.bulut459@hotmail.com,5326302849,İstanbul,2004,K,2025-05-19,4966.67,Kozmetik,Web
+B0000247,Ali,Korkmaz,ali.korkmaz495@icloud.com,05544032073,İstanbul,1996,E,2024-11-22,5548.87,Spor,Mağaza
+B0000248,Merve,Erdoğan,merve.erdogan1410@yahoo.com,+905456657563,İstanbul,1986,K,2021-11-04,335.02,Elektronik,Mobil Uygulama
+B0000249,Onur,Tekin,onur.tekin927@yahoo.com,+905431689219,İstanbul,1987,E,2021-01-08,4163.45,Kozmetik,Web
+B0000250,Emine,Türk,emine.turk520@outlook.com,+905393810531,Bursa,1994,K,2021-06-18,1002.26,Kitap,Mağaza
+B0000251,Burcu,Polat,burcu.polat544@icloud.com,05398817079,Kayseri,1977,K,2016-11-03,120.69,Spor,Web
+B0000252,Serkan,Kara,SERKAN.KARA718@GMAIL.COM,0 (501) 234 61 05,Bursa,2001,E,2024-04-09,1131.55,Elektronik,Mağaza
+B0000253,Mustafa,Çetin,mustafa.cetin42@yahoo.com,05432026568,Ankara,1974,E,2018-04-30,726.83,Kozmetik,Web
+B0000254,Serkan,Doğan,serkan.dogan149@yandex.com,0 (533) 719 74 72,Gaziantep,2006,E,2019-02-20,410.99,Spor,Mağaza
+B0000255,Ahmet,Çetin,ahmet.cetin722@icloud.com,+905312468467,Ankara,1978,E,2017-12-24,1414.7,Kitap,Mobil Uygulama
+B0000256,Gizem,Bulut,gizem.bulut893@yahoo.com,+905419562232,Ankara,2002,K,2025-09-27,3882.93,Ev Yaşam,Mobil Uygulama
+B0000257,Kaan,Güneş,kaan.gunes211@hotmail.com,+905430921247,Ankara,2002,E,2020-06-16,1445.8,Kozmetik,Mağaza
+B0000258,Furkan,Şahin,FURKAN.SAHIN84@ICLOUD.COM,+905307700165,Ankara,1977,E,2023-01-10,3924.58,Elektronik,Mobil Uygulama
+B0000259,Oğuz,Aydın,oguz.aydin236@hotmail.com,+905380520042,İstanbul,2002,E,2021-10-08,4759.95,Spor,Mobil Uygulama
+B0000260,Ahmet,Arslan,ahmet.arslan99@hotmail.com,+905539957524,Gaziantep,1972,E,2021-12-23,1732.59,Elektronik,Mobil Uygulama
+B0000261,Hatice,Yıldız,HATICE.YILDIZ1695@ICLOUD.COM,5556033703,Denizli,1999,K,2016-11-28,619.88,Elektronik,Mobil Uygulama
+B0000262,Ahmet,Eren, ahmet.eren349@gmail.com ,+905015415287,Diyarbakır,1966,E,2024-02-01,3760.26,Kozmetik,Mağaza
+B0000263,Kemal,Korkmaz,kemal.korkmaz1388@gmail.com,+905358716986,Gaziantep,2004,E,2022-10-25,1649.42,Kozmetik,Mağaza
+B0000264,Emine,Özdemir,emine.ozdemir1441@yandex.com,05536070305,İzmir,2001,K,2019-09-09,367.66,Ev Yaşam,Mobil Uygulama
+B0000265,Onur,Kara,onur.kara1597@icloud.com,+905417096122,Adana,1980,E,2022-05-30,2411.54,Kitap,Mobil Uygulama
+B0000266,Eren,Doğan,eren.dogan1168@gmail.com,05597224253,Eskişehir,1987,E,2022-02-18,926.17,Kitap,Mobil Uygulama
+B0000267,Ahmet,Acar,ahmet.acar897@yandex.com,+905062593858,Ankara,1999,E,2023-10-03,857.85,Spor,Mobil Uygulama
+B0000268,Merve,Aksoy,merve.aksoy427@icloud.com,05412428014,Mersin,1967,K,2019-04-22,426.39,Elektronik,Web
+B0000269,Furkan,Özkan,furkan.ozkan1638@outlook.com,+905368855668,İstanbul,1966,E,2017-09-20,2153.93,Kitap,Mobil Uygulama
+B0000270,Yasemin,Doğan,yasemin.dogan67@yahoo.com,+905531422176,Diyarbakır,1990,K,2022-03-20,269.03,Elektronik,Mağaza
+B0000271,Dilara,Şahin,dilara.sahin1061@yahoo.com,05319181543,Konya,1998,K,2023-07-24,413.76,Kitap,Web
+B0000272,Kemal,Kara,kemal.kara135@hotmail.com,05453785505,İzmir,1969,E,2018-12-07,2889.93,Elektronik,Mobil Uygulama
+B0000273,Selin,Korkmaz,selin.korkmaz1208@hotmail.com,+905352895057,Denizli,1999,K,2023-06-30,126.48,Spor,Mobil Uygulama
+B0000274,Eren,Şimşek,EREN.SIMSEK680@YANDEX.COM,+905455924461,İzmir,1968,E,2017-04-03,978.52,Ev Yaşam,Mobil Uygulama
+B0000275,Burak,Çelik,burak.celik1676@outlook.com,+905597104798,Konya,1956,E,2018-09-16,1887.47,Kozmetik,Mobil Uygulama
+B0000276,Tuğba,Aksoy,tugba.aksoy556@gmail.com,+905465979033,Trabzon,1988,K,2016-03-14,1191.73,Spor,Mobil Uygulama
+B0000277,Ahmet,Tekin,ahmet.tekin1434@outlook.com,05426819933,İstanbul,1987,E,2024-01-26,2752.24,Elektronik,Web
+B0000278,Kemal,Aydın,kemal.aydin741@yahoo.com,05441095738,Ankara,1955,E,2021-06-08,288.62,Kozmetik,Web
+B0000279,Emre,Özkan,emre.ozkan1006@hotmail.com,05055064784,İzmir,1976,E,2019-07-03,68.08,Kozmetik,Mağaza
+B0000280,İrem,Özkan,irem.ozkan1468@outlook.com,0 (559) 816 22 31,İzmir,1975,K,2019-12-05,516.08,Kozmetik,Mağaza
+B0000281,Elif,Tekin,elif.tekin1668@gmail.com,+905416651756,İstanbul,1992,K,2018-09-24,305.82,Kozmetik,Web
+B0000282,Cem,Doğan,cem.dogan1204@yandex.com,05466517907,Bursa,1990,E,2019-02-01,972.96,Kitap,Web
+B0000283,Selin,Arslan,selin.arslan1700@outlook.com,0 (539) 496 09 23,Bursa,1976,K,2018-01-07,3283.92,Spor,Mobil Uygulama
+B0000284,Gizem,Türk,gizem.turk777@gmail.com,5412414306,Kayseri,1956,K,2017-12-03,217.99,Spor,Mağaza
+B0000285,Pınar,Polat,pinar.polat1342@gmail.com,05077524036,İzmir,1986,K,2025-03-25,1561.18,Kitap,Mobil Uygulama
+B0000286,Emine,Polat,emine.polat72@yahoo.com,05313981629,İstanbul,1976,K,2018-01-20,211.09,Ev Yaşam,Mobil Uygulama
+B0000287,Barış,Özdemir,BARIS.OZDEMIR205@ICLOUD.COM,+905052509564,Trabzon,1958,E,2017-08-11,166.91,Spor,Mağaza
+B0000288,Zeynep,Yılmaz, zeynep.yilmaz790@yahoo.com ,+905449812392,İzmir,1961,K,2017-05-11,385.96,Kitap,Mağaza
+B0000289,Oğuz,Aksoy,oguz.aksoy402@yahoo.com,+905451161617,Gaziantep,1967,E,2022-02-09,208.69,Spor,Mağaza
+B0000290,Ahmet,Yıldız,AHMET.YILDIZ1296@HOTMAIL.COM,+905330750224,İstanbul,1960,E,2017-05-16,612.32,Kozmetik,Mağaza
+B0000291,Emine,Kılıç,emine.kilic105@yahoo.com,5056810330,İstanbul,1971,K,2020-12-25,313.23,Elektronik,Web
+B0000292,Hatice,Tekin,HATICE.TEKIN1164@OUTLOOK.COM,+905015979294,İzmir,2004,K,2021-01-07,2064.52,Spor,Mağaza
+B0000293,Gizem,Arslan,gizem.arslan714@hotmail.com,+905336734217,Samsun,1980,K,2016-06-25,252.13,Kitap,Mağaza
+B0000294,Hatice,Aydın,hatice.aydin613@hotmail.com,+905432052445,İzmir,1966,K,2022-09-10,1642.53,Spor,Web
+B0000295,Derya,Korkmaz, derya.korkmaz940@icloud.com ,0 (559) 772 33 03,İstanbul,2005,K,2023-05-20,669.14,Elektronik,Mağaza
+B0000296,Eren,Kurt, eren.kurt1351@gmail.com ,+905321294217,Ankara,1994,E,2024-04-03,753.97,Ev Yaşam,Web
+B0000297,Hasan,Güneş,HASAN.GUNES679@HOTMAIL.COM,0 (501) 336 22 24,Adana,2006,E,2023-07-20,603.86,Kitap,Mağaza
+B0000298,Pınar,Şimşek,pinar.simsek1313@gmail.com,+905443387648,İzmir,1982,K,2023-11-05,252.98,Ev Yaşam,Web
+B0000299,Mehmet,Acar,mehmet.acar1633@hotmail.com,+905068810428,Bursa,2002,E,2016-12-06,82.89,Spor,Mobil Uygulama
+B0000300,Tuğba,Şahin,tugba.sahin1109@yahoo.com,+905511375237,Konya,1963,K,2021-04-26,450.8,Ev Yaşam,Mobil Uygulama
+B0000301,Nur,Aslan,nur.aslan700@yandex.com,+905355097590,Konya,1989,K,2016-12-17,2965.15,Kozmetik,Web
+B0000302,Emre,Kara,emre.kara972@yahoo.com,05017898492,Adana,1956,E,2025-05-06,1615.87,Elektronik,Mobil Uygulama
+B0000303,Enes,Polat,enes.polat1398@yahoo.com,+905066497181,İzmir,1998,E,2025-04-15,5402.71,Kozmetik,Mağaza
+B0000304,Furkan,Eren,furkan.eren1505@outlook.com,+905430360424,Ankara,1979,E,2023-06-23,383.83,Ev Yaşam,Mağaza
+B0000305,Melike,Doğan,melike.dogan1598@hotmail.com,+905543477162,Ankara,1957,K,2024-07-04,2069.15,Elektronik,Web
+B0000306,Pınar,Özkan,pinar.ozkan1100@icloud.com,05019820155,Samsun,1973,K,2017-05-11,987.94,Elektronik,Web
+B0000307,Derya,Çelik,derya.celik308@icloud.com,0 (554) 319 07 75,Gaziantep,1983,K,2016-10-01,773.42,Ev Yaşam,Web
+B0000308,Esra,Demir,esra.demir1030@gmail.com,+905446900771,Ankara,1973,K,2018-01-14,1234.96,Spor,Mağaza
+B0000309,Pınar,Bulut,pinar.bulut35@yandex.com,0 (532) 148 10 89,Eskişehir,1986,K,2022-11-23,1642.28,Kozmetik,Mağaza
+B0000310,Eren,Demir,EREN.DEMIR805@ICLOUD.COM,+905308606248,İzmir,1959,E,2017-11-01,1164.0,Kozmetik,Mobil Uygulama
+B0000311,Tuğba,Polat,tugba.polat533@icloud.com,+905448650006,İzmir,1987,K,2022-09-11,4816.53,Kozmetik,Mobil Uygulama
+B0000312,Ali,Türk,ali.turk559@yahoo.com,+905330804555,İstanbul,1967,E,2017-12-06,350.42,Ev Yaşam,Web
+B0000313,Can,Aslan,can.aslan477@hotmail.com,0 (543) 687 78 42,Bursa,1968,E,2025-08-26,793.56,Ev Yaşam,Web
+B0000314,Burcu,Koç,burcu.koc854@hotmail.com,+905469422813,Ankara,1996,K,2017-02-12,2761.95,Spor,Mağaza
+B0000315,Pınar,Şimşek,pinar.simsek595@icloud.com,05358871942,Bursa,1972,K,2022-01-21,498.57,Elektronik,Mağaza
+B0000316,Dilara,Yılmaz,dilara.yilmaz868@icloud.com,0 (551) 184 82 94,Ankara,1975,K,2021-01-17,162.54,Kitap,Mağaza
+B0000317,İbrahim,Acar,IBRAHIM.ACAR157@GMAIL.COM,+905552729502,Gaziantep,1989,E,2016-01-20,1966.85,Kozmetik,Mobil Uygulama
+B0000318,Elif,Bulut,ELIF.BULUT809@YANDEX.COM,5461785949,Kayseri,1965,K,2022-04-19,1616.31,Kozmetik,Mobil Uygulama
+B0000319,Enes,Özkan,enes.ozkan567@outlook.com,+905458882529,İzmir,1977,E,2017-07-28,1678.53,Ev Yaşam,Web
+B0000320,Tolga,Aslan,tolga.aslan1128@hotmail.com,+905427064709,İstanbul,1996,E,2025-01-17,190.0,Spor,Mobil Uygulama
+B0000321,Onur,Erdoğan,onur.erdogan1059@gmail.com,+905464194319,Ankara,1995,E,2019-06-02,1614.03,Spor,Mağaza
+B0000322,Tolga,Yıldırım,tolga.yildirim1235@outlook.com,05304996081,Eskişehir,1983,E,2021-03-09,1519.19,Ev Yaşam,Mağaza
+B0000323,Merve,Çetin,merve.cetin243@hotmail.com,+905533164601,Ankara,2002,K,2020-08-28,326.96,Kitap,Web
+B0000324,Fatma,Demir, fatma.demir461@yahoo.com ,05324419043,Ankara,1968,K,2021-07-03,472.78,Spor,Mobil Uygulama
+B0000325,Burcu,Şahin,burcu.sahin1507@yahoo.com,+905441843837,Antalya,1965,K,2019-12-10,847.84,Ev Yaşam,Mobil Uygulama
+B0000326,Sibel,Öztürk,sibel.ozturk794@outlook.com,05526092367,Antalya,1975,K,2018-03-24,1336.09,Ev Yaşam,Mağaza
+B0000327,Burcu,Aslan,burcu.aslan1107@yandex.com,0 (554) 884 73 57,Ankara,1957,K,2022-09-21,704.9,Kitap,Mobil Uygulama
+B0000328,Mehmet,Erdoğan,mehmet.erdogan473@icloud.com,05418692514,Bursa,1961,E,2017-10-19,239.23,Kitap,Web
+B0000329,Emre,Aydın,emre.aydin137@icloud.com,5510305463,İstanbul,1963,E,2017-02-23,2907.83,Spor,Mobil Uygulama
+B0000330,Tuğba,Aydın,tugba.aydin1219@outlook.com,+905350105548,Diyarbakır,1977,K,2024-10-27,195.35,Ev Yaşam,Mobil Uygulama
+B0000331,Tuğba,Kurt,tugba.kurt1552@yandex.com,+905369012808,İzmir,2006,K,2019-09-09,397.6,Elektronik,Mağaza
+B0000332,Yusuf,Çelik,yusuf.celik1018@yandex.com,05423114328,Ankara,2004,E,2023-05-23,4714.14,Spor,Web
+B0000333,Gizem,Kara,gizem.kara1045@yahoo.com,05017336210,Ankara,1983,K,2025-07-22,1419.57,Spor,Mağaza
+B0000334,Dilara,Kara,dilara.kara1212@icloud.com,05534480647,Adana,1956,K,2023-03-01,2414.43,Spor,Mağaza
+B0000335,Burcu,Doğan,burcu.dogan594@yahoo.com,5075887073,Konya,1993,K,2021-11-05,1586.71,Kozmetik,Mobil Uygulama
+B0000336,Derya,Öztürk, derya.ozturk237@icloud.com ,+905352628045,Trabzon,1991,K,2024-01-08,1031.09,Elektronik,Web
+B0000337,Pınar,Kılıç,pinar.kilic1098@icloud.com,05449908508,Ankara,1971,K,2020-04-22,1403.38,Kozmetik,Web
+B0000338,Derya,Özdemir,derya.ozdemir202@outlook.com,+905068986428,İzmir,1970,K,2025-01-13,231.3,Spor,Mobil Uygulama
+B0000339,Ali,Öztürk,ali.ozturk1686@yahoo.com,5011618338,Antalya,1981,E,2025-11-18,106.83,Ev Yaşam,Mağaza
+B0000340,Nur,Erdoğan,NUR.ERDOGAN733@OUTLOOK.COM,+905545481095,Konya,1999,K,2023-10-13,362.21,Spor,Web
+B0000341,Furkan,Kılıç,FURKAN.KILIC406@GMAIL.COM,+905558790933,Antalya,1994,E,2023-01-31,3218.64,Ev Yaşam,Web
+B0000342,Cem,Yıldız,cem.yildiz129@outlook.com,+905385616660,İzmir,1988,E,2021-09-13,1191.4,Kitap,Web
+B0000343,Seda,Korkmaz,seda.korkmaz324@icloud.com,0 (506) 169 85 60,Antalya,1991,K,2017-12-11,2336.97,Elektronik,Web
+B0000344,Barış,Şimşek,baris.simsek778@hotmail.com,+905018781032,İzmir,2001,E,2019-02-10,161.88,Elektronik,Mobil Uygulama
+B0000345,Tolga,Acar,tolga.acar1698@hotmail.com,0 (530) 515 88 84,Ankara,1959,E,2023-02-06,54.86,Ev Yaşam,Web
+B0000346,Sibel,Demir,sibel.demir1031@icloud.com,0 (536) 081 74 43,Konya,1959,K,2018-04-28,1224.4,Kitap,Mobil Uygulama
+B0000347,Ayşe,Arslan,ayse.arslan569@gmail.com,+905520525009,İzmir,1997,K,2021-11-19,546.06,Elektronik,Mobil Uygulama
+B0000348,Eren,Aslan,eren.aslan1344@yandex.com,+905384558581,İzmir,1967,E,2019-04-11,96.41,Spor,Mobil Uygulama
+B0000349,Murat,Öztürk,MURAT.OZTURK621@ICLOUD.COM,+905351760483,Mersin,1958,E,2023-02-13,1549.85,Kozmetik,Web
+B0000350,Yusuf,Öztürk,yusuf.ozturk1339@outlook.com,5449542895,Antalya,1959,E,2016-11-01,947.52,Kitap,Mağaza
+B0000351,Nur,Kurt,nur.kurt1648@yahoo.com,+905396156185,Ankara,1973,K,2025-05-31,1911.97,Elektronik,Web
+B0000352,Mehmet,Koç,mehmet.koc1464@outlook.com,+905516423451,Gaziantep,1955,E,2016-09-19,175.22,Elektronik,Mobil Uygulama
+B0000353,Büşra,Arslan,busra.arslan1268@gmail.com,+905058825726,Ankara,1965,K,2016-08-25,197.39,Elektronik,Mobil Uygulama
+B0000354,Hasan,Yıldırım,hasan.yildirim558@yahoo.com,05523955658,Gaziantep,1976,E,2024-01-20,5742.97,Kozmetik,Mağaza
+B0000355,Merve,Çelik,merve.celik1534@gmail.com,05533375209,İstanbul,1989,K,2017-06-17,909.14,Kitap,Mobil Uygulama
+B0000356,Murat,Aslan, murat.aslan116@yandex.com ,+905338726083,Ankara,1983,E,2022-12-22,460.76,Spor,Mobil Uygulama
+B0000357,Serkan,Korkmaz,SERKAN.KORKMAZ909@HOTMAIL.COM,+905597413653,Kayseri,1973,E,2019-05-11,495.54,Ev Yaşam,Mobil Uygulama
+B0000358,Kemal,Kurt,KEMAL.KURT66@YANDEX.COM,0 (531) 388 88 24,Antalya,1957,E,2020-10-21,943.99,Kozmetik,Mobil Uygulama
+B0000359,Sibel,Öztürk,sibel.ozturk1681@yahoo.com,0 (542) 922 35 17,İstanbul,1986,K,2021-08-04,456.93,Spor,Web
+B0000360,Mehmet,Özkan,mehmet.ozkan750@icloud.com,05322982977,İstanbul,1974,E,2022-08-09,623.55,Ev Yaşam,Mobil Uygulama
+B0000361,İbrahim,Güneş,ibrahim.gunes645@icloud.com,0 (539) 937 86 79,Ankara,1962,E,2021-03-03,804.97,Ev Yaşam,Web
+B0000362,Ebru,Yıldız,ebru.yildiz1478@yandex.com,+905450150848,Denizli,1969,K,2022-07-21,3319.2,Kitap,Web
+B0000363,Fatma,Şahin,fatma.sahin1299@yahoo.com,5438852469,Denizli,1995,K,2020-01-12,355.62,Ev Yaşam,Mağaza
+B0000364,İrem,Doğan,irem.dogan451@hotmail.com,+905394508373,Ankara,1976,K,2025-04-28,624.98,Ev Yaşam,Mobil Uygulama
+B0000365,Burak,Aslan,burak.aslan413@yahoo.com,0 (501) 143 47 47,Gaziantep,1992,E,2018-12-22,193.27,Spor,Mağaza
+B0000366,Merve,Yıldız,merve.yildiz518@icloud.com,+905513574350,Adana,1967,K,2022-03-29,106.0,Ev Yaşam,Mağaza
+B0000367,Cem,Kara,CEM.KARA1287@YANDEX.COM,+905530730510,İstanbul,2001,E,2022-11-26,1225.09,Kozmetik,Mağaza
+B0000368,Fatma,Doğan,fatma.dogan354@yahoo.com,05451834976,İstanbul,1994,K,2019-02-23,1527.58,Elektronik,Mağaza
+B0000369,Barış,Kılıç,baris.kilic992@icloud.com,05363797265,Antalya,1972,E,2023-11-12,1161.85,Spor,Mağaza
+B0000370,Burak,Yılmaz,burak.yilmaz599@gmail.com,5330711335,Antalya,1982,E,2017-08-22,608.72,Kitap,Mağaza
+B0000371,Onur,Şimşek,ONUR.SIMSEK1252@GMAIL.COM,+905010334510,İzmir,1955,E,2022-05-20,786.68,Kitap,Web
+B0000372,Yusuf,Aslan,yusuf.aslan272@outlook.com,+905596290683,Antalya,1969,E,2018-08-14,805.42,Kitap,Mağaza
+B0000373,Murat,Kaya,murat.kaya1175@gmail.com,+905357538455,Konya,1999,E,2019-09-20,492.18,Kitap,Mobil Uygulama
+B0000374,Melike,Kaya, melike.kaya440@hotmail.com ,05469136903,Eskişehir,1963,K,2023-10-27,9093.85,Ev Yaşam,Mağaza
+B0000375,Gizem,Polat,gizem.polat626@yandex.com,+905425547019,Ankara,1959,K,2025-11-28,403.97,Kozmetik,Web
+B0000376,İbrahim,Aslan,ibrahim.aslan297@hotmail.com,+905458577052,Eskişehir,1972,E,2024-04-25,1629.51,Kozmetik,Web
+B0000377,Selin,Tekin,SELIN.TEKIN1579@GMAIL.COM,05387282596,Konya,1983,K,2018-07-12,953.79,Spor,Web
+B0000378,Elif,Erdoğan,elif.erdogan448@yahoo.com,05518395209,Antalya,1958,K,2020-09-07,499.66,Ev Yaşam,Web
+B0000379,Berk,Acar,berk.acar816@icloud.com,+905559158049,İzmir,1979,E,2019-11-17,974.44,Spor,Mağaza
+B0000380,Pınar,Bulut,PINAR.BULUT265@GMAIL.COM,+905420183668,Antalya,1967,K,2016-05-01,3875.85,Spor,Web
+B0000381,Hatice,Şimşek,HATICE.SIMSEK787@YAHOO.COM,0 (539) 717 49 76,İzmir,2006,K,2016-04-19,277.86,Kozmetik,Mağaza
+B0000382,Yusuf,Güneş,yusuf.gunes632@outlook.com,+905547007790,İstanbul,1965,E,2017-06-27,275.74,Spor,Web
+B0000383,Emine,Aslan,emine.aslan102@gmail.com,+905359973294,Mersin,1993,K,2019-09-10,800.89,Elektronik,Web
+B0000384,Esra,Yıldız,esra.yildiz126@hotmail.com,+905073488579,Antalya,1984,K,2019-04-26,2116.45,Kitap,Mağaza
+B0000385,Nur,Kaya,NUR.KAYA885@YAHOO.COM,+905514678912,İstanbul,1958,K,2024-03-06,770.05,Kitap,Web
+B0000386,Ahmet,Kara,ahmet.kara1190@icloud.com,05463349233,Ankara,1997,E,2024-02-26,1354.33,Kozmetik,Web
+B0000387,Yasemin,Özdemir,yasemin.ozdemir198@outlook.com,05540807961,Bursa,2000,K,2025-05-21,5049.39,Kitap,Mağaza
+B0000388,Elif,Yıldırım,ELIF.YILDIRIM655@ICLOUD.COM,+905057308092,İzmir,1957,K,2019-03-06,907.03,Elektronik,Mobil Uygulama
+B0000389,Gizem,Özkan,gizem.ozkan1521@outlook.com,0 (541) 127 53 17,Konya,1957,K,2017-04-22,983.54,Spor,Mobil Uygulama
+B0000390,Murat,Kara,murat.kara32@yahoo.com,5542156038,İzmir,1957,E,2018-02-15,146.75,Spor,Mobil Uygulama
+B0000391,Oğuz,Şimşek,oguz.simsek1512@outlook.com,+905522204527,Eskişehir,2006,E,2024-03-28,860.7,Spor,Mağaza
+B0000392,İbrahim,Korkmaz,ibrahim.korkmaz389@gmail.com,+905358297480,İzmir,1991,E,2025-09-29,218.85,Kitap,Web
+B0000393,Ceren,Aksoy,ceren.aksoy504@outlook.com,+905542071714,Denizli,1974,K,2016-03-27,920.83,Spor,Mobil Uygulama
+B0000394,Selin,Acar,selin.acar497@outlook.com,+905014574488,İzmir,2001,K,2017-12-14,2132.92,Kozmetik,Mağaza
+B0000395,Derya,Aksoy,derya.aksoy1228@gmail.com,+905327800777,Antalya,1980,K,2024-04-18,923.84,Elektronik,Mağaza
+B0000396,Ceren,Bulut,ceren.bulut1305@icloud.com,+905313594431,Diyarbakır,1955,K,2020-11-13,319.3,Ev Yaşam,Web
+B0000397,Gizem,Kara,GIZEM.KARA469@YAHOO.COM,+905428282680,Adana,1965,K,2019-10-05,883.01,Ev Yaşam,Mobil Uygulama
+B0000398,Selin,Yılmaz,selin.yilmaz291@yahoo.com,+905330743101,Konya,1979,K,2023-10-23,2281.69,Ev Yaşam,Mobil Uygulama
+B0000399,Ceren,Şimşek,CEREN.SIMSEK429@GMAIL.COM,+905469492151,Adana,2000,K,2018-05-24,2356.47,Elektronik,Mağaza
+B0000400,Derya,Yıldırım,derya.yildirim1354@hotmail.com,+905513350469,Antalya,1998,K,2018-08-04,639.67,Elektronik,Mobil Uygulama
+B0000401,Enes,Kara,ENES.KARA1522@GMAIL.COM,5466821524,İstanbul,1956,E,2024-11-03,1110.24,Spor,Mağaza
+B0000402,Ali,Güneş,ali.gunes255@outlook.com,+905547058944,Ankara,1984,E,2018-08-22,844.07,Spor,Mağaza
+B0000403,Volkan,Tekin,VOLKAN.TEKIN1152@GMAIL.COM,+905452285251,İstanbul,1965,E,2024-11-21,2919.0,Spor,Web
+B0000404,Sibel,Aksoy,sibel.aksoy624@gmail.com,5324192363,İzmir,1977,K,2016-05-14,1554.55,Ev Yaşam,Mobil Uygulama
+B0000405,Derya,Özdemir,derya.ozdemir407@outlook.com,05397099757,İstanbul,1955,K,2018-09-30,559.59,Kozmetik,Mobil Uygulama
+B0000406,Ceren,Doğan,ceren.dogan1082@gmail.com,0 (501) 439 44 38,Antalya,1987,K,2018-04-08,8925.59,Spor,Mobil Uygulama
+B0000407,Ayşe,Şahin,AYSE.SAHIN325@ICLOUD.COM,05594216151,İstanbul,1974,K,2023-10-31,258.5,Elektronik,Mağaza
+B0000408,Burcu,Tekin,burcu.tekin646@outlook.com,+905429978893,Kayseri,1971,K,2018-06-16,1071.61,Kitap,Mobil Uygulama
+B0000409,Emine,Acar,emine.acar410@hotmail.com,+905058565462,Antalya,1983,K,2022-12-16,299.06,Spor,Mağaza
+B0000410,Berk,Yıldız,BERK.YILDIZ931@OUTLOOK.COM,+905458101543,İstanbul,1988,E,2019-01-22,440.89,Kitap,Mağaza
+B0000411,Elif,Korkmaz,elif.korkmaz770@outlook.com,+905431984966,İzmir,1958,K,2018-12-06,2684.45,Elektronik,Web
+B0000412,Hüseyin,Yılmaz,huseyin.yilmaz1192@icloud.com,5542610296,Ankara,1992,E,2019-06-11,1905.47,Kitap,Mağaza
+B0000413,Mehmet,Aslan,mehmet.aslan415@yahoo.com,5467927867,Denizli,1993,E,2025-10-07,1675.18,Kitap,Mobil Uygulama
+B0000414,Emine,Yıldız,emine.yildiz672@icloud.com,05557736969,Eskişehir,1990,K,2025-08-04,1069.52,Elektronik,Mobil Uygulama
+B0000415,Murat,Kurt,murat.kurt743@yandex.com,+905012608997,İstanbul,1976,E,2021-07-17,857.82,Elektronik,Mağaza
+B0000416,Aslı,Şimşek,asli.simsek1078@hotmail.com,05308902164,Mersin,1982,K,2021-04-05,4542.1,Ev Yaşam,Mağaza
+B0000417,Ayşe,Yılmaz,ayse.yilmaz108@icloud.com,+905435990643,İstanbul,1957,K,2021-02-16,920.08,Spor,Mobil Uygulama
+B0000418,Büşra,Kurt,BUSRA.KURT990@OUTLOOK.COM,+905417541441,Ankara,1985,K,2017-09-12,1380.15,Ev Yaşam,Web
+B0000419,Esra,Acar,esra.acar1373@hotmail.com,0 (551) 598 39 43,İstanbul,1988,K,2021-04-20,3747.14,Spor,Mağaza
+B0000420,İbrahim,Yıldız,ibrahim.yildiz1375@icloud.com,05596536641,Samsun,1978,E,2023-07-30,1361.48,Ev Yaşam,Web
+B0000421,Nur,Kılıç,nur.kilic1624@gmail.com,5535140169,Konya,1980,K,2017-08-24,691.18,Elektronik,Mağaza
+B0000422,Burak,Güneş,BURAK.GUNES1265@YAHOO.COM,+905518901386,Eskişehir,1997,E,2018-07-07,2224.52,Kozmetik,Web
+B0000423,İbrahim,Kurt,ibrahim.kurt1503@hotmail.com,5545355694,İstanbul,1990,E,2023-09-16,468.69,Kozmetik,Web
+B0000424,Derya,Koç,derya.koc401@yandex.com,+905535714933,İstanbul,2006,K,2016-06-06,363.5,Kozmetik,Mobil Uygulama
+B0000425,Hatice,Koç, hatice.koc374@hotmail.com ,+905467994060,Ankara,1987,K,2017-01-19,667.38,Ev Yaşam,Web
+B0000426,Selin,Çelik,selin.celik1666@icloud.com,+905547927884,Ankara,2003,K,2021-05-06,160.43,Kozmetik,Mobil Uygulama
+B0000427,Tuğba,Doğan,tugba.dogan416@gmail.com,+905059532893,İstanbul,1979,K,2022-04-21,1285.45,Elektronik,Web
+B0000428,Elif,Doğan,ELIF.DOGAN539@OUTLOOK.COM,+905066358768,Mersin,1992,K,2021-10-15,1228.88,Elektronik,Web
+B0000429,Ceren,Şimşek,ceren.simsek781@gmail.com,05410989766,İzmir,2005,K,2024-11-28,528.32,Kozmetik,Web
+B0000430,Burcu,Erdoğan,burcu.erdogan1466@outlook.com,+905432829488,Bursa,1990,K,2016-09-20,1008.92,Elektronik,Web
+B0000431,Oğuz,Tekin,oguz.tekin1425@icloud.com,+905304405929,Mersin,1991,E,2018-05-08,970.06,Kitap,Mağaza
+B0000432,Tolga,Şimşek,TOLGA.SIMSEK175@YAHOO.COM,0 (554) 569 86 36,İstanbul,1959,E,2021-08-11,1229.97,Kitap,Web
+B0000433,Dilara,Çetin,dilara.cetin1630@icloud.com,05077375517,İstanbul,1960,K,2017-07-19,159.85,Kozmetik,Web
+B0000434,Tolga,Demir,tolga.demir975@outlook.com,+905361896707,Trabzon,1982,E,2016-01-19,11995.14,Spor,Mağaza
+B0000435,Burak,Polat,burak.polat277@yandex.com,+905521917107,Ankara,1997,E,2022-06-27,755.48,Kozmetik,Web
+B0000436,Büşra,Güneş,busra.gunes515@gmail.com,+905432758512,Gaziantep,1969,K,2020-06-26,1564.59,Kozmetik,Web
+B0000437,Ali,Demir,ali.demir699@hotmail.com,+905302729984,Eskişehir,1966,E,2018-06-08,1041.42,Ev Yaşam,Web
+B0000438,Ebru,Bulut,ebru.bulut275@gmail.com,+905060975283,İstanbul,1957,K,2022-02-18,234.76,Spor,Mobil Uygulama
+B0000439,Furkan,Yılmaz,furkan.yilmaz353@hotmail.com,+905333198908,Konya,1960,E,2017-11-29,1923.6,Spor,Web
+B0000440,Cem,Kılıç,cem.kilic1322@yahoo.com,+905013087259,İstanbul,1970,E,2020-08-17,450.04,Kitap,Mağaza
+B0000441,Burcu,Yıldız,burcu.yildiz1662@gmail.com,05435176638,Gaziantep,1973,K,2022-05-11,399.86,Kitap,Mağaza
+B0000442,Cem,Erdoğan, cem.erdogan164@gmail.com ,+905366327506,İzmir,2004,E,2023-01-13,324.75,Elektronik,Mağaza
+B0000443,Cem,Aksoy,cem.aksoy1419@yahoo.com,+905072457141,Ankara,1989,E,2025-10-20,3160.26,Ev Yaşam,Mağaza
+B0000444,Tolga,Koç,tolga.koc1094@yahoo.com,05532917898,Samsun,2000,E,2024-02-07,4641.88,Kitap,Mağaza
+B0000445,Emre,Özdemir,emre.ozdemir693@icloud.com,+905451044439,İstanbul,2001,E,2016-10-23,1192.12,Ev Yaşam,Mobil Uygulama
+B0000446,Gizem,Kılıç,gizem.kilic1176@gmail.com,+905365101084,İstanbul,1972,K,2024-03-20,1501.75,Kozmetik,Web
+B0000447,Tuğba,Bulut,tugba.bulut363@yandex.com,+905305853801,Gaziantep,1981,K,2021-10-31,332.66,Ev Yaşam,Mağaza
+B0000448,Hatice,Eren,hatice.eren1255@gmail.com,05444727809,İstanbul,1972,K,2021-09-02,2062.97,Kozmetik,Mobil Uygulama
+B0000449,Hatice,Yıldırım,hatice.yildirim1352@yahoo.com,+905399584524,Kayseri,1975,K,2025-07-30,2609.84,Kozmetik,Web
+B0000450,Melike,Yıldırım,melike.yildirim295@hotmail.com,05334473531,Kayseri,1988,K,2019-05-11,535.93,Elektronik,Mobil Uygulama
+B0000451,Furkan,Kılıç,furkan.kilic661@icloud.com,+905077896315,Ankara,1970,E,2025-09-18,399.6,Elektronik,Mağaza
+B0000452,Volkan,Kara,volkan.kara1314@gmail.com,05052532911,İstanbul,1967,E,2025-08-04,2554.49,Kozmetik,Mobil Uygulama
+B0000453,Aslı,Kılıç,asli.kilic436@yandex.com,0 (546) 758 61 18,İstanbul,1996,K,2018-06-04,1643.35,Elektronik,Mağaza
+B0000454,İbrahim,Özdemir,IBRAHIM.OZDEMIR1266@OUTLOOK.COM,+905436283480,Adana,1974,E,2020-08-10,1907.23,Kozmetik,Mağaza
+B0000455,Emre,Tekin,emre.tekin91@gmail.com,+905554183689,Eskişehir,1993,E,2024-03-24,2736.6,Ev Yaşam,Web
+B0000456,Esra,Eren, esra.eren224@yahoo.com ,0 (546) 401 81 80,Bursa,1990,K,2022-03-01,19705.89,Kozmetik,Mobil Uygulama
+B0000457,Mehmet,Eren,mehmet.eren339@gmail.com,+905451822242,Ankara,1986,E,2018-11-27,206.2,Spor,Mağaza
+B0000458,Dilara,Demir, dilara.demir1319@yandex.com ,+905396216903,Kayseri,1959,K,2021-08-17,185.46,Spor,Web
+B0000459,Barış,Aydın,baris.aydin1690@outlook.com,+905360332617,Adana,2001,E,2018-02-24,619.83,Kozmetik,Web
+B0000460,Fatma,Kara,fatma.kara117@outlook.com,5410324752,İstanbul,1978,K,2017-02-14,175.39,Kitap,Mağaza
+B0000461,Melike,Yıldırım,melike.yildirim1665@yandex.com,+905386432323,İzmir,1984,K,2024-04-19,709.34,Spor,Mobil Uygulama
+B0000462,Ahmet,Tekin,ahmet.tekin1285@outlook.com,0 (506) 496 07 57,Ankara,1963,E,2017-03-31,1198.56,Spor,Mobil Uygulama
+B0000463,Can,Çetin,CAN.CETIN269@HOTMAIL.COM,+905391770814,Konya,1987,E,2017-03-17,6659.37,Ev Yaşam,Mobil Uygulama
+B0000464,Yasemin,Demir,yasemin.demir760@hotmail.com,+905536056022,Ankara,1965,K,2022-05-30,850.5,Elektronik,Mağaza
+B0000465,Dilara,Şahin, dilara.sahin499@outlook.com ,+905511832230,Ankara,1983,K,2018-03-07,1133.62,Kozmetik,Mobil Uygulama
+B0000466,Gizem,Yılmaz,gizem.yilmaz444@outlook.com,+905313916232,Antalya,2004,K,2020-09-28,1715.66,Elektronik,Mobil Uygulama
+B0000467,Zeynep,Erdoğan, zeynep.erdogan163@outlook.com ,05466524812,İstanbul,2004,K,2020-05-13,831.83,Ev Yaşam,Mobil Uygulama
+B0000468,Tolga,Demir,tolga.demir1143@hotmail.com,+905078667978,Ankara,1972,E,2018-08-13,4607.65,Ev Yaşam,Web
+B0000469,Can,Çelik,CAN.CELIK1310@HOTMAIL.COM,5319594677,İstanbul,1972,E,2019-08-12,1782.41,Ev Yaşam,Web
+B0000470,Furkan,Kurt,furkan.kurt83@yahoo.com,+905354866259,Antalya,1994,E,2019-07-14,506.93,Kozmetik,Mağaza
+B0000471,Cem,Kara,CEM.KARA454@GMAIL.COM,5057455497,İzmir,1994,E,2018-06-07,885.33,Kozmetik,Mobil Uygulama
+B0000472,Yasemin,Kurt,yasemin.kurt730@gmail.com,05546494154,Adana,1960,K,2021-12-26,2325.02,Kozmetik,Mağaza
+B0000473,Ebru,Özdemir,ebru.ozdemir1602@gmail.com,+905388224010,Ankara,1992,K,2018-01-09,251.6,Elektronik,Web
+B0000474,Serkan,Demir,serkan.demir1482@outlook.com,5369054103,İzmir,1985,E,2022-03-18,2503.21,Ev Yaşam,Mobil Uygulama
+B0000475,Mehmet,Eren,mehmet.eren985@icloud.com,+905314637804,İzmir,2005,E,2021-10-16,200.12,Kozmetik,Web
+B0000476,Can,Türk,can.turk918@hotmail.com,+905467776268,Antalya,1989,E,2023-06-22,611.46,Kitap,Mağaza
+B0000477,Pınar,Özkan,pinar.ozkan1677@hotmail.com,+905546201906,Denizli,1995,K,2020-04-22,1787.92,Kozmetik,Mağaza
+B0000478,İrem,Aslan,irem.aslan577@icloud.com,+905522881075,Antalya,1961,K,2018-10-28,2473.26,Kozmetik,Mağaza
+B0000479,Ebru,Kurt,ebru.kurt5@gmail.com,+905418913029,İstanbul,1976,K,2016-12-04,242.95,Spor,Mobil Uygulama
+B0000480,Kaan,Yılmaz,kaan.yilmaz1467@gmail.com,+905360868030,İzmir,1962,E,2024-12-20,2396.29,Kitap,Mobil Uygulama
+B0000481,Merve,Erdoğan,merve.erdogan1395@yandex.com,05357843441,İstanbul,2001,K,2024-05-25,1118.98,Ev Yaşam,Mağaza
+B0000482,Nur,Kara,nur.kara1566@gmail.com,5387396144,İstanbul,1993,K,2022-05-16,2013.8,Kitap,Web
+B0000483,Tolga,Arslan,tolga.arslan1097@gmail.com,+905381601686,Adana,1987,E,2016-02-09,90.65,Kozmetik,Web
+B0000484,Hatice,Öztürk,HATICE.OZTURK1145@HOTMAIL.COM,+905447110425,İstanbul,1957,K,2016-07-04,1262.21,Spor,Web
+B0000485,Aslı,Çelik,asli.celik1449@outlook.com,05016921029,Bursa,1964,K,2021-03-27,860.75,Spor,Mağaza
+B0000486,Tuğba,Erdoğan,tugba.erdogan656@hotmail.com,+905307330403,Mersin,1982,K,2019-12-19,901.46,Kitap,Web
+B0000487,Elif,Demir,elif.demir1260@yandex.com,+905557333530,Ankara,1983,K,2019-03-11,1726.25,Spor,Web
+B0000488,Fatma,Doğan,fatma.dogan1090@outlook.com,+905320159634,İstanbul,2004,K,2023-11-09,205.17,Kozmetik,Mağaza
+B0000489,İbrahim,Şahin,IBRAHIM.SAHIN177@YAHOO.COM,+905055510840,Ankara,1976,E,2019-05-01,1475.98,Spor,Web
+B0000490,Eren,Aksoy,eren.aksoy20@icloud.com,+905355322972,İzmir,1984,E,2024-05-15,1500.84,Kitap,Mağaza
+B0000491,Burak,Koç,burak.koc485@icloud.com,+905429488277,İstanbul,1999,E,2022-06-08,1217.42,Kitap,Mobil Uygulama
+B0000492,Barış,Öztürk,baris.ozturk386@outlook.com,+905329392892,Trabzon,1989,E,2019-09-25,503.8,Elektronik,Mağaza
+B0000493,Tolga,Polat,tolga.polat425@yahoo.com,05428753248,İstanbul,1958,E,2021-07-21,6879.21,Ev Yaşam,Mobil Uygulama
+B0000494,Ebru,Kurt,ebru.kurt752@yandex.com,05463161266,Mersin,1995,K,2024-12-03,334.13,Kozmetik,Mağaza
+B0000495,Aslı,Erdoğan,ASLI.ERDOGAN571@HOTMAIL.COM,05447006702,Adana,1993,K,2023-09-28,1310.23,Spor,Mağaza
+B0000496,Serkan,Özkan,serkan.ozkan1159@outlook.com,05519650543,Mersin,1994,E,2017-01-15,916.8,Kozmetik,Web
+B0000497,Esra,Özkan,esra.ozkan1461@yahoo.com,+905559352679,İstanbul,1978,K,2023-05-03,545.09,Kozmetik,Web
+B0000498,Tuğba,Türk,tugba.turk1586@gmail.com,+905367096233,Adana,2003,K,2024-03-15,1119.58,Elektronik,Mobil Uygulama
+B0000499,İrem,Çetin,irem.cetin908@outlook.com,+905078185739,İstanbul,1978,K,2016-05-11,594.16,Spor,Mağaza
+B0000500,Mehmet,Kaya,mehmet.kaya633@yahoo.com,+905067439474,Trabzon,1985,E,2021-02-04,1065.18,Elektronik,Web
+B0000501,Gizem,Kaya,GIZEM.KAYA433@HOTMAIL.COM,05075492544,Antalya,1997,K,2018-07-18,1392.05,Spor,Mobil Uygulama
+B0000502,Mustafa,Polat,mustafa.polat598@yahoo.com,+905052860161,İzmir,1970,E,2018-04-21,810.27,Kitap,Web
+B0000503,Fatma,Yılmaz,fatma.yilmaz651@hotmail.com,05468658195,İzmir,1970,K,2021-12-26,1940.12,Elektronik,Mağaza
+B0000504,Hasan,Arslan,hasan.arslan96@gmail.com,+905557853482,Konya,1962,E,2016-07-09,92.75,Kozmetik,Mağaza
+B0000505,Kaan,Doğan,kaan.dogan180@yandex.com,05064715136,Antalya,1995,E,2025-12-27,1660.65,Ev Yaşam,Web
+B0000506,Tolga,Kurt,tolga.kurt222@icloud.com,5447204319,İzmir,1969,E,2018-07-28,427.38,Ev Yaşam,Mağaza
+B0000507,Tolga,Kurt,tolga.kurt1279@yahoo.com,+905456308510,Eskişehir,1972,E,2024-08-18,1294.31,Kozmetik,Mağaza
+B0000508,Burcu,Aksoy,burcu.aksoy238@gmail.com,0 (535) 171 89 44,İzmir,1997,K,2023-03-27,291.45,Kitap,Mobil Uygulama
+B0000509,Ebru,Kaya, ebru.kaya228@outlook.com ,+905463747063,Eskişehir,1983,K,2022-10-23,213.75,Elektronik,Mobil Uygulama
+B0000510,Melike,Aksoy,melike.aksoy442@outlook.com,+905350117925,İstanbul,1964,K,2016-11-16,1351.16,Ev Yaşam,Mağaza
+B0000511,Burcu,Aksoy,burcu.aksoy1206@yahoo.com,+905300754447,İstanbul,1981,K,2021-02-27,1144.04,Kitap,Web
+B0000512,Elif,Yılmaz,elif.yilmaz991@yahoo.com,+905062437283,Eskişehir,1990,K,2016-11-12,989.84,Kozmetik,Mobil Uygulama
+B0000513,Fatma,Aydın,fatma.aydin745@gmail.com,05382632037,Trabzon,1960,K,2016-06-06,283.36,Kozmetik,Web
+B0000514,Ali,Çetin,ali.cetin1422@outlook.com,+905065676432,Bursa,1969,E,2022-11-14,300.81,Spor,Mobil Uygulama
+B0000515,Sibel,Kılıç,sibel.kilic933@yandex.com,+905410841203,İzmir,2001,K,2021-07-13,611.53,Kitap,Mobil Uygulama
+B0000516,Yusuf,Polat,yusuf.polat1595@outlook.com,05445697623,Adana,1992,E,2020-11-11,1037.7,Spor,Web
+B0000517,Merve,Yıldız,merve.yildiz998@yandex.com,+905410165782,Kayseri,1961,K,2022-03-18,522.59,Ev Yaşam,Web
+B0000518,Onur,Aksoy,onur.aksoy1440@gmail.com,+905053823189,İstanbul,1968,E,2019-11-12,858.38,Ev Yaşam,Web
+B0000519,Murat,Kaya,murat.kaya1154@outlook.com,05359968076,İstanbul,1955,E,2020-04-04,1045.39,Kitap,Mobil Uygulama
+B0000520,Hatice,Şimşek,hatice.simsek644@yahoo.com,+905418595840,Adana,1977,K,2018-02-22,404.78,Elektronik,Web
+B0000521,Mustafa,Kaya,mustafa.kaya910@outlook.com,+905512207960,İstanbul,1994,E,2016-06-24,214.62,Spor,Mobil Uygulama
+B0000522,Emine,Tekin,emine.tekin522@icloud.com,5532163009,Ankara,2004,K,2023-04-23,2258.92,Ev Yaşam,Web
+B0000523,Büşra,Koç,busra.koc1385@yahoo.com,+905052840190,Gaziantep,1974,K,2017-06-10,1994.67,Kozmetik,Web
+B0000524,Hüseyin,Çelik,huseyin.celik1491@icloud.com,0 (535) 857 67 30,İzmir,2001,E,2016-02-19,662.06,Spor,Mobil Uygulama
+B0000525,Eren,Türk,eren.turk1469@yahoo.com,05337394884,Ankara,1996,E,2017-11-03,652.84,Kitap,Web
+B0000526,İbrahim,Tekin,ibrahim.tekin98@hotmail.com,0 (507) 926 79 30,Konya,1987,E,2016-12-17,1321.23,Kitap,Mağaza
+B0000527,Can,Arslan, can.arslan57@yahoo.com ,+905392733284,Ankara,1997,E,2024-02-17,850.23,Kozmetik,Mağaza
+B0000528,Mehmet,Kılıç,mehmet.kilic230@gmail.com,+905416028394,İzmir,1986,E,2017-01-14,94.46,Ev Yaşam,Web
+B0000529,Murat,Aksoy,murat.aksoy1691@icloud.com,+905448779695,Bursa,1978,E,2020-02-20,565.29,Elektronik,Mağaza
+B0000530,Elif,Doğan,elif.dogan951@hotmail.com,+905459496789,İstanbul,1992,K,2020-06-17,2392.0,Spor,Web
+B0000531,Enes,Güneş,enes.gunes1413@outlook.com,+905312227420,Ankara,1959,E,2017-08-05,358.54,Kozmetik,Web
+B0000532,Mustafa,Şimşek,mustafa.simsek1475@outlook.com,+905380160247,Diyarbakır,1957,E,2025-05-25,424.92,Kitap,Web
+B0000533,Merve,Yıldırım,merve.yildirim1600@outlook.com,+905419553634,Denizli,1980,K,2019-07-22,147.83,Spor,Mağaza
+B0000534,Eren,Koç,eren.koc1124@yandex.com,5437378518,Konya,1998,E,2018-12-09,1412.95,Kozmetik,Mobil Uygulama
+B0000535,Burcu,Arslan,burcu.arslan1120@hotmail.com,0 (505) 354 96 06,İstanbul,1960,K,2016-01-15,463.51,Kozmetik,Mobil Uygulama
+B0000536,Fatma,Acar, fatma.acar1231@icloud.com ,+905050294421,Eskişehir,1973,K,2016-08-04,673.04,Ev Yaşam,Mobil Uygulama
+B0000537,Hasan,Çelik,hasan.celik1589@outlook.com,0 (531) 209 29 87,İstanbul,1955,E,2024-03-14,8201.93,Kitap,Mağaza
+B0000538,Nur,Tekin,nur.tekin174@yandex.com,5323818876,İstanbul,1968,K,2020-09-05,440.95,Spor,Mobil Uygulama
+B0000539,Berk,Bulut,berk.bulut23@yahoo.com,+905469923277,Ankara,1971,E,2018-04-15,963.56,Kitap,Mağaza
+B0000540,Cem,Çetin,cem.cetin171@yandex.com,+905053322790,Ankara,1961,E,2017-07-14,206.52,Elektronik,Web
+B0000541,Hüseyin,Özdemir, huseyin.ozdemir1363@yandex.com ,+905591007471,Gaziantep,1984,E,2018-05-01,532.11,Spor,Mağaza
+B0000542,Enes,Yıldız,enes.yildiz1520@yandex.com,05365083066,Ankara,1976,E,2022-07-06,260.12,Ev Yaşam,Mobil Uygulama
+B0000543,Esra,Şahin,esra.sahin1163@hotmail.com,+905590952657,İstanbul,1997,K,2016-08-15,324.89,Ev Yaşam,Mağaza
+B0000544,Büşra,Yıldız,busra.yildiz1236@yahoo.com,05463872971,Adana,1998,K,2019-11-28,573.11,Kitap,Web
+B0000545,Kemal,Kaya,kemal.kaya1533@yandex.com,5555369743,Gaziantep,2004,E,2022-10-28,758.19,Elektronik,Mobil Uygulama
+B0000546,Fatma,Şimşek,fatma.simsek1499@yahoo.com,+905516874191,Diyarbakır,1998,K,2018-05-06,863.48,Kozmetik,Mağaza
+B0000547,Hasan,Şimşek,hasan.simsek33@outlook.com,+905011793768,Konya,1994,E,2018-07-22,948.12,Kitap,Mobil Uygulama
+B0000548,Fatma,Yıldırım,fatma.yildirim491@gmail.com,+905330900822,Adana,1958,K,2020-11-09,536.92,Elektronik,Mobil Uygulama
+B0000549,Furkan,Kılıç,furkan.kilic666@gmail.com,5016302801,Eskişehir,2002,E,2020-03-17,400.31,Elektronik,Web
+B0000550,Esra,Aslan,esra.aslan1067@yahoo.com,5396346250,Antalya,1991,K,2018-10-15,204.2,Spor,Mağaza
+B0000551,Ebru,Polat,ebru.polat963@outlook.com,+905515464027,İzmir,1975,K,2024-07-01,215.63,Kozmetik,Mobil Uygulama
+B0000552,Hasan,Aslan,hasan.aslan168@outlook.com,05546512736,Kayseri,1965,E,2016-12-30,2767.3,Ev Yaşam,Mağaza
+B0000553,Berk,Yılmaz, berk.yilmaz357@yandex.com ,0 (505) 592 60 08,Mersin,1990,E,2018-02-11,1723.17,Spor,Mobil Uygulama
+B0000554,Onur,Bulut,ONUR.BULUT579@YAHOO.COM,+905389908616,İstanbul,1958,E,2017-02-07,964.3,Elektronik,Mobil Uygulama
+B0000555,Zeynep,Tekin,zeynep.tekin937@yandex.com,5545553415,Antalya,1972,K,2024-02-13,1212.66,Elektronik,Web
+B0000556,Seda,Koç,seda.koc880@hotmail.com,+905306198931,Ankara,2000,K,2024-12-05,1246.03,Spor,Mağaza
+B0000557,Sibel,Koç,sibel.koc615@outlook.com,05554468786,Antalya,1982,K,2018-01-04,651.35,Kozmetik,Mobil Uygulama
+B0000558,Fatma,Kaya,fatma.kaya1220@outlook.com,+905523556701,Ankara,1992,K,2021-04-23,390.9,Ev Yaşam,Mobil Uygulama
+B0000559,Eren,Aksoy,eren.aksoy1555@icloud.com,5429630067,İstanbul,1999,E,2020-06-16,607.48,Elektronik,Mağaza
+B0000560,Merve,Doğan,merve.dogan1243@icloud.com,05355590506,Samsun,1979,K,2024-02-21,113.29,Ev Yaşam,Web
+B0000561,Gizem,Polat,GIZEM.POLAT21@GMAIL.COM,+905337530226,Antalya,1972,K,2025-08-17,2081.82,Elektronik,Mobil Uygulama
+B0000562,Murat,Kurt, murat.kurt1320@hotmail.com ,+905528593919,İzmir,1978,E,2018-08-07,1690.71,Elektronik,Web
+B0000563,Yusuf,Çetin,YUSUF.CETIN1353@ICLOUD.COM,+905550127425,İzmir,1996,E,2016-09-24,1606.72,Kitap,Web
+B0000564,Tolga,Türk,tolga.turk983@icloud.com,+905459432891,Bursa,1971,E,2019-10-29,785.34,Spor,Mağaza
+B0000565,Murat,Demir,MURAT.DEMIR364@YANDEX.COM,+905465586894,İzmir,1984,E,2016-12-11,1575.58,Spor,Web
+B0000566,Büşra,Çelik,busra.celik1524@icloud.com,+905464268565,İstanbul,1992,K,2018-02-14,386.18,Kozmetik,Mağaza
+B0000567,Nur,Acar,nur.acar1386@hotmail.com,+905072769385,Konya,1971,K,2016-03-02,459.26,Spor,Mobil Uygulama
+B0000568,Can,Erdoğan,can.erdogan111@outlook.com,0 (530) 334 70 34,Ankara,1977,E,2016-03-15,2796.02,Kitap,Mobil Uygulama
+B0000569,Ceren,Arslan,ceren.arslan316@outlook.com,+905512782281,Trabzon,1958,K,2019-03-31,780.15,Ev Yaşam,Mağaza
+B0000570,Burak,Demir,burak.demir479@hotmail.com,5064691536,İzmir,1981,E,2024-03-22,155.83,Kitap,Mobil Uygulama
+B0000571,Nur,Özdemir,nur.ozdemir27@gmail.com,+905331781008,İstanbul,2005,K,2021-06-10,620.59,Kozmetik,Web
+B0000572,Selin,Çetin,selin.cetin1697@hotmail.com,0 (535) 616 40 40,Adana,1976,K,2018-02-06,1896.23,Ev Yaşam,Mağaza
+B0000573,Ceren,Doğan,ceren.dogan69@gmail.com,05355601837,Ankara,1964,K,2022-05-22,333.28,Ev Yaşam,Mobil Uygulama
+B0000574,Furkan,Türk, furkan.turk717@yandex.com ,05440665517,İstanbul,1990,E,2023-03-07,3909.35,Spor,Web
+B0000575,Sibel,Demir,SIBEL.DEMIR1334@GMAIL.COM,0 (505) 224 56 41,Ankara,1957,K,2018-09-26,188.71,Kitap,Web
+B0000576,Serkan,Arslan,serkan.arslan930@outlook.com,5520050793,İzmir,1983,E,2016-01-15,1324.51,Ev Yaşam,Mağaza
+B0000577,İbrahim,Şahin,ibrahim.sahin1366@icloud.com,+905410596097,Adana,1971,E,2016-01-29,904.95,Kitap,Mağaza
+B0000578,Tuğba,Doğan,tugba.dogan947@yandex.com,+905300360893,Ankara,1959,K,2021-05-07,985.19,Kozmetik,Web
+B0000579,Furkan,Koç,furkan.koc506@outlook.com,5381733962,İzmir,2001,E,2016-12-07,1984.34,Ev Yaşam,Mağaza
+B0000580,Ali,Acar,ali.acar128@yahoo.com,+905056316640,İstanbul,1972,E,2022-04-13,2456.76,Ev Yaşam,Web
+B0000581,Nur,Kurt,nur.kurt1652@outlook.com,+905528670244,Ankara,1996,K,2018-10-02,1382.61,Kitap,Mağaza
+B0000582,Emine,Kaya,emine.kaya965@outlook.com,0 (501) 066 52 18,İstanbul,1982,K,2023-01-31,1196.6,Kitap,Web
+B0000583,Serkan,Korkmaz,serkan.korkmaz92@yandex.com,+905528122076,Trabzon,1989,E,2022-09-29,1111.48,Kitap,Web
+B0000584,Hatice,Kurt,hatice.kurt1423@icloud.com,+905016751810,Ankara,2000,K,2021-01-20,1276.27,Kitap,Web
+B0000585,Emine,Çetin,emine.cetin233@icloud.com,+905543046264,Ankara,1964,K,2024-03-20,522.06,Spor,Web
+B0000586,Derya,Doğan,derya.dogan109@yahoo.com,5322048911,İstanbul,1983,K,2020-11-24,689.06,Kitap,Mobil Uygulama
+B0000587,Hüseyin,Özdemir,huseyin.ozdemir1498@icloud.com,+905074647888,Antalya,1997,E,2024-02-25,505.47,Kozmetik,Mağaza
+B0000588,Ceren,Şimşek,ceren.simsek1307@yahoo.com,+905432439923,Antalya,2000,K,2023-03-30,1136.33,Kozmetik,Mağaza
+B0000589,Barış,Çetin,BARIS.CETIN1453@YAHOO.COM,+905324019171,İstanbul,1996,E,2023-03-14,117.02,Ev Yaşam,Mağaza
+B0000590,İrem,Şimşek,irem.simsek306@icloud.com,+905557792883,İzmir,1959,K,2019-08-10,2786.97,Kitap,Mobil Uygulama
+B0000591,Serkan,Eren,SERKAN.EREN1494@HOTMAIL.COM,0 (533) 737 58 51,Kayseri,2001,E,2019-11-20,150.9,Kozmetik,Mağaza
+B0000592,Ali,Kurt, ali.kurt1282@outlook.com ,+905052295105,Denizli,1997,E,2023-04-04,375.25,Kozmetik,Mobil Uygulama
+B0000593,Ali,Kaya,ali.kaya370@gmail.com,5365999106,Adana,2002,E,2021-01-16,597.03,Kitap,Mağaza
+B0000594,Ayşe,Şahin,ayse.sahin1022@yahoo.com,+905366463578,İstanbul,1996,K,2020-05-05,3260.35,Kitap,Mağaza
+B0000595,Kemal,Aydın,kemal.aydin1678@hotmail.com,+905417937144,İstanbul,1975,E,2018-11-18,1032.26,Kozmetik,Mağaza
+B0000596,Yusuf,Türk,yusuf.turk871@yandex.com,+905441453500,Gaziantep,1965,E,2023-05-16,113.55,Ev Yaşam,Web
+B0000597,Ayşe,Eren,AYSE.EREN939@HOTMAIL.COM,+905467109442,İzmir,1965,K,2016-10-07,2613.82,Elektronik,Web
+B0000598,Murat,Yıldız,murat.yildiz369@yahoo.com,+905316923906,İstanbul,1982,E,2021-04-14,958.33,Spor,Web
+B0000599,Zeynep,Korkmaz,zeynep.korkmaz850@hotmail.com,+905511748121,İzmir,1988,K,2017-09-23,2723.39,Elektronik,Mobil Uygulama
+B0000600,Berk,Aksoy,berk.aksoy1047@outlook.com,05050544765,Eskişehir,1977,E,2021-12-15,536.75,Kitap,Mağaza
+B0000601,Murat,Şimşek,murat.simsek716@outlook.com,+905391500196,İzmir,1964,E,2019-02-17,3590.81,Ev Yaşam,Mağaza
+B0000602,Derya,Aydın,derya.aydin1137@icloud.com,+905596267380,Ankara,2006,K,2018-06-15,308.7,Kitap,Mobil Uygulama
+B0000603,Furkan,Kılıç,furkan.kilic1071@gmail.com,+905547280678,İstanbul,2006,E,2018-07-11,2446.02,Kozmetik,Mobil Uygulama
+B0000604,Emre,Kılıç,emre.kilic1362@yahoo.com,+905055516014,Bursa,1999,E,2022-09-02,5705.42,Elektronik,Mobil Uygulama
+B0000605,Hasan,Yıldırım,hasan.yildirim662@icloud.com,+905066080415,İstanbul,1986,E,2025-09-07,381.96,Ev Yaşam,Web
+B0000606,Ceren,Erdoğan,ceren.erdogan1625@yandex.com,0 (535) 501 99 37,Ankara,1960,K,2020-02-27,746.39,Kozmetik,Web
+B0000607,Seda,Yıldız,seda.yildiz565@gmail.com,5422725269,İstanbul,1966,K,2016-06-19,601.14,Kozmetik,Web
+B0000608,Ayşe,Yıldırım,AYSE.YILDIRIM753@OUTLOOK.COM,+905550856656,Antalya,1979,K,2023-11-02,421.13,Kitap,Mobil Uygulama
+B0000609,Enes,Yıldırım,enes.yildirim765@outlook.com,5511437706,Konya,1959,E,2018-03-27,252.41,Kozmetik,Mağaza
+B0000610,Onur,Yıldırım,onur.yildirim611@outlook.com,+905306287307,Adana,1999,E,2021-05-03,422.16,Spor,Web
+B0000611,Pınar,Korkmaz,pinar.korkmaz500@yahoo.com,5013791773,İstanbul,1956,K,2016-12-15,2576.73,Elektronik,Web
+B0000612,Esra,Tekin,esra.tekin22@hotmail.com,05075451735,Adana,2000,K,2016-06-15,745.09,Elektronik,Mağaza
+B0000613,Mehmet,Demir,MEHMET.DEMIR218@OUTLOOK.COM,05313485106,İzmir,1968,E,2024-02-25,1435.27,Ev Yaşam,Mobil Uygulama
+B0000614,Mustafa,Aslan,mustafa.aslan235@hotmail.com,05312562986,Samsun,1984,E,2019-02-09,229.01,Ev Yaşam,Mağaza
+B0000615,Sibel,Doğan,sibel.dogan1114@outlook.com,+905389041694,Konya,2000,K,2023-03-25,801.08,Ev Yaşam,Mağaza
+B0000616,Ebru,Tekin,ebru.tekin210@icloud.com,+905388999731,Kayseri,1965,K,2019-09-27,10056.01,Kozmetik,Mağaza
+B0000617,Burcu,Demir,burcu.demir1432@outlook.com,+905519534462,İstanbul,1956,K,2021-11-26,204.52,Kitap,Mobil Uygulama
+B0000618,Melike,Özkan,melike.ozkan1239@yandex.com,+905056078100,Antalya,1989,K,2022-04-26,507.66,Kitap,Mobil Uygulama
+B0000619,Burak,Eren,burak.eren1224@yahoo.com,+905556944727,İstanbul,2003,E,2020-10-15,1670.88,Kozmetik,Mağaza
+B0000620,Dilara,Tekin, dilara.tekin846@gmail.com ,+905443193136,İstanbul,2001,K,2017-08-12,4699.03,Kitap,Mobil Uygulama
+B0000621,Kaan,Kaya, kaan.kaya1269@hotmail.com ,+905516103122,Mersin,1998,E,2016-10-25,347.26,Kozmetik,Mobil Uygulama
+B0000622,Ayşe,Kurt,ayse.kurt1140@outlook.com,+905525587181,Ankara,2002,K,2021-06-27,3023.95,Kozmetik,Web
+B0000623,Merve,Erdoğan,merve.erdogan1405@hotmail.com,+905310529977,İstanbul,1960,K,2023-12-07,1479.25,Ev Yaşam,Mağaza
+B0000624,Nur,Özkan,nur.ozkan471@outlook.com,05356873367,İstanbul,1986,K,2022-01-27,100.85,Kitap,Mobil Uygulama
+B0000625,Volkan,Tekin,volkan.tekin141@yandex.com,05440869155,İzmir,1955,E,2025-04-10,1296.94,Kozmetik,Web
+B0000626,Murat,Kaya,murat.kaya511@icloud.com,05052257054,Ankara,1964,E,2022-03-26,380.09,Kitap,Mobil Uygulama
+B0000627,Sibel,Bulut,sibel.bulut1415@yandex.com,+905523623846,İstanbul,1967,K,2016-11-28,2059.0,Kitap,Web
+B0000628,Hasan,Kılıç,hasan.kilic1150@yahoo.com,+905429459924,Ankara,1981,E,2021-10-26,157.21,Spor,Web
+B0000629,Mehmet,Kara,mehmet.kara273@gmail.com,+905323964478,Gaziantep,1990,E,2024-02-01,1333.84,Ev Yaşam,Mobil Uygulama
+B0000630,Ali,Doğan,ali.dogan498@yandex.com,+905534420756,Eskişehir,1985,E,2018-01-01,1408.24,Elektronik,Mağaza
+B0000631,Emine,Acar,emine.acar320@yandex.com,05522086332,Ankara,1989,K,2018-09-26,154.58,Kitap,Mobil Uygulama
+B0000632,Onur,Yıldız,onur.yildiz1367@yahoo.com,+905452590522,İstanbul,1987,E,2020-05-16,3836.82,Kitap,Web
+B0000633,Ahmet,Eren,ahmet.eren815@yahoo.com,+905465478590,Ankara,1997,E,2019-03-02,3052.08,Kitap,Mağaza
+B0000634,İbrahim,Kurt,ibrahim.kurt106@yandex.com,+905357889524,İstanbul,1977,E,2018-01-08,1175.03,Elektronik,Mağaza
+B0000635,Hasan,Aslan,hasan.aslan1496@gmail.com,+905057178120,Bursa,1981,E,2024-05-27,313.55,Ev Yaşam,Web
+B0000636,Eren,Tekin,EREN.TEKIN659@YANDEX.COM,05316754915,Adana,1986,E,2018-03-27,667.29,Elektronik,Mağaza
+B0000637,Nur,Erdoğan,nur.erdogan1655@yahoo.com,+905549572677,İstanbul,2006,K,2020-02-21,2062.05,Kitap,Mobil Uygulama
+B0000638,Esra,Arslan,esra.arslan196@outlook.com,+905056639122,Bursa,1979,K,2025-12-24,1385.85,Kozmetik,Mobil Uygulama
+B0000639,Enes,Korkmaz,enes.korkmaz510@gmail.com,+905330248420,Ankara,1986,E,2024-06-21,712.5,Kitap,Web
+B0000640,Zeynep,Doğan,zeynep.dogan551@icloud.com,+905067091020,Kayseri,2005,K,2019-05-11,2527.84,Ev Yaşam,Mobil Uygulama
+B0000641,Dilara,Kara,dilara.kara1510@hotmail.com,05455979014,Kayseri,2003,K,2023-09-29,1775.47,Spor,Mağaza
+B0000642,Kaan,Erdoğan,kaan.erdogan982@yahoo.com,05062134619,Ankara,1995,E,2016-11-16,2943.13,Kozmetik,Web
+B0000643,Furkan,Aksoy,furkan.aksoy1532@yahoo.com,+905553256075,Ankara,1961,E,2023-03-03,1767.96,Kitap,Mağaza
+B0000644,Kemal,Kara,KEMAL.KARA151@ICLOUD.COM,05325221706,Ankara,1971,E,2017-08-26,2634.32,Kozmetik,Mağaza
+B0000645,Emre,Korkmaz,emre.korkmaz1325@gmail.com,5337946410,İstanbul,1990,E,2018-03-13,2005.16,Elektronik,Mobil Uygulama
+B0000646,Burcu,Acar,burcu.acar1548@outlook.com,05316298085,Eskişehir,1983,K,2021-12-04,146.35,Spor,Mağaza
+B0000647,Volkan,Çetin,volkan.cetin977@yandex.com,+905310262065,İstanbul,1955,E,2017-01-01,306.62,Spor,Mobil Uygulama
+B0000648,Barış,Aslan,baris.aslan290@outlook.com,+905431724359,Trabzon,1980,E,2016-08-11,1419.68,Kozmetik,Web
+B0000649,Ayşe,Şimşek,AYSE.SIMSEK779@YANDEX.COM,5451626218,Mersin,1993,K,2025-08-02,226.13,Kitap,Mobil Uygulama
+B0000650,Selin,Şahin,selin.sahin343@hotmail.com,05334407082,Eskişehir,2005,K,2018-03-24,1239.01,Kitap,Web
+B0000651,Elif,Şimşek, elif.simsek245@gmail.com ,05056779863,İzmir,1999,K,2018-12-31,688.92,Spor,Mobil Uygulama
+B0000652,Barış,Çetin, baris.cetin1658@icloud.com ,+905440227519,Bursa,1971,E,2023-02-12,490.91,Ev Yaşam,Mobil Uygulama
+B0000653,Murat,Acar, murat.acar1527@yahoo.com ,+905351192801,Konya,1992,E,2016-02-16,1543.43,Spor,Mağaza
+B0000654,Ali,Doğan,ali.dogan62@gmail.com,+905558175881,İzmir,1958,E,2021-11-11,874.67,Ev Yaşam,Mobil Uygulama
+B0000655,Burak,Türk, burak.turk1403@gmail.com ,+905353211751,Bursa,1996,E,2022-11-06,953.42,Kitap,Mağaza
+B0000656,Hasan,Aslan,hasan.aslan799@hotmail.com,+905369148592,İzmir,1961,E,2016-01-16,1071.33,Spor,Mağaza
+B0000657,Mehmet,Güneş,mehmet.gunes727@icloud.com,5539365344,Ankara,2005,E,2024-02-27,279.67,Ev Yaşam,Web
+B0000658,Dilara,Özkan,dilara.ozkan1245@gmail.com,+905540158518,İstanbul,1973,K,2023-09-11,1444.62,Kozmetik,Mobil Uygulama
+B0000659,Volkan,Yıldırım,volkan.yildirim1185@hotmail.com,+905385390470,İstanbul,1996,E,2023-11-16,1033.34,Kozmetik,Web
+B0000660,Hasan,Kara,hasan.kara670@yahoo.com,+905016930310,Mersin,1997,E,2023-07-19,306.31,Elektronik,Mobil Uygulama
+B0000661,Seda,Kaya,seda.kaya1356@hotmail.com,+905424232903,İzmir,1982,K,2022-04-23,672.24,Ev Yaşam,Mağaza
+B0000662,Oğuz,Çelik,oguz.celik1205@yandex.com,5552307873,Eskişehir,2004,E,2020-10-28,487.45,Elektronik,Mağaza
+B0000663,Murat,Aksoy,murat.aksoy681@gmail.com,5440207857,Gaziantep,1979,E,2017-09-29,8811.72,Ev Yaşam,Mobil Uygulama
+B0000664,Esra,Tekin,esra.tekin337@hotmail.com,+905363182323,Antalya,1972,K,2019-08-07,1786.57,Ev Yaşam,Mobil Uygulama
+B0000665,Cem,Polat,cem.polat761@gmail.com,05424752619,Bursa,1998,E,2017-06-28,1707.84,Elektronik,Web
+B0000666,Hatice,Eren,hatice.eren400@hotmail.com,05388266599,İstanbul,1972,K,2023-12-27,9001.48,Kozmetik,Mobil Uygulama
+B0000667,Volkan,Aydın,volkan.aydin858@yahoo.com,05435858188,İstanbul,1996,E,2023-08-12,873.97,Spor,Web
+B0000668,Onur,Öztürk,onur.ozturk1485@hotmail.com,+905462347247,Adana,1995,E,2019-09-08,4887.23,Kitap,Mağaza
+B0000669,Emre,Korkmaz,emre.korkmaz640@yandex.com,+905383671652,İstanbul,1960,E,2016-09-28,1340.8,Ev Yaşam,Mağaza
+B0000670,Zeynep,Polat,ZEYNEP.POLAT185@YAHOO.COM,+905593783339,Konya,1967,K,2025-07-17,283.34,Spor,Mağaza
+B0000671,Nur,Acar,nur.acar1050@gmail.com,+905384541151,Ankara,1982,K,2020-02-04,6482.83,Spor,Mobil Uygulama
+B0000672,Hasan,Aydın,hasan.aydin1158@yahoo.com,+905420479916,Konya,1958,E,2018-02-15,1063.08,Elektronik,Mobil Uygulama
+B0000673,Gizem,Özdemir,gizem.ozdemir969@yandex.com,+905425743147,İzmir,1957,K,2019-04-11,965.22,Ev Yaşam,Mobil Uygulama
+B0000674,Ahmet,Demir,ahmet.demir1023@icloud.com,05058883124,Bursa,1998,E,2017-01-26,902.42,Ev Yaşam,Web
+B0000675,Zeynep,Çelik,zeynep.celik1450@yahoo.com,+905310962337,Mersin,1959,K,2023-08-27,7539.52,Spor,Mobil Uygulama
+B0000676,Selin,Yıldırım,selin.yildirim1221@hotmail.com,0 (559) 043 90 53,İzmir,2000,K,2021-02-24,94.29,Kozmetik,Web
+B0000677,Kaan,Çelik,kaan.celik580@hotmail.com,+905396414227,İstanbul,1979,E,2016-11-23,4233.81,Elektronik,Mağaza
+B0000678,Merve,Polat,MERVE.POLAT936@GMAIL.COM,+905333435249,İstanbul,1985,K,2020-10-04,9694.58,Kozmetik,Mağaza
+B0000679,Yusuf,Tekin,yusuf.tekin860@outlook.com,0 (535) 671 42 48,Samsun,1960,E,2017-11-01,707.97,Spor,Mobil Uygulama
+B0000680,Emre,Doğan,emre.dogan649@hotmail.com,+905311917207,Gaziantep,1995,E,2020-12-10,1478.97,Elektronik,Web
+B0000681,Ali,Korkmaz,ali.korkmaz1065@icloud.com,+905366025471,Mersin,1967,E,2017-02-11,1027.32,Elektronik,Mağaza
+B0000682,Derya,Çelik,derya.celik1209@icloud.com,05529423754,İstanbul,2000,K,2016-02-28,704.9,Spor,Mobil Uygulama
+B0000683,Melike,Kurt, melike.kurt944@icloud.com ,5307231584,Diyarbakır,1979,K,2019-01-03,1348.4,Ev Yaşam,Mağaza
+B0000684,Murat,Demir,MURAT.DEMIR1640@GMAIL.COM,+905516163547,Adana,1990,E,2019-09-06,640.12,Kozmetik,Mobil Uygulama
+B0000685,Büşra,Kurt,busra.kurt685@yandex.com,5300559575,Antalya,1962,K,2024-05-18,838.09,Kitap,Mobil Uygulama
+B0000686,Kaan,Güneş,kaan.gunes340@gmail.com,05527570826,Antalya,1974,E,2021-09-18,55.0,Elektronik,Mağaza
+B0000687,Serkan,Özkan,serkan.ozkan31@outlook.com,5397064433,Bursa,2000,E,2020-04-26,1812.29,Kozmetik,Mağaza
+B0000688,Kemal,Çelik,kemal.celik256@icloud.com,+905550873812,Antalya,1985,E,2017-08-30,405.71,Elektronik,Mobil Uygulama
+B0000689,Onur,Aslan,onur.aslan901@gmail.com,0 (545) 872 04 67,İzmir,2002,E,2020-09-08,1958.39,Kitap,Mağaza
+B0000690,Hasan,Özdemir,hasan.ozdemir641@yandex.com,+905410160022,Gaziantep,1974,E,2022-07-05,2517.45,Kitap,Mobil Uygulama
+B0000691,Furkan,Kurt,furkan.kurt1213@icloud.com,+905424639469,Ankara,1955,E,2024-11-24,1220.98,Kitap,Mobil Uygulama
+B0000692,Hasan,Demir,hasan.demir524@gmail.com,+905557594050,Gaziantep,1988,E,2017-05-26,1892.37,Elektronik,Web
+B0000693,Elif,Yıldırım,elif.yildirim1290@hotmail.com,05511300850,İzmir,1962,K,2017-04-27,874.14,Ev Yaşam,Mobil Uygulama
+B0000694,Selin,Aydın,selin.aydin1673@hotmail.com,0 (553) 168 83 89,Ankara,1975,K,2021-12-16,2972.63,Spor,Web
+B0000695,Ahmet,Şimşek,ahmet.simsek421@outlook.com,5313190166,Bursa,1968,E,2020-04-28,674.16,Kozmetik,Mobil Uygulama
+B0000696,Selin,Eren,selin.eren395@gmail.com,+905389938856,Adana,1975,K,2023-11-26,286.1,Spor,Mağaza
+B0000697,Kemal,Demir,kemal.demir266@icloud.com,5322791519,İzmir,1984,E,2024-08-27,1205.81,Spor,Web
+B0000698,Dilara,Kılıç,dilara.kilic989@gmail.com,0 (545) 183 00 95,İstanbul,1980,K,2022-11-07,608.07,Kitap,Web
+B0000699,Ahmet,Şahin,ahmet.sahin943@yandex.com,+905337539671,Adana,1960,E,2018-05-07,1854.72,Ev Yaşam,Mobil Uygulama
+B0000700,Zeynep,Çelik,ZEYNEP.CELIK130@HOTMAIL.COM,05076302608,İstanbul,1993,K,2017-05-18,1423.09,Spor,Mobil Uygulama
+B0000701,Can,Tekin,can.tekin200@yahoo.com,05397948041,İzmir,1986,E,2024-02-03,669.21,Spor,Mağaza
+B0000702,Tolga,Koç,TOLGA.KOC455@ICLOUD.COM,05462778794,İstanbul,2006,E,2023-05-01,231.67,Kozmetik,Mobil Uygulama
+B0000703,Kemal,Demir,kemal.demir1297@yandex.com,05018190690,Bursa,1998,E,2017-12-13,536.49,Kitap,Web
+B0000704,Ahmet,Aydın,ahmet.aydin147@icloud.com,+905364908891,Kayseri,1957,E,2019-05-30,1936.68,Elektronik,Mağaza
+B0000705,Aslı,Korkmaz,asli.korkmaz658@yandex.com,+905017207760,Denizli,1955,K,2017-11-27,313.85,Elektronik,Mobil Uygulama
+B0000706,Ceren,Aslan,ceren.aslan934@gmail.com,+905385719093,Konya,1986,K,2020-01-04,1336.25,Spor,Web
+B0000707,Burak,Erdoğan,burak.erdogan1626@outlook.com,5304642369,İstanbul,1956,E,2023-04-19,1111.35,Ev Yaşam,Mağaza
+B0000708,Ayşe,Aksoy,AYSE.AKSOY6@YANDEX.COM,+905059250699,Mersin,1978,K,2024-08-26,172.38,Elektronik,Web
+B0000709,Oğuz,Demir,OGUZ.DEMIR417@OUTLOOK.COM,+905311623146,İstanbul,1972,E,2023-04-18,1629.61,Kozmetik,Mobil Uygulama
+B0000710,Hatice,Demir,hatice.demir775@yandex.com,+905439726172,İzmir,1961,K,2016-04-22,1076.08,Elektronik,Mağaza
+B0000711,Emre,Çetin, emre.cetin530@outlook.com ,5427386860,Eskişehir,1969,E,2018-08-16,1106.11,Elektronik,Web
+B0000712,Tolga,Çetin,tolga.cetin754@hotmail.com,+905515325858,Ankara,1983,E,2023-07-10,3777.41,Kitap,Web
+B0000713,Hatice,Şahin,hatice.sahin60@gmail.com,+905387423923,İzmir,2002,K,2018-05-08,4397.21,Kozmetik,Mobil Uygulama
+B0000714,İbrahim,Güneş,ibrahim.gunes274@hotmail.com,+905420694375,Gaziantep,1961,E,2018-04-01,1144.76,Elektronik,Mobil Uygulama
+B0000715,Gizem,Şahin,gizem.sahin327@icloud.com,+905541094845,Ankara,1983,K,2017-12-18,811.27,Elektronik,Mobil Uygulama
+B0000716,Gizem,Tekin,gizem.tekin701@icloud.com,0 (538) 709 52 01,Samsun,1984,K,2018-05-17,1313.61,Kozmetik,Mobil Uygulama
+B0000717,Ahmet,Koç,ahmet.koc63@yandex.com,+905333869555,Gaziantep,1972,E,2021-01-16,1609.0,Elektronik,Mağaza
+B0000718,Ayşe,Öztürk,ayse.ozturk80@yahoo.com,+905454914977,Adana,1993,K,2025-09-16,49.28,Elektronik,Web
+B0000719,Hatice,Koç,hatice.koc1581@yandex.com,+905595541127,İstanbul,1997,K,2017-12-30,9523.53,Kitap,Web
+B0000720,Melike,Doğan,melike.dogan1535@yandex.com,+905596570296,Ankara,1970,K,2019-03-10,2646.11,Kozmetik,Web
+B0000721,Hatice,Kurt,hatice.kurt1603@icloud.com,+905391031919,Adana,1978,K,2025-02-11,596.34,Spor,Web
+B0000722,Zeynep,Eren,zeynep.eren1272@icloud.com,+905054941411,Antalya,1973,K,2021-05-14,209.74,Kitap,Mobil Uygulama
+B0000723,Mehmet,Koç, mehmet.koc1536@hotmail.com ,05303979003,İstanbul,1987,E,2017-09-17,3686.44,Kozmetik,Web
+B0000724,Onur,Yıldırım,onur.yildirim97@icloud.com,05353067465,Mersin,1987,E,2019-08-21,1757.38,Spor,Web
+B0000725,Yusuf,Özkan,yusuf.ozkan1048@gmail.com,+905460797234,Konya,1978,E,2019-06-18,409.95,Kozmetik,Web
+B0000726,Büşra,Güneş,busra.gunes1563@icloud.com,+905315004837,Kayseri,1992,K,2017-05-13,4244.56,Spor,Mobil Uygulama
+B0000727,Kemal,Kurt, kemal.kurt1547@gmail.com ,+905391909785,İstanbul,1972,E,2020-04-25,437.81,Elektronik,Mağaza
+B0000728,Gizem,Koç,gizem.koc1504@gmail.com,+905351043629,Bursa,1992,K,2023-05-04,194.09,Kitap,Mobil Uygulama
+B0000729,Onur,Aslan,onur.aslan1081@icloud.com,+905309339049,Trabzon,1997,E,2023-10-09,170.63,Ev Yaşam,Mağaza
+B0000730,Eren,Güneş,EREN.GUNES954@OUTLOOK.COM,+905388284808,Ankara,1997,E,2024-03-14,4558.53,Kozmetik,Web
+B0000731,Cem,Türk,cem.turk488@hotmail.com,0 (546) 375 71 21,İstanbul,1996,E,2019-07-20,337.76,Elektronik,Mağaza
+B0000732,Barış,Türk,baris.turk1508@icloud.com,+905597568270,Gaziantep,1982,E,2025-03-31,865.83,Kitap,Web
+B0000733,Emre,Kurt,emre.kurt1561@icloud.com,+905551241220,İstanbul,1966,E,2016-02-04,1047.67,Spor,Mobil Uygulama
+B0000734,Pınar,Doğan,pinar.dogan253@yahoo.com,+905385127405,Diyarbakır,1974,K,2019-06-25,2573.3,Kitap,Mağaza
+B0000735,Fatma,Özkan,fatma.ozkan677@yahoo.com,05437863647,Bursa,1967,K,2019-01-07,1701.85,Ev Yaşam,Mağaza
+B0000736,Hatice,Yıldırım,hatice.yildirim153@gmail.com,+905312757426,İstanbul,1985,K,2021-09-01,2549.59,Spor,Web
+B0000737,Emre,Şimşek,emre.simsek728@gmail.com,+905533014523,Samsun,1963,E,2021-10-04,3138.93,Elektronik,Mağaza
+B0000738,Ali,Aksoy,ali.aksoy7@yahoo.com,+905320451437,Konya,1958,E,2019-11-18,2639.13,Ev Yaşam,Mobil Uygulama
+B0000739,Onur,Kılıç,onur.kilic837@icloud.com,0 (532) 123 20 02,İstanbul,1993,E,2024-09-02,440.68,Spor,Mobil Uygulama
+B0000740,Yusuf,Çetin,yusuf.cetin1623@icloud.com,05555067192,Bursa,1994,E,2018-07-11,660.86,Ev Yaşam,Web
+B0000741,Hasan,Yıldırım,hasan.yildirim540@yandex.com,+905466843405,İstanbul,1978,E,2023-02-12,497.03,Ev Yaşam,Mobil Uygulama
+B0000742,Oğuz,Polat,oguz.polat1180@outlook.com,+905533039703,Mersin,1994,E,2022-09-23,1564.48,Elektronik,Mağaza
+B0000743,Kaan,Aksoy,kaan.aksoy107@outlook.com,+905313348445,Ankara,1989,E,2020-01-11,358.93,Ev Yaşam,Mağaza
+B0000744,Volkan,Demir,volkan.demir1683@yandex.com,+905453988704,Adana,1962,E,2016-03-29,32.21,Elektronik,Mağaza
+B0000745,Burcu,Polat,burcu.polat1577@yahoo.com,+905425045682,İstanbul,2004,K,2017-07-07,404.6,Ev Yaşam,Mağaza
+B0000746,Cem,Erdoğan,cem.erdogan1541@yahoo.com,5432288233,Mersin,1972,E,2025-05-23,670.71,Kitap,Mobil Uygulama
+B0000747,İrem,Şimşek,irem.simsek976@gmail.com,5381566909,Konya,1962,K,2024-10-29,3495.72,Ev Yaşam,Web
+B0000748,Barış,Güneş,baris.gunes1141@icloud.com,5077944652,Samsun,1974,E,2023-12-13,2268.61,Ev Yaşam,Mağaza
+B0000749,Aslı,Yılmaz,asli.yilmaz1397@yandex.com,05458488321,İstanbul,1969,K,2017-06-13,498.44,Spor,Mobil Uygulama
+B0000750,Mustafa,Özdemir,MUSTAFA.OZDEMIR584@GMAIL.COM,+905428018783,Gaziantep,2002,E,2023-02-13,1383.55,Kozmetik,Mobil Uygulama
+B0000751,Ebru,Kaya,ebru.kaya1358@gmail.com,+905365584011,Konya,1967,K,2025-10-09,795.97,Ev Yaşam,Web
+B0000752,Burcu,Bulut,burcu.bulut305@outlook.com,+905393290613,İstanbul,1963,K,2025-10-11,262.15,Kozmetik,Mobil Uygulama
+B0000753,Onur,Tekin,ONUR.TEKIN848@OUTLOOK.COM,5393760199,Ankara,1979,E,2022-02-16,4074.22,Spor,Web
+B0000754,Dilara,Korkmaz,dilara.korkmaz1540@hotmail.com,+905321548484,İzmir,1966,K,2018-05-14,650.98,Ev Yaşam,Mağaza
+B0000755,Derya,Kurt,derya.kurt1151@gmail.com,+905352860199,Eskişehir,1975,K,2024-09-11,1329.3,Spor,Web
+B0000756,Volkan,Kılıç,volkan.kilic802@icloud.com,+905319880098,İstanbul,1956,E,2025-07-01,353.03,Kozmetik,Web
+B0000757,Gizem,Aslan,GIZEM.ASLAN478@ICLOUD.COM,+905460614019,Ankara,1993,K,2019-02-09,1478.6,Kozmetik,Mobil Uygulama
+B0000758,İrem,Doğan, irem.dogan1020@outlook.com ,+905593843481,Adana,1993,K,2018-10-01,158.92,Spor,Mobil Uygulama
+B0000759,Emine,Yılmaz,emine.yilmaz1576@yahoo.com,+905383731567,Konya,1985,K,2019-10-15,1028.51,Elektronik,Mağaza
+B0000760,Murat,Polat,murat.polat169@hotmail.com,+905057507648,Samsun,1958,E,2021-03-19,1408.72,Elektronik,Mobil Uygulama
+B0000761,Dilara,Çelik,dilara.celik419@outlook.com,05536118094,Denizli,1963,K,2022-07-06,513.45,Kozmetik,Mobil Uygulama
+B0000762,Furkan,Acar,furkan.acar189@hotmail.com,0 (532) 885 18 57,İzmir,2002,E,2020-09-12,4213.93,Ev Yaşam,Mağaza
+B0000763,Tuğba,Demir,tugba.demir1604@icloud.com,0 (551) 978 95 73,Bursa,1976,K,2018-02-06,260.69,Spor,Mobil Uygulama
+B0000764,Eren,Özkan,eren.ozkan1194@yandex.com,+905306422494,İzmir,1956,E,2016-09-03,957.67,Ev Yaşam,Mobil Uygulama
+B0000765,Onur,Aydın,onur.aydin1241@gmail.com,+905546042917,Samsun,1986,E,2018-05-14,832.31,Kozmetik,Mağaza
+B0000766,İbrahim,Şimşek,ibrahim.simsek800@outlook.com,0 (539) 554 63 94,Adana,1968,E,2025-02-08,937.42,Kozmetik,Mobil Uygulama
+B0000767,Gizem,Aksoy,gizem.aksoy1330@icloud.com,+905355292338,İzmir,1986,K,2022-09-05,493.15,Ev Yaşam,Web
+B0000768,Büşra,Çelik,busra.celik784@gmail.com,+905462358136,Samsun,1992,K,2022-05-11,748.64,Ev Yaşam,Web
+B0000769,Hatice,Acar,hatice.acar729@gmail.com,05362865667,İzmir,1968,K,2019-03-06,391.84,Spor,Mağaza
+B0000770,Sibel,Kurt,SIBEL.KURT1177@YAHOO.COM,0 (538) 303 84 01,Bursa,1976,K,2017-01-08,783.41,Ev Yaşam,Mağaza
+B0000771,Esra,Şimşek,esra.simsek818@hotmail.com,+905385927680,Eskişehir,1993,K,2016-01-18,433.83,Ev Yaşam,Web
+B0000772,Derya,Aslan,derya.aslan1570@icloud.com,+905056261130,İstanbul,1997,K,2021-04-05,891.2,Ev Yaşam,Web
+B0000773,Enes,Doğan,enes.dogan1372@gmail.com,0 (546) 101 30 50,İstanbul,1999,E,2023-08-31,4217.72,Spor,Mobil Uygulama
+B0000774,Tuğba,Kılıç,tugba.kilic1230@gmail.com,05449986275,İzmir,1957,K,2019-08-15,481.86,Ev Yaşam,Mobil Uygulama
+B0000775,Merve,Polat,merve.polat1649@gmail.com,+905592442949,Samsun,1987,K,2020-12-31,652.51,Spor,Mağaza
+B0000776,Elif,Öztürk,elif.ozturk110@icloud.com,+905320591633,İstanbul,1985,K,2025-12-20,564.2,Ev Yaşam,Web
+B0000777,Melike,Öztürk,melike.ozturk152@gmail.com,05554664426,Mersin,1982,K,2020-12-27,1262.24,Elektronik,Mağaza
+B0000778,Dilara,Aydın,dilara.aydin1121@yahoo.com,+905065389669,Antalya,2003,K,2018-05-25,2396.73,Elektronik,Mağaza
+B0000779,Enes,Kara,enes.kara1381@yandex.com,+905436585480,İstanbul,1971,E,2018-01-13,423.04,Spor,Mağaza
+B0000780,Ceren,Aksoy,ceren.aksoy1074@yahoo.com,+905522765374,İstanbul,2003,K,2025-05-05,7827.99,Kitap,Web
+B0000781,Merve,Korkmaz,merve.korkmaz945@hotmail.com,+905073297159,İstanbul,1970,K,2019-01-05,601.55,Ev Yaşam,Mağaza
+B0000782,Volkan,Polat,volkan.polat683@hotmail.com,+905597004700,Ankara,1980,E,2025-10-15,442.45,Kitap,Mobil Uygulama
+B0000783,İrem,Güneş,irem.gunes367@gmail.com,+905012936540,Kayseri,1995,K,2022-02-19,524.44,Ev Yaşam,Mağaza
+B0000784,Nur,Aksoy,nur.aksoy682@hotmail.com,05468363761,Konya,1961,K,2019-02-04,406.18,Kitap,Web
+B0000785,Berk,Aslan,berk.aslan1057@yahoo.com,+905010019878,Gaziantep,1955,E,2023-08-21,133.9,Ev Yaşam,Mağaza
+B0000786,Zeynep,Aksoy,zeynep.aksoy344@gmail.com,+905351920199,İstanbul,1996,K,2025-09-18,965.76,Ev Yaşam,Mağaza
+B0000787,Eren,Acar, eren.acar79@outlook.com ,0 (532) 441 16 04,Ankara,1990,E,2017-09-16,1097.75,Ev Yaşam,Mağaza
+B0000788,Pınar,Öztürk,pinar.ozturk1249@yandex.com,5421962842,Konya,1991,K,2019-01-20,794.18,Kitap,Mobil Uygulama
+B0000789,Büşra,Çelik,BUSRA.CELIK394@YANDEX.COM,5320534743,Konya,1963,K,2016-05-10,2184.83,Ev Yaşam,Web
+B0000790,Esra,Kurt,esra.kurt133@outlook.com,+905053164155,İzmir,1984,K,2020-10-31,829.98,Ev Yaşam,Mobil Uygulama
+B0000791,Gizem,Şahin,gizem.sahin647@gmail.com,+905537507615,İstanbul,1977,K,2021-09-17,1237.95,Spor,Mobil Uygulama
+B0000792,Berk,Aydın,berk.aydin75@hotmail.com,+905327369604,Gaziantep,1990,E,2020-07-23,560.88,Elektronik,Mağaza
+B0000793,Ceren,Yıldız,ceren.yildiz1460@icloud.com,+905061568748,Adana,1990,K,2024-10-21,1029.02,Ev Yaşam,Web
+B0000794,Seda,Yıldırım,seda.yildirim1545@yahoo.com,05419794239,Denizli,1974,K,2024-05-10,290.13,Spor,Web
+B0000795,İrem,Erdoğan,irem.erdogan771@icloud.com,05014230188,Trabzon,1991,K,2023-02-27,1984.27,Kozmetik,Mobil Uygulama
+B0000796,İrem,Doğan,irem.dogan249@gmail.com,05593724435,Konya,1978,K,2016-12-15,2831.59,Kozmetik,Web
+B0000797,Selin,Aslan,selin.aslan1382@icloud.com,05535580812,Eskişehir,1982,K,2025-04-30,1988.51,Kitap,Web
+B0000798,Burcu,Aksoy,burcu.aksoy1317@outlook.com,+905363109152,Bursa,1980,K,2025-05-08,4082.26,Kitap,Mağaza
+B0000799,İrem,Yıldız,irem.yildiz755@yandex.com,+905551965367,İzmir,1976,K,2018-10-03,286.85,Elektronik,Mobil Uygulama
+B0000800,Tuğba,Kara,tugba.kara208@outlook.com,0 (544) 603 78 67,İstanbul,2003,K,2018-05-06,1835.34,Spor,Mağaza
+B0000801,Volkan,Aksoy,volkan.aksoy967@gmail.com,+905430259723,İstanbul,1980,E,2024-07-16,997.82,Kozmetik,Mağaza
+B0000802,Oğuz,Bulut,oguz.bulut691@yandex.com,+905469646552,Bursa,2004,E,2019-07-09,999.56,Spor,Mağaza
+B0000803,Tolga,Özkan,tolga.ozkan710@hotmail.com,+905439844990,Mersin,1961,E,2022-05-11,515.32,Spor,Mobil Uygulama
+B0000804,Mehmet,Aydın,mehmet.aydin1072@outlook.com,+905412459549,İstanbul,1988,E,2020-11-24,400.86,Kitap,Mobil Uygulama
+B0000805,Ebru,Demir,ebru.demir351@icloud.com,+905362076963,Kayseri,1968,K,2021-02-14,160.03,Ev Yaşam,Mağaza
+B0000806,Ali,Demir,ali.demir563@yahoo.com,05446591487,İzmir,1991,E,2024-04-10,1380.16,Kitap,Web
+B0000807,Fatma,Polat,fatma.polat452@yahoo.com,0 (542) 103 22 84,Kayseri,1992,K,2021-12-21,2635.66,Ev Yaşam,Mobil Uygulama
+B0000808,Berk,Eren,berk.eren468@icloud.com,+905335992918,Bursa,2006,E,2017-08-19,3715.34,Kitap,Mobil Uygulama
+B0000809,Tolga,Korkmaz,TOLGA.KORKMAZ822@ICLOUD.COM,05515508796,Ankara,1978,E,2018-08-31,2981.2,Ev Yaşam,Mobil Uygulama
+B0000810,Büşra,Şimşek,busra.simsek1308@yahoo.com,0 (538) 755 11 44,Ankara,1965,K,2025-01-01,1302.48,Kitap,Mağaza
+B0000811,Ceren,Yıldız,ceren.yildiz1412@hotmail.com,+905592887256,Konya,1997,K,2021-06-03,327.52,Spor,Mobil Uygulama
+B0000812,Ali,Erdoğan,ali.erdogan664@yandex.com,+905512211412,İstanbul,1956,E,2021-12-24,442.47,Elektronik,Mobil Uygulama
+B0000813,Yusuf,Çetin, yusuf.cetin955@yahoo.com ,+905521022842,Ankara,1962,E,2016-10-04,517.27,Elektronik,Web
+B0000814,Onur,Kaya,onur.kaya773@yandex.com,05463635117,Ankara,1965,E,2024-12-15,244.4,Kitap,Mobil Uygulama
+B0000815,Mustafa,Güneş,mustafa.gunes636@yandex.com,0 (552) 854 50 24,Gaziantep,1965,E,2025-12-13,711.48,Spor,Mobil Uygulama
+B0000816,Pınar,Korkmaz,pinar.korkmaz432@hotmail.com,5310541989,Denizli,1967,K,2021-10-08,5455.89,Ev Yaşam,Mobil Uygulama
+B0000817,Murat,Kaya,murat.kaya801@yahoo.com,05557999801,İstanbul,1978,E,2025-08-28,229.32,Spor,Web
+B0000818,Emine,Tekin,emine.tekin913@yandex.com,+905465701930,Adana,1989,K,2023-05-15,444.87,Spor,Web
+B0000819,Merve,Özkan,merve.ozkan1399@outlook.com,+905018009228,Ankara,2001,K,2020-06-13,2247.62,Elektronik,Mobil Uygulama
+B0000820,Esra,Türk,esra.turk619@yandex.com,05540647500,İzmir,1986,K,2023-11-28,156.85,Elektronik,Mobil Uygulama
+B0000821,Sibel,Koç,sibel.koc546@hotmail.com,0 (533) 564 81 93,Ankara,1996,K,2017-10-22,543.82,Ev Yaşam,Mağaza
+B0000822,Mehmet,Özkan,mehmet.ozkan104@icloud.com,+905011603649,Mersin,2005,E,2024-06-17,2994.77,Kitap,Mobil Uygulama
+B0000823,Nur,Çelik,NUR.CELIK199@GMAIL.COM,+905384050656,Gaziantep,1992,K,2024-02-11,168.94,Kozmetik,Mobil Uygulama
+B0000824,Elif,Güneş,ELIF.GUNES267@YAHOO.COM,+905074431623,Antalya,1967,K,2023-05-03,2503.8,Elektronik,Mağaza
+B0000825,Kaan,Doğan,kaan.dogan195@hotmail.com,+905448348950,Eskişehir,1963,E,2021-04-27,816.59,Elektronik,Web
+B0000826,Cem,Erdoğan,cem.erdogan638@icloud.com,+905329412026,Ankara,1989,E,2021-11-19,284.12,Elektronik,Mağaza
+B0000827,Derya,Tekin,derya.tekin948@icloud.com,+905068606614,İstanbul,1986,K,2023-03-09,180.1,Kitap,Mobil Uygulama
+B0000828,İrem,Yıldız,IREM.YILDIZ449@ICLOUD.COM,05364101005,İzmir,1997,K,2020-10-12,6753.84,Ev Yaşam,Mağaza
+B0000829,İbrahim,Aksoy,ibrahim.aksoy523@yahoo.com,05551258174,İstanbul,2003,E,2020-03-24,1283.79,Ev Yaşam,Mobil Uygulama
+B0000830,Hatice,Yılmaz,hatice.yilmaz176@yandex.com,+905545002728,Ankara,1975,K,2025-07-23,459.52,Kitap,Mobil Uygulama
+B0000831,Ahmet,Korkmaz,ahmet.korkmaz1280@icloud.com,5559476625,İstanbul,1969,E,2020-07-31,123.18,Kitap,Mobil Uygulama
+B0000832,Barış,Kılıç,baris.kilic920@gmail.com,+905358023474,Gaziantep,1976,E,2017-02-01,1250.37,Elektronik,Mağaza
+B0000833,Fatma,Aydın,fatma.aydin1040@outlook.com,+905079535002,Bursa,2006,K,2024-01-05,1431.03,Spor,Mağaza
+B0000834,Pınar,Bulut,pinar.bulut1617@gmail.com,+905397463177,Konya,1998,K,2023-05-31,1675.38,Elektronik,Web
+B0000835,Fatma,Yılmaz,FATMA.YILMAZ1481@ICLOUD.COM,+905517632719,İstanbul,1970,K,2021-03-10,465.42,Kitap,Mobil Uygulama
+B0000836,Murat,Korkmaz,murat.korkmaz810@outlook.com,5062256374,Adana,1985,E,2019-10-19,884.04,Kitap,Mobil Uygulama
+B0000837,Furkan,Eren,furkan.eren352@hotmail.com,0 (551) 672 10 38,Bursa,1976,E,2023-12-28,404.1,Kozmetik,Mağaza
+B0000838,Merve,Tekin,merve.tekin1127@hotmail.com,0 (554) 707 68 92,Adana,2005,K,2024-07-05,1396.88,Spor,Mobil Uygulama
+B0000839,İrem,Çetin,irem.cetin1590@outlook.com,+905523009249,Ankara,1960,K,2016-12-27,940.38,Ev Yaşam,Mağaza
+B0000840,Burcu,Aksoy,BURCU.AKSOY1130@YANDEX.COM,+905438977547,İstanbul,2005,K,2021-08-22,6028.02,Ev Yaşam,Mağaza
+B0000841,Furkan,Erdoğan,furkan.erdogan1042@hotmail.com,+905541455555,İzmir,1994,E,2019-05-27,3934.81,Kitap,Web
+B0000842,Murat,Türk,murat.turk876@hotmail.com,+905055340836,Antalya,1967,E,2023-09-12,467.47,Ev Yaşam,Mobil Uygulama
+B0000843,Merve,Kara,merve.kara1157@yandex.com,+905548159377,Mersin,1998,K,2017-04-18,431.71,Kitap,Mobil Uygulama
+B0000844,Murat,Yılmaz,murat.yilmaz607@gmail.com,+905067350172,Samsun,1968,E,2019-02-12,2774.2,Elektronik,Mobil Uygulama
+B0000845,Serkan,Şahin,serkan.sahin120@outlook.com,0 (532) 002 38 09,İzmir,1955,E,2019-03-02,1374.91,Kozmetik,Mağaza
+B0000846,Esra,Eren,esra.eren1026@yahoo.com,05556088056,Konya,1969,K,2023-06-14,2037.58,Kitap,Mobil Uygulama
+B0000847,Derya,Güneş,derya.gunes286@outlook.com,+905425361676,Ankara,1997,K,2024-07-21,168.24,Kozmetik,Web
+B0000848,Can,Kurt,can.kurt1253@yandex.com,05522663413,Gaziantep,1976,E,2024-10-06,377.57,Spor,Mobil Uygulama
+B0000849,Dilara,Öztürk,dilara.ozturk12@hotmail.com,0 (553) 370 19 11,Mersin,1973,K,2020-05-07,568.35,Spor,Web
+B0000850,Dilara,Doğan,DILARA.DOGAN430@YAHOO.COM,5459114523,Trabzon,1963,K,2018-05-01,2580.21,Spor,Web
+B0000851,Zeynep,Kara,zeynep.kara155@yahoo.com,0 (552) 164 28 47,İstanbul,1997,K,2019-08-29,752.72,Kitap,Mağaza
+B0000852,Enes,Arslan,enes.arslan1293@gmail.com,0 (531) 793 31 38,İstanbul,1976,E,2023-02-04,1911.65,Elektronik,Mobil Uygulama
+B0000853,Furkan,Güneş,furkan.gunes1002@yahoo.com,+905535447641,Ankara,1961,E,2022-10-31,1486.22,Ev Yaşam,Mobil Uygulama
+B0000854,Enes,Aydın,enes.aydin254@icloud.com,05358602883,Bursa,2001,E,2018-05-25,220.29,Elektronik,Mobil Uygulama
+B0000855,Emre,Şimşek,emre.simsek1024@icloud.com,+905075482857,Eskişehir,1981,E,2021-04-11,446.43,Ev Yaşam,Mağaza
+B0000856,Dilara,Şimşek,dilara.simsek122@hotmail.com,+905071589615,Bursa,1989,K,2023-07-30,4858.35,Kozmetik,Mobil Uygulama
+B0000857,Emine,Kara,emine.kara1257@outlook.com,+905013044888,Ankara,1995,K,2016-04-28,680.2,Ev Yaşam,Mobil Uygulama
+B0000858,Gizem,Aksoy, gizem.aksoy735@yandex.com ,5351234695,Adana,2004,K,2018-03-16,696.09,Spor,Mobil Uygulama
+B0000859,Esra,Kılıç,esra.kilic502@yandex.com,05463115893,Antalya,1975,K,2025-01-19,293.91,Spor,Mobil Uygulama
+B0000860,Barış,Kılıç,baris.kilic872@yandex.com,0 (507) 191 68 62,İstanbul,1980,E,2020-12-05,2948.67,Spor,Mobil Uygulama
+B0000861,Nur,Korkmaz,nur.korkmaz1580@outlook.com,5469924386,İstanbul,1960,K,2024-04-10,839.41,Elektronik,Mağaza
+B0000862,Ceren,Türk,ceren.turk705@yandex.com,05335404574,İstanbul,1961,K,2018-12-23,1662.22,Kitap,Mağaza
+B0000863,Ali,Kılıç,ali.kilic832@yahoo.com,+905423722827,Diyarbakır,2001,E,2020-04-20,468.47,Ev Yaşam,Mobil Uygulama
+B0000864,Yasemin,Şahin,yasemin.sahin1261@hotmail.com,5016191552,Ankara,1976,K,2023-08-05,647.18,Elektronik,Mağaza
+B0000865,Selin,Kurt,SELIN.KURT390@GMAIL.COM,+905011833441,Denizli,1995,K,2022-05-05,447.62,Kozmetik,Web
+B0000866,Elif,Koç,elif.koc1357@icloud.com,+905360479015,İstanbul,1997,K,2020-04-27,1630.22,Spor,Mağaza
+B0000867,Kaan,Kaya,kaan.kaya507@hotmail.com,05462260233,İstanbul,1996,E,2022-09-03,3784.39,Spor,Mobil Uygulama
+B0000868,Mustafa,Koç,mustafa.koc326@yandex.com,+905313103378,Diyarbakır,1961,E,2025-09-08,534.4,Elektronik,Mobil Uygulama
+B0000869,Ahmet,Aydın,ahmet.aydin348@gmail.com,05413385876,Diyarbakır,1963,E,2022-09-03,3665.36,Spor,Mağaza
+B0000870,Ebru,Erdoğan,ebru.erdogan48@yahoo.com,5302072900,Bursa,1970,K,2019-12-01,843.61,Kitap,Web
+B0000871,İbrahim,Şimşek,ibrahim.simsek844@icloud.com,05015107061,İstanbul,1977,E,2016-05-29,2899.41,Spor,Mağaza
+B0000872,Zeynep,Kaya,zeynep.kaya1064@icloud.com,+905330332932,Denizli,1997,K,2022-10-12,199.63,Kitap,Mobil Uygulama
+B0000873,Can,Yılmaz,can.yilmaz1312@outlook.com,+905555481343,İzmir,1998,E,2020-07-01,466.64,Spor,Web
+B0000874,Merve,Doğan,merve.dogan1424@hotmail.com,5327241548,İstanbul,1993,K,2016-11-14,502.46,Elektronik,Mobil Uygulama
+B0000875,Büşra,Eren,busra.eren576@gmail.com,+905308489207,İzmir,2003,K,2016-07-25,204.61,Spor,Web
+B0000876,Emre,Acar,emre.acar888@outlook.com,5303724395,Ankara,1986,E,2023-10-13,394.62,Kozmetik,Mağaza
+B0000877,Tolga,Aslan,tolga.aslan1080@yahoo.com,+905513070960,Ankara,1972,E,2022-11-24,693.38,Elektronik,Mağaza
+B0000878,Fatma,Korkmaz,fatma.korkmaz857@icloud.com,5419728136,Ankara,1973,K,2021-08-20,916.09,Spor,Mağaza
+B0000879,Selin,Aslan,selin.aslan1323@yandex.com,+905076825010,Gaziantep,1992,K,2020-11-19,120.86,Elektronik,Mağaza
+B0000880,Murat,Polat,murat.polat93@yandex.com,+905351793132,İzmir,1985,E,2016-07-13,2368.14,Kitap,Mobil Uygulama
+B0000881,Hasan,Türk,hasan.turk1170@yandex.com,05014990034,Antalya,1986,E,2020-11-24,397.78,Elektronik,Web
+B0000882,Esra,Tekin,esra.tekin1070@yandex.com,05548287642,Ankara,1983,K,2024-02-18,229.14,Spor,Web
+B0000883,Can,Eren,can.eren359@yandex.com,05434526054,Kayseri,1959,E,2025-05-03,3129.95,Kozmetik,Mağaza
+B0000884,Nur,Bulut,nur.bulut986@yandex.com,05324781776,İstanbul,1990,K,2024-12-03,224.96,Kozmetik,Web
+B0000885,Burcu,Eren,burcu.eren919@icloud.com,+905465051646,Trabzon,2003,K,2017-06-16,3331.23,Kozmetik,Web
+B0000886,Tuğba,Korkmaz,tugba.korkmaz1645@hotmail.com,+905523239616,Konya,1986,K,2025-10-08,715.53,Elektronik,Web
+B0000887,Tuğba,Demir,tugba.demir674@hotmail.com,5442890509,İzmir,1996,K,2022-01-28,1749.49,Elektronik,Web
+B0000888,Eren,Tekin,eren.tekin966@yahoo.com,+905057904484,Antalya,2003,E,2022-06-21,1789.24,Spor,Mobil Uygulama
+B0000889,Tolga,Türk,tolga.turk182@icloud.com,05592751450,İzmir,1957,E,2025-04-01,659.29,Elektronik,Mağaza
+B0000890,Dilara,Şahin,dilara.sahin817@hotmail.com,+905425682923,Adana,1963,K,2023-12-31,3193.88,Elektronik,Mobil Uygulama
+B0000891,Enes,Yıldız,enes.yildiz350@yahoo.com,+905382717585,Kayseri,1997,E,2024-02-17,1562.99,Kozmetik,Web
+B0000892,Hüseyin,Aksoy,huseyin.aksoy1583@outlook.com,+905593294592,İzmir,1994,E,2017-08-16,2069.67,Kitap,Web
+B0000893,Selin,Polat,SELIN.POLAT1182@OUTLOOK.COM,+905548482710,Gaziantep,1959,K,2020-10-22,991.21,Spor,Mağaza
+B0000894,Can,Korkmaz,can.korkmaz229@outlook.com,5450192938,Adana,1989,E,2024-08-10,1220.9,Ev Yaşam,Mağaza
+B0000895,Ayşe,Kurt,ayse.kurt393@icloud.com,+905529184940,İzmir,1997,K,2016-06-05,5648.79,Kitap,Web
+B0000896,Büşra,Kurt,busra.kurt304@yandex.com,5429507646,İstanbul,2006,K,2018-02-16,635.19,Ev Yaşam,Mobil Uygulama
+B0000897,Nur,Demir,nur.demir1610@hotmail.com,+905398937287,Bursa,1980,K,2024-12-03,1442.53,Elektronik,Mağaza
+B0000898,Dilara,Polat,dilara.polat1183@icloud.com,05019489853,Eskişehir,1991,K,2022-02-08,519.57,Kozmetik,Mobil Uygulama
+B0000899,Gizem,Kurt,gizem.kurt1068@icloud.com,+905593796048,Bursa,1982,K,2025-01-16,1383.76,Elektronik,Web
+B0000900,Selin,Tekin,selin.tekin173@yahoo.com,+905440958870,Trabzon,1982,K,2018-12-25,1791.18,Elektronik,Web
+B0000901,Tuğba,Demir,tugba.demir34@hotmail.com,+905517803277,Bursa,1968,K,2016-09-22,764.62,Kozmetik,Mağaza
+B0000902,Enes,Bulut,enes.bulut545@outlook.com,+905430719909,Denizli,1955,E,2025-05-28,886.52,Spor,Mağaza
+B0000903,Emre,Yıldız,emre.yildiz1201@icloud.com,+905339734694,Ankara,1966,E,2016-02-14,401.22,Spor,Web
+B0000904,Aslı,Erdoğan,asli.erdogan1607@hotmail.com,05461021183,Antalya,1985,K,2025-03-04,2735.47,Elektronik,Mobil Uygulama
+B0000905,Oğuz,Bulut,oguz.bulut1345@icloud.com,+905015642292,İstanbul,1987,E,2018-12-21,1999.12,Kitap,Web
+B0000906,Barış,Şahin,baris.sahin688@gmail.com,+905334967873,İstanbul,1965,E,2022-07-12,2194.93,Kitap,Mağaza
+B0000907,Yasemin,Şahin,yasemin.sahin328@yandex.com,5016035622,İstanbul,1979,K,2020-05-13,584.12,Ev Yaşam,Mağaza
+B0000908,Pınar,Aslan,pinar.aslan759@outlook.com,+905466819141,Adana,1971,K,2017-12-17,803.96,Spor,Web
+B0000909,Ayşe,Demir,ayse.demir1430@yandex.com,+905414721923,İzmir,1982,K,2018-09-13,382.44,Elektronik,Mağaza
+B0000910,Derya,Demir,derya.demir1166@yandex.com,5410146429,Konya,1981,K,2017-12-11,211.66,Kitap,Web
+B0000911,Aslı,Öztürk,asli.ozturk959@yandex.com,+905053965061,Eskişehir,1989,K,2018-12-24,120.4,Kitap,Web
+B0000912,Nur,Polat,nur.polat1529@yandex.com,+905590516914,Mersin,1973,K,2016-09-24,386.66,Ev Yaşam,Mağaza
+B0000913,Melike,Eren,melike.eren41@gmail.com,+905531802714,Eskişehir,1963,K,2016-04-21,265.65,Ev Yaşam,Mobil Uygulama
+B0000914,Aslı,Demir,asli.demir1384@yahoo.com,5054374907,İstanbul,1987,K,2022-12-30,73.01,Elektronik,Mobil Uygulama
+B0000915,Mustafa,Aksoy,mustafa.aksoy763@hotmail.com,0 (555) 428 50 95,İstanbul,1977,E,2016-09-23,4304.63,Kitap,Mağaza
+B0000916,Burak,Korkmaz,BURAK.KORKMAZ1421@GMAIL.COM,05073108827,Gaziantep,1973,E,2017-09-28,888.15,Ev Yaşam,Mağaza
+B0000917,Hüseyin,Öztürk,huseyin.ozturk1568@hotmail.com,+905320137637,Bursa,1965,E,2025-11-10,1610.68,Spor,Mağaza
+B0000918,Murat,Aslan,murat.aslan1530@yahoo.com,+905595387041,İstanbul,1982,E,2018-11-15,2562.81,Ev Yaşam,Mobil Uygulama
+B0000919,Fatma,Şahin,fatma.sahin318@gmail.com,+905448478460,Trabzon,1961,K,2023-03-31,1071.62,Elektronik,Mobil Uygulama
+B0000920,Tolga,Bulut,tolga.bulut61@icloud.com,+905351479736,İstanbul,1997,E,2025-06-01,393.69,Elektronik,Mobil Uygulama
+B0000921,Furkan,Polat,furkan.polat1417@gmail.com,+905357466481,İstanbul,1957,E,2017-08-28,2292.96,Kozmetik,Web
+B0000922,Burcu,Tekin,burcu.tekin1472@hotmail.com,+905556003046,Kayseri,1963,K,2017-12-02,643.41,Kitap,Web
+B0000923,Dilara,Şahin,dilara.sahin1692@hotmail.com,+905384295724,Ankara,1966,K,2017-10-13,101.33,Spor,Mağaza
+B0000924,Ayşe,Tekin,ayse.tekin1454@gmail.com,0 (532) 202 37 75,Samsun,1976,K,2019-11-14,326.16,Kozmetik,Mobil Uygulama
+B0000925,Merve,Aksoy,merve.aksoy1086@outlook.com,+905325932399,Diyarbakır,2001,K,2017-01-27,912.26,Kozmetik,Web
+B0000926,Eren,Arslan,eren.arslan24@yandex.com,+905427950504,Ankara,1964,E,2024-10-03,775.03,Ev Yaşam,Mobil Uygulama
+B0000927,Dilara,Demir,dilara.demir696@yahoo.com,05053617688,Denizli,2001,K,2025-08-10,167.06,Kozmetik,Web
+B0000928,Kemal,Yıldırım,kemal.yildirim1488@yandex.com,+905590566774,Ankara,2005,E,2023-06-28,418.31,Elektronik,Mobil Uygulama
+B0000929,Mustafa,Doğan,MUSTAFA.DOGAN368@OUTLOOK.COM,+905518214718,İstanbul,1999,E,2019-01-07,2773.22,Elektronik,Mağaza
+B0000930,Furkan,Aksoy,furkan.aksoy465@gmail.com,+905465922953,İzmir,1969,E,2020-05-18,854.73,Spor,Web
+B0000931,Mehmet,Türk,mehmet.turk494@gmail.com,05302723229,Bursa,1974,E,2021-08-04,974.34,Spor,Mağaza
+B0000932,Ayşe,Aslan,ayse.aslan512@yahoo.com,+905548441076,Bursa,1979,K,2025-03-24,480.46,Kozmetik,Mağaza
+B0000933,Elif,Özdemir,elif.ozdemir560@outlook.com,+905330124468,İzmir,1971,K,2022-08-09,288.6,Ev Yaşam,Mobil Uygulama
+B0000934,Emine,Arslan,emine.arslan1083@hotmail.com,05450209526,Denizli,1988,K,2016-03-11,4520.71,Kitap,Mobil Uygulama
+B0000935,Eren,Kurt,eren.kurt676@yahoo.com,+905397631880,İzmir,1976,E,2016-01-07,1000.04,Elektronik,Mağaza
+B0000936,Hüseyin,Doğan,huseyin.dogan929@outlook.com,+905443599855,İstanbul,1979,E,2020-03-11,1441.4,Elektronik,Mobil Uygulama
+B0000937,Selin,Türk,SELIN.TURK300@HOTMAIL.COM,0 (536) 233 17 23,Konya,1971,K,2018-09-27,219.07,Spor,Mağaza
+B0000938,Tuğba,Şahin,tugba.sahin1113@icloud.com,+905303751833,İstanbul,1971,K,2018-12-25,29.66,Kozmetik,Web
+B0000939,Onur,Arslan,onur.arslan1087@icloud.com,+905424180007,İstanbul,1990,E,2017-10-12,732.2,Kitap,Mobil Uygulama
+B0000940,Melike,Demir,melike.demir492@icloud.com,05010226461,İstanbul,1969,K,2025-09-30,456.51,Spor,Mobil Uygulama
+B0000941,Tolga,Özdemir,tolga.ozdemir335@hotmail.com,+905512053987,İzmir,1958,E,2016-08-26,342.73,Kozmetik,Web
+B0000942,Selin,Aslan,selin.aslan1216@icloud.com,5393783778,İstanbul,1983,K,2020-09-04,785.76,Kitap,Mobil Uygulama
+B0000943,Ebru,Demir,ebru.demir1383@outlook.com,+905325544799,İzmir,1996,K,2020-04-06,1367.83,Elektronik,Mağaza
+B0000944,Emine,Özdemir,emine.ozdemir1267@icloud.com,+905322647538,Trabzon,1956,K,2019-09-23,4512.04,Kozmetik,Web
+B0000945,Burcu,Yıldırım,burcu.yildirim709@yandex.com,05446904188,Diyarbakır,2001,K,2019-07-23,1146.53,Elektronik,Mobil Uygulama
+B0000946,İbrahim,Kaya,ibrahim.kaya263@gmail.com,+905454679901,Ankara,1979,E,2022-02-16,1244.21,Elektronik,Web
+B0000947,Cem,Güneş,cem.gunes119@outlook.com,05431885566,Adana,1986,E,2019-10-06,815.34,Kitap,Mağaza
+B0000948,Pınar,Erdoğan,PINAR.ERDOGAN215@YANDEX.COM,+905435390137,Gaziantep,1980,K,2022-01-14,539.68,Elektronik,Mağaza
+B0000949,Yusuf,Şahin,yusuf.sahin16@hotmail.com,+905451315436,Bursa,1983,E,2016-04-07,930.88,Ev Yaşam,Web
+B0000950,Cem,Aydın,cem.aydin762@yahoo.com,05550095424,Mersin,1989,E,2024-08-07,541.46,Kozmetik,Mobil Uygulama
+B0000951,Berk,Doğan,berk.dogan704@hotmail.com,+905074361737,Mersin,1962,E,2019-06-01,5236.63,Elektronik,Web
+B0000952,Emine,Polat,emine.polat387@outlook.com,+905354538392,Ankara,1986,K,2020-11-21,798.58,Elektronik,Web
+B0000953,Mustafa,Kara, mustafa.kara221@icloud.com ,05592552983,İstanbul,1999,E,2020-08-26,1296.45,Spor,Mağaza
+B0000954,Ceren,Aksoy,ceren.aksoy592@yahoo.com,+905304394146,Samsun,1955,K,2024-11-10,907.35,Kozmetik,Mobil Uygulama
+B0000955,Büşra,Korkmaz,busra.korkmaz767@gmail.com,+905325254770,Adana,2006,K,2020-08-10,2910.26,Spor,Mobil Uygulama
+B0000956,Pınar,Kılıç, pinar.kilic808@yahoo.com ,+905354781261,Ankara,2000,K,2017-09-04,474.36,Elektronik,Mağaza
+B0000957,Merve,Eren,merve.eren1564@hotmail.com,+905522671283,Trabzon,2001,K,2022-05-22,1367.61,Elektronik,Mağaza
+B0000958,Ebru,Aslan,ebru.aslan1099@hotmail.com,+905335782262,Konya,1989,K,2022-12-23,1766.9,Kitap,Web
+B0000959,Zeynep,Özdemir,zeynep.ozdemir921@yandex.com,05331872940,Ankara,1992,K,2021-01-06,579.78,Elektronik,Web
+B0000960,Seda,Şahin,seda.sahin1551@gmail.com,+905459649796,Ankara,1974,K,2024-07-09,287.33,Ev Yaşam,Mağaza
+B0000961,Nur,Özdemir,nur.ozdemir261@gmail.com,+905300841624,İzmir,2003,K,2017-07-28,1646.63,Spor,Mağaza
+B0000962,Hüseyin,Güneş,huseyin.gunes928@icloud.com,+905062414126,İstanbul,1978,E,2021-06-06,868.58,Kozmetik,Web
+B0000963,Berk,Eren,berk.eren1452@icloud.com,+905510567017,Bursa,1983,E,2021-04-20,1565.92,Elektronik,Mağaza
+B0000964,Burcu,Aksoy, burcu.aksoy516@yandex.com ,+905523259413,Bursa,1968,K,2020-12-01,854.21,Kozmetik,Mağaza
+B0000965,Berk,Acar,berk.acar1029@hotmail.com,05536367604,Antalya,2003,E,2020-06-23,2192.01,Kitap,Mobil Uygulama
+B0000966,Ahmet,Yıldız,ahmet.yildiz833@hotmail.com,+905330356371,Ankara,2001,E,2018-03-26,755.07,Ev Yaşam,Web
+B0000967,Elif,Şahin,elif.sahin1487@gmail.com,05439852399,İstanbul,1959,K,2023-03-25,664.99,Kozmetik,Mobil Uygulama
+B0000968,Yasemin,Öztürk,yasemin.ozturk1639@hotmail.com,5078769714,Bursa,1972,K,2025-09-20,550.26,Ev Yaşam,Mobil Uygulama
+B0000969,Onur,Şimşek,onur.simsek537@gmail.com,+905528771894,İstanbul,2000,E,2025-01-10,543.25,Kozmetik,Mobil Uygulama
+B0000970,Kaan,Aydın,kaan.aydin1276@yandex.com,5412007799,Antalya,1972,E,2018-04-28,946.6,Elektronik,Web
+B0000971,Oğuz,Kaya,oguz.kaya1075@gmail.com,5420433426,İzmir,1970,E,2020-06-15,1136.37,Spor,Mobil Uygulama
+B0000972,Hüseyin,Çelik,huseyin.celik1560@yandex.com,+905334480565,Bursa,1974,E,2017-11-18,1649.31,Spor,Mağaza
+B0000973,Fatma,Özkan,fatma.ozkan321@gmail.com,+905072179007,Antalya,2005,K,2021-06-27,1662.74,Ev Yaşam,Mağaza
+B0000974,Hasan,Bulut,hasan.bulut803@hotmail.com,+905526754604,Ankara,2001,E,2016-10-19,1271.49,Spor,Web
+B0000975,Aslı,Tekin,asli.tekin467@yahoo.com,+905525725015,İzmir,1982,K,2025-11-25,220.68,Kozmetik,Web
+B0000976,Elif,Acar,elif.acar1240@yahoo.com,5548621998,İstanbul,1968,K,2022-08-04,1301.84,Kitap,Web
+B0000977,Aslı,Kara,asli.kara397@yahoo.com,+905438750066,Konya,1978,K,2025-10-20,669.61,Kozmetik,Mağaza
+B0000978,Selin,Özdemir,selin.ozdemir941@outlook.com,+905557644480,Bursa,1957,K,2021-05-13,647.24,Kitap,Mağaza
+B0000979,Barış,Koç,baris.koc346@gmail.com,05412556708,Mersin,2000,E,2021-12-01,1355.74,Kozmetik,Mobil Uygulama
+B0000980,Aslı,Tekin,asli.tekin262@outlook.com,05410903351,Konya,1978,K,2020-03-17,788.18,Kozmetik,Mobil Uygulama
+B0000981,Derya,Arslan,derya.arslan296@yahoo.com,0 (554) 322 15 52,Samsun,1963,K,2022-09-21,604.75,Ev Yaşam,Web
+B0000982,Derya,Polat,derya.polat1336@yandex.com,+905387401593,Gaziantep,1987,K,2024-01-14,576.62,Kitap,Web
+B0000983,Aslı,Koç,asli.koc1376@yandex.com,05069975038,Kayseri,2005,K,2023-09-11,1030.6,Elektronik,Mağaza
+B0000984,Serkan,Tekin,serkan.tekin1112@gmail.com,+905523899595,İzmir,1981,E,2017-11-24,154.76,Kozmetik,Web
+B0000985,Mustafa,Yıldız,mustafa.yildiz347@icloud.com,+905440134305,Antalya,1971,E,2025-09-06,1032.29,Spor,Mobil Uygulama
+B0000986,Eren,Kılıç,eren.kilic819@yandex.com,+905514527793,İstanbul,1998,E,2016-01-24,2663.61,Kitap,Mağaza
+B0000987,İbrahim,Kılıç,ibrahim.kilic288@yandex.com,+905416778363,İstanbul,1980,E,2019-01-07,133.21,Elektronik,Web
+B0000988,Barış,Yıldız,baris.yildiz606@hotmail.com,+905552853486,İstanbul,2002,E,2019-05-17,6975.91,Ev Yaşam,Mobil Uygulama
+B0000989,Kemal,Kaya,kemal.kaya732@yahoo.com,05445585927,İzmir,1974,E,2017-05-06,574.65,Kitap,Mobil Uygulama
+B0000990,İrem,Çelik, irem.celik608@gmail.com ,0 (553) 627 48 97,Kayseri,1959,K,2019-07-15,1186.84,Kozmetik,Mobil Uygulama
+B0000991,Emine,Doğan, emine.dogan953@yahoo.com ,5445757214,İstanbul,2000,K,2022-03-11,2783.09,Kozmetik,Mağaza
+B0000992,Can,Demir,can.demir1436@icloud.com,+905436938730,Mersin,1975,E,2020-09-09,239.57,Kitap,Mobil Uygulama
+B0000993,Büşra,Aslan,busra.aslan87@gmail.com,+905327590667,İstanbul,1984,K,2025-10-25,1939.52,Spor,Mağaza
+B0000994,Esra,Güneş,ESRA.GUNES1455@GMAIL.COM,05597185089,Mersin,2002,K,2017-06-12,423.58,Ev Yaşam,Mobil Uygulama
+B0000995,Berk,Özkan,berk.ozkan1360@outlook.com,5326934613,Ankara,1981,E,2025-08-23,2077.15,Elektronik,Mağaza
+B0000996,Hasan,Özdemir,hasan.ozdemir1132@outlook.com,+905551301649,İstanbul,1998,E,2020-12-08,2793.93,Elektronik,Mobil Uygulama
+B0000997,Dilara,Güneş,dilara.gunes1558@outlook.com,+905515955853,Ankara,2002,K,2016-05-02,1338.88,Spor,Mobil Uygulama
+B0000998,Ali,Türk,ali.turk396@icloud.com,05064333794,İstanbul,1984,E,2023-12-29,301.12,Spor,Mağaza
+B0000999,Onur,Acar,onur.acar1291@outlook.com,05072372095,İzmir,1974,E,2021-06-27,2102.92,Spor,Mağaza
+B0001000,Gizem,Demir,gizem.demir924@yahoo.com,05365721749,Eskişehir,1999,K,2020-01-23,96.16,Elektronik,Mobil Uygulama

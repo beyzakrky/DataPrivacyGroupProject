@@ -1,0 +1,1001 @@
+﻿musteri_id,ad,soyad,email,telefon,sehir,dogum_yili,cinsiyet,kayit_tarihi,toplam_harcama_tl,favori_kategori,uyelik_durumu
+A0000001,Melike,Yıldız,melike.yildiz1593@yandex.com,+905069612009,Antalya,1983,K,2024-02-19,1518.09,Ev Tekstili,Aktif
+A0000002,Can,Kurt,can.kurt1242@outlook.com,+905532119728,Ankara,2003,E,2021-11-25,1639.86,Ev Tekstili,Aktif
+A0000003,Kemal,Kaya,kemal.kaya317@yahoo.com,+905387149813,Denizli,1992,E,2021-01-14,418.14,Aksesuar,Pasif
+A0000004,Mustafa,Polat,mustafa.polat987@icloud.com,+905307133508,İstanbul,1967,E,2020-04-29,2783.0,Ayakkabı,Pasif
+A0000005,Dilara,Özkan,dilara.ozkan1526@yandex.com,+905364952473,Ankara,1962,K,2018-04-07,2669.01,Aksesuar,Aktif
+A0000006,Enes,Şimşek,enes.simsek1567@gmail.com,+905368016104,İzmir,1958,E,2022-07-30,2094.71,Giyim,Aktif
+A0000007,Elif,Doğan,elif.dogan951@hotmail.com,+905459496789,İstanbul,1992,K,2018-08-12,266.79,Ayakkabı,Aktif
+A0000008,Dilara,Demir,dilara.demir1319@yandex.com,+905396216903,Kayseri,1959,K,2022-05-09,2488.87,Aksesuar,Aktif
+A0000009,Gizem,Aksoy,gizem.aksoy1330@icloud.com,+905355292338,İzmir,1986,K,2020-06-22,769.43,Ayakkabı,Aktif
+A0000010,Hatice,Koç,hatice.koc1181@gmail.com,+905414742221,İstanbul,1958,K,2025-09-02,548.09,Ev Tekstili,Aktif
+A0000011,Emine,Şimşek,emine.simsek1473@gmail.com,+905427774961,Ankara,1981,K,2021-03-16,3800.98,Giyim,Aktif
+A0000012,Derya,Kılıç,derya.kilic1525@hotmail.com,+905551901734,Ankara,1994,K,2022-07-13,1757.44,Aksesuar,Aktif
+A0000013,İbrahim,Korkmaz,ibrahim.korkmaz28@hotmail.com,+905018239138,İstanbul,2003,E,2021-05-19,835.07,Ayakkabı,Aktif
+A0000014,Tolga,Doğan,tolga.dogan1596@outlook.com,+905065990461,İstanbul,1971,E,2022-04-25,1866.05,Ayakkabı,Aktif
+A0000015,Zeynep,Aydın,zeynep.aydin1277@gmail.com,+905550115422,Bursa,1975,K,2021-11-11,3312.99,Ayakkabı,Aktif
+A0000016,Gizem,Yılmaz,gizem.yilmaz444@outlook.com,+905313916232,Antalya,2004,K,2023-08-02,1785.34,Giyim,Aktif
+A0000017,Emre,Polat,emre.polat1380@gmail.com,+905313420919,Ankara,2003,E,2023-08-29,10029.17,Ayakkabı,Aktif
+A0000018,Oğuz,Kaya,oguz.kaya503@gmail.com,+905434386163,Adana,1998,E,2025-10-11,1292.31,Giyim,Pasif
+A0000019,Ahmet,Yılmaz,ahmet.yilmaz1076@outlook.com,+905445380196,Bursa,1977,E,2018-01-09,5508.63,Ayakkabı,Aktif
+A0000020,İbrahim,Polat,ibrahim.polat1203@yahoo.com,+905391411415,Bursa,1986,E,2018-05-17,1646.47,Aksesuar,Aktif
+A0000021,Barış,Kurt,baris.kurt437@outlook.com,+905333673197,Ankara,1966,E,2020-05-25,474.45,Aksesuar,Aktif
+A0000022,Barış,Yıldız,baris.yildiz1215@icloud.com,+905419792670,Diyarbakır,2000,E,2022-01-09,1831.61,Ev Tekstili,Aktif
+A0000023,Tolga,Çetin,tolga.cetin669@icloud.com,+905440223334,Antalya,1972,E,2018-05-08,834.23,Ev Tekstili,Pasif
+A0000024,Burcu,Şahin,burcu.sahin1507@yahoo.com,+905441843837,Antalya,1965,K,2019-11-29,648.03,Ayakkabı,Aktif
+A0000025,Ayşe,Kılıç,ayse.kilic634@hotmail.com,+905524851772,Ankara,2006,K,2024-12-17,2354.15,Giyim,Pasif
+A0000026,Burak,Güneş,burak.gunes968@outlook.com,+905535967433,İstanbul,1973,E,2023-07-30,4465.45,Giyim,Aktif
+A0000027,Hasan,Çetin,hasan.cetin1160@icloud.com,+905399682805,Samsun,2000,E,2018-09-15,517.48,Ayakkabı,Aktif
+A0000028,Oğuz,Korkmaz,oguz.korkmaz981@icloud.com,+905427433631,Gaziantep,1998,E,2020-08-30,746.05,Ev Tekstili,Pasif
+A0000029,Barış,Yıldız,baris.yildiz1636@icloud.com,+905451896311,İzmir,2003,E,2022-05-10,410.65,Giyim,Pasif
+A0000030,Mehmet,Eren,mehmet.eren1003@yahoo.com,+905437025056,İzmir,1967,E,2020-03-18,1693.28,Aksesuar,Aktif
+A0000031,Cem,Demir,cem.demir1438@hotmail.com,+905329409374,İstanbul,1960,E,2022-12-03,5831.05,Ev Tekstili,Aktif
+A0000032,Volkan,Çetin,volkan.cetin977@yandex.com,+905310262065,İstanbul,1955,E,2022-01-04,2335.34,Ev Tekstili,Aktif
+A0000033,Aslı,Acar,asli.acar399@hotmail.com,+905389805254,İstanbul,2000,K,2023-09-04,2114.57,Ev Tekstili,Pasif
+A0000034,Gizem,Arslan,gizem.arslan356@yandex.com,+905459536044,Ankara,1969,K,2021-08-26,629.28,Aksesuar,Aktif
+A0000035,Fatma,Eren,fatma.eren568@yandex.com,+905460795597,Ankara,1956,K,2025-01-03,1082.91,Ev Tekstili,Pasif
+A0000036,Emine,Şimşek,emine.simsek950@gmail.com,+905467300720,Konya,1972,K,2025-10-05,1844.43,Giyim,Aktif
+A0000037,Burak,Koç,burak.koc1332@icloud.com,+905453826083,Gaziantep,1973,E,2022-05-24,758.95,Aksesuar,Aktif
+A0000038,Tolga,Kurt,tolga.kurt1279@yahoo.com,+905456308510,Eskişehir,1972,E,2019-06-26,934.6,Giyim,Aktif
+A0000039,Berk,Bulut,berk.bulut45@yahoo.com,+905442939659,Antalya,1973,E,2019-12-25,5277.2,Giyim,Aktif
+A0000040,Selin,Çelik,selin.celik1666@icloud.com,+905547927884,Ankara,2003,K,2024-12-25,1689.91,Ayakkabı,Aktif
+A0000041,Volkan,Güneş,volkan.gunes472@icloud.com,+905396448523,Eskişehir,1963,E,2020-12-18,659.03,Giyim,Aktif
+A0000042,Dilara,Kaya,dilara.kaya1085@yandex.com,+905075788662,Ankara,1975,K,2022-01-09,4327.92,Aksesuar,Aktif
+A0000043,İbrahim,Şimşek,ibrahim.simsek844@icloud.com,+905015107061,İstanbul,1977,E,2021-10-08,1601.92,Aksesuar,Aktif
+A0000044,Hasan,Aydın,hasan.aydin1158@yahoo.com,+905420479916,Konya,1958,E,2025-01-22,917.34,Ev Tekstili,Pasif
+A0000045,Emre,Aksoy,emre.aksoy870@outlook.com,+905339256890,İzmir,1982,E,2020-06-04,1169.62,Aksesuar,Aktif
+A0000046,Nur,Şahin,nur.sahin623@gmail.com,+905514514218,Adana,1957,K,2025-05-15,2098.58,Ayakkabı,Aktif
+A0000047,Hatice,Yılmaz,hatice.yilmaz176@yandex.com,+905545002728,Ankara,1975,K,2022-08-31,1377.19,Aksesuar,Aktif
+A0000048,Burcu,Bulut,burcu.bulut329@gmail.com,+905529677407,İstanbul,1975,K,2018-10-21,832.55,Ev Tekstili,Aktif
+A0000049,Pınar,Çelik,pinar.celik884@yandex.com,+905393093084,Adana,1990,K,2021-02-07,2508.56,Giyim,Pasif
+A0000050,Esra,Demir,esra.demir1030@gmail.com,+905446900771,Ankara,1973,K,2022-02-23,2715.45,Aksesuar,Aktif
+A0000051,Büşra,Aydın,busra.aydin1264@yahoo.com,+905357883740,Konya,1992,K,2022-06-20,3002.02,Aksesuar,Aktif
+A0000052,Ali,Demir,ali.demir894@yandex.com,+905313881955,Bursa,1980,E,2024-02-02,262.76,Giyim,Aktif
+A0000053,Furkan,Aksoy,furkan.aksoy1532@yahoo.com,+905553256075,Ankara,1961,E,2023-02-24,599.03,Ev Tekstili,Aktif
+A0000054,Merve,Polat,merve.polat1274@yandex.com,+905449204896,Trabzon,1970,K,2021-06-16,2103.11,Ayakkabı,Aktif
+A0000055,Gizem,Aslan,gizem.aslan478@icloud.com,+905460614019,Ankara,1993,K,2019-04-15,2891.37,Aksesuar,Pasif
+A0000056,Gizem,Polat,gizem.polat626@yandex.com,+905425547019,Ankara,1959,K,2022-02-01,277.27,Giyim,Aktif
+A0000057,Selin,Kurt,selin.kurt258@hotmail.com,+905054832687,Konya,1992,K,2023-07-31,4999.42,Ayakkabı,Aktif
+A0000058,Gizem,Kara,gizem.kara469@yahoo.com,+905428282680,Adana,1965,K,2020-01-18,820.03,Ev Tekstili,Pasif
+A0000059,İrem,Kılıç,irem.kilic1628@yandex.com,+905367948884,İstanbul,1992,K,2024-09-28,6717.53,Ayakkabı,Aktif
+A0000060,Ceren,Aksoy,ceren.aksoy1074@yahoo.com,+905522765374,İstanbul,2003,K,2024-02-19,2653.7,Aksesuar,Aktif
+A0000061,Burak,Özkan,burak.ozkan1458@yahoo.com,+905419967443,Ankara,1973,E,2023-03-16,348.79,Ev Tekstili,Pasif
+A0000062,Burcu,Demir,burcu.demir1432@outlook.com,+905519534462,İstanbul,1956,K,2021-07-17,1737.15,Ayakkabı,Aktif
+A0000063,İrem,Arslan,irem.arslan591@icloud.com,+905361826177,Ankara,1997,K,2025-10-10,837.36,Giyim,Aktif
+A0000064,Melike,Çetin,melike.cetin270@gmail.com,+905311983399,Adana,1959,K,2022-09-22,1731.94,Giyim,Pasif
+A0000065,Furkan,Türk,furkan.turk717@yandex.com,+905440665517,İstanbul,1990,E,2025-12-17,346.39,Ayakkabı,Aktif
+A0000066,Hasan,Demir,hasan.demir19@outlook.com,+905544890991,Adana,1976,E,2022-04-23,408.71,Ayakkabı,Aktif
+A0000067,Seda,Şahin,seda.sahin1635@icloud.com,+905528243729,Gaziantep,1959,K,2020-09-10,1581.39,Giyim,Aktif
+A0000068,Seda,Yıldırım,seda.yildirim184@icloud.com,+905066507828,İzmir,1969,K,2022-03-19,660.78,Giyim,Aktif
+A0000069,Onur,Yıldırım,onur.yildirim97@icloud.com,+905353067465,Mersin,1987,E,2019-10-14,3154.24,Aksesuar,Aktif
+A0000070,Serkan,Yılmaz,serkan.yilmaz1543@icloud.com,+905335715328,İstanbul,1977,E,2025-10-12,271.06,Ev Tekstili,Aktif
+A0000071,Fatma,Özkan,fatma.ozkan543@hotmail.com,+905540344021,Ankara,2003,K,2018-09-17,545.93,Aksesuar,Aktif
+A0000072,Furkan,Yılmaz,furkan.yilmaz841@icloud.com,+905309300845,İstanbul,1985,E,2024-01-15,2237.66,Ev Tekstili,Aktif
+A0000073,Cem,Özkan,cem.ozkan203@gmail.com,+905442394830,Antalya,1993,E,2023-11-11,996.44,Giyim,Aktif
+A0000074,Selin,Çetin,selin.cetin1697@hotmail.com,+905356164040,Adana,1976,K,2020-10-15,1438.02,Giyim,Aktif
+A0000075,Can,Güneş,can.gunes725@gmail.com,+905381797731,Ankara,1971,E,2025-04-12,595.42,Ayakkabı,Aktif
+A0000076,Büşra,Aslan,busra.aslan1321@outlook.com,+905350477035,İstanbul,1998,K,2018-04-15,280.81,Giyim,Pasif
+A0000077,Merve,Koç,merve.koc217@icloud.com,+905061460190,İstanbul,1988,K,2023-05-14,2135.53,Aksesuar,Pasif
+A0000078,Burak,Demir,burak.demir479@hotmail.com,+905064691536,İzmir,1981,E,2023-12-27,450.98,Giyim,Aktif
+A0000079,Elif,Şimşek,elif.simsek1621@outlook.com,+905512126524,İstanbul,1982,K,2023-03-14,549.79,Aksesuar,Aktif
+A0000080,Ahmet,Kara,ahmet.kara1190@icloud.com,+905463349233,Ankara,1997,E,2019-07-28,3127.55,Ev Tekstili,Aktif
+A0000081,Murat,Çetin,murat.cetin561@outlook.com,+905515968674,İzmir,1957,E,2018-09-11,1298.34,Aksesuar,Aktif
+A0000082,Sibel,Eren,sibel.eren1106@yandex.com,+905444317642,İstanbul,2001,K,2022-09-25,261.14,Ev Tekstili,Aktif
+A0000083,Burcu,Özkan,burcu.ozkan408@yandex.com,+905053261678,Konya,1959,K,2022-03-31,293.35,Ayakkabı,Pasif
+A0000084,Volkan,Kaya,volkan.kaya1542@gmail.com,+905530446207,İstanbul,1977,E,2021-11-28,852.59,Aksesuar,Aktif
+A0000085,Seda,Polat,seda.polat71@yahoo.com,+905301307316,Antalya,1984,K,2021-01-15,27642.76,Aksesuar,Aktif
+A0000086,Burcu,Yıldız,burcu.yildiz1309@icloud.com,+905065675553,Mersin,1972,K,2025-11-20,507.01,Giyim,Aktif
+A0000087,Burcu,Kılıç,burcu.kilic302@yandex.com,+905300518262,Kayseri,1959,K,2020-08-20,1502.59,Ev Tekstili,Aktif
+A0000088,Berk,Eren,berk.eren654@gmail.com,+905427236395,Bursa,1975,E,2018-03-01,2385.59,Ev Tekstili,Aktif
+A0000089,Burcu,Polat,burcu.polat1577@yahoo.com,+905425045682,İstanbul,2004,K,2019-10-23,1088.29,Ev Tekstili,Aktif
+A0000090,Zeynep,Şimşek,zeynep.simsek552@gmail.com,+905078884805,Ankara,1968,K,2018-03-11,5427.46,Ayakkabı,Aktif
+A0000091,Emre,Şahin,emre.sahin476@outlook.com,+905073428245,Antalya,1960,E,2019-08-13,1204.84,Giyim,Aktif
+A0000092,Can,Kılıç,can.kilic1646@yandex.com,+905520458387,Bursa,1968,E,2018-02-04,1055.78,Aksesuar,Aktif
+A0000093,Enes,Çelik,enes.celik1414@yahoo.com,+905068374506,İstanbul,1989,E,2019-09-16,1383.73,Ayakkabı,Aktif
+A0000094,Mehmet,Doğan,mehmet.dogan618@yandex.com,+905425902239,Trabzon,1977,E,2019-05-23,351.56,Giyim,Aktif
+A0000095,Elif,Öztürk,elif.ozturk1641@hotmail.com,+905330368267,Konya,1959,K,2023-02-23,2331.17,Ev Tekstili,Aktif
+A0000096,Furkan,Güneş,furkan.gunes81@outlook.com,+905338178694,Denizli,1976,E,2018-10-10,2395.19,Giyim,Pasif
+A0000097,Kemal,Acar,kemal.acar1324@yahoo.com,+905463000979,İstanbul,2006,E,2021-03-20,1085.75,Aksesuar,Aktif
+A0000098,Serkan,Demir,serkan.demir112@gmail.com,+905050891869,Konya,1960,E,2022-06-06,3232.96,Aksesuar,Aktif
+A0000099,Enes,Aslan,enes.aslan549@yandex.com,+905438062872,Gaziantep,1975,E,2025-05-26,1466.01,Giyim,Aktif
+A0000100,Barış,Aydın,baris.aydin1690@outlook.com,+905360332617,Adana,2001,E,2019-09-30,1554.36,Ayakkabı,Pasif
+A0000101,Ceren,Arslan,ceren.arslan1361@yandex.com,+905064188697,Denizli,1986,K,2022-05-20,589.98,Aksesuar,Aktif
+A0000102,Yasemin,Türk,yasemin.turk1058@yahoo.com,+905351133102,İstanbul,1967,K,2023-04-15,36084.4,Aksesuar,Pasif
+A0000103,Elif,Tekin,elif.tekin1668@gmail.com,+905416651756,İstanbul,1992,K,2019-10-13,2300.65,Aksesuar,Pasif
+A0000104,Seda,Doğan,seda.dogan1618@outlook.com,+905446448815,Konya,1964,K,2024-03-25,777.79,Aksesuar,Pasif
+A0000105,Aslı,Erdoğan,asli.erdogan1607@hotmail.com,+905461021183,Antalya,1985,K,2022-02-25,1326.89,Ev Tekstili,Aktif
+A0000106,Ceren,Türk,ceren.turk1408@yahoo.com,+905441412948,Ankara,1999,K,2023-10-07,1443.29,Ev Tekstili,Aktif
+A0000107,Fatma,Acar,fatma.acar1462@hotmail.com,+905426342330,Mersin,1973,K,2023-01-16,20141.26,Giyim,Aktif
+A0000108,Emre,Korkmaz,emre.korkmaz640@yandex.com,+905383671652,İstanbul,1960,E,2022-03-04,1379.85,Ayakkabı,Pasif
+A0000109,Tuğba,Polat,tugba.polat719@icloud.com,+905018184464,Samsun,1958,K,2023-10-25,4640.05,Aksesuar,Aktif
+A0000110,Berk,Acar,berk.acar724@hotmail.com,+905533379718,İstanbul,1983,E,2022-12-22,642.73,Ev Tekstili,Aktif
+A0000111,Merve,Güneş,merve.gunes1302@gmail.com,+905440941055,Bursa,2003,K,2022-04-10,1504.45,Giyim,Pasif
+A0000112,Mehmet,Bulut,mehmet.bulut531@hotmail.com,+905396472000,Ankara,1978,E,2024-04-18,2155.47,Aksesuar,Aktif
+A0000113,Seda,Bulut,seda.bulut459@hotmail.com,+905326302849,İstanbul,2004,K,2021-11-29,256.85,Ev Tekstili,Pasif
+A0000114,Cem,Bulut,cem.bulut1283@outlook.com,+905559102272,Bursa,1970,E,2024-02-21,1123.93,Ayakkabı,Aktif
+A0000115,Furkan,Polat,furkan.polat1501@hotmail.com,+905439630123,Antalya,1982,E,2020-09-19,2603.39,Ayakkabı,Pasif
+A0000116,Burak,Şahin,burak.sahin10@yandex.com,+905467688570,Ankara,1973,E,2022-12-05,764.67,Giyim,Aktif
+A0000117,Barış,Öztürk,baris.ozturk386@outlook.com,+905329392892,Trabzon,1989,E,2025-12-18,2128.58,Ayakkabı,Pasif
+A0000118,Serkan,Şahin,serkan.sahin1559@icloud.com,+905357566851,İzmir,1981,E,2025-01-24,581.24,Giyim,Aktif
+A0000119,Hatice,Yıldırım,hatice.yildirim1214@gmail.com,+905454052317,Denizli,2005,K,2018-01-14,2737.71,Giyim,Aktif
+A0000120,Dilara,Erdoğan,dilara.erdogan853@icloud.com,+905541547453,Bursa,1983,K,2018-02-10,1040.03,Giyim,Aktif
+A0000121,Kemal,Kara,kemal.kara151@icloud.com,+905325221706,Ankara,1971,E,2024-05-04,1521.98,Ev Tekstili,Aktif
+A0000122,Cem,Aydın,cem.aydin687@yahoo.com,+905443022342,Samsun,1962,E,2021-10-03,1690.18,Ev Tekstili,Aktif
+A0000123,Esra,Erdoğan,esra.erdogan907@yandex.com,+905305867228,Konya,1984,K,2024-07-23,440.74,Ayakkabı,Aktif
+A0000124,Mustafa,Koç,mustafa.koc65@outlook.com,+905338019492,Eskişehir,1999,E,2019-09-09,1335.82,Ayakkabı,Pasif
+A0000125,İbrahim,Kılıç,ibrahim.kilic288@yandex.com,+905416778363,İstanbul,1980,E,2018-03-14,1472.13,Ayakkabı,Pasif
+A0000126,Tuğba,Çelik,tugba.celik1033@hotmail.com,+905367470781,İzmir,1991,K,2019-04-22,968.15,Giyim,Aktif
+A0000127,Onur,Acar,onur.acar1156@hotmail.com,+905322913228,Kayseri,1979,E,2024-12-21,731.18,Giyim,Aktif
+A0000128,Elif,Tekin,elif.tekin620@hotmail.com,+905520189332,İstanbul,1982,K,2018-02-01,456.11,Ayakkabı,Aktif
+A0000129,Seda,Şahin,seda.sahin52@gmail.com,+905399671718,Mersin,1961,K,2023-03-05,1302.57,Aksesuar,Aktif
+A0000130,Elif,Kurt,elif.kurt89@yahoo.com,+905522108299,Bursa,1985,K,2020-08-15,5285.38,Ayakkabı,Aktif
+A0000131,Sibel,Arslan,sibel.arslan377@yandex.com,+905064073018,İstanbul,1996,K,2018-12-19,7815.35,Giyim,Aktif
+A0000132,Seda,Aydın,seda.aydin665@hotmail.com,+905397624217,Bursa,1967,K,2022-02-18,896.65,Ev Tekstili,Aktif
+A0000133,Derya,Bulut,derya.bulut1622@yahoo.com,+905411993909,Ankara,1983,K,2020-02-24,1751.08,Giyim,Aktif
+A0000134,Volkan,Şahin,volkan.sahin1557@yandex.com,+905069815111,Antalya,1971,E,2020-12-31,5980.12,Ev Tekstili,Aktif
+A0000135,Derya,Öztürk,derya.ozturk1060@gmail.com,+905520707803,Mersin,1983,K,2020-02-18,1072.1,Aksesuar,Pasif
+A0000136,Zeynep,Tekin,zeynep.tekin937@yandex.com,+905545553415,Antalya,1972,K,2024-07-29,10923.56,Giyim,Aktif
+A0000137,Furkan,Kılıç,furkan.kilic980@icloud.com,+905419038537,Konya,1963,E,2018-05-28,5854.74,Ayakkabı,Pasif
+A0000138,Nur,Erdoğan,nur.erdogan1655@yahoo.com,+905549572677,İstanbul,2006,K,2021-02-25,528.31,Ev Tekstili,Aktif
+A0000139,Ali,Çetin,ali.cetin604@yandex.com,+905554880672,Eskişehir,1984,E,2023-09-28,3691.27,Ayakkabı,Pasif
+A0000140,Enes,Şimşek,enes.simsek1340@hotmail.com,+905050445824,Ankara,1988,E,2020-11-08,629.28,Giyim,Pasif
+A0000141,Ceren,Erdoğan,ceren.erdogan1625@yandex.com,+905355019937,Ankara,1960,K,2021-02-18,3804.91,Aksesuar,Aktif
+A0000142,Tolga,Çetin,tolga.cetin158@outlook.com,+905392106648,Ankara,1983,E,2019-08-05,538.52,Aksesuar,Pasif
+A0000143,Dilara,Tekin,dilara.tekin846@gmail.com,+905443193136,İstanbul,2001,K,2024-10-21,1563.23,Aksesuar,Aktif
+A0000144,Derya,Bulut,derya.bulut1088@hotmail.com,+905350531990,Gaziantep,1982,K,2025-03-03,2707.84,Giyim,Pasif
+A0000145,Selin,Doğan,selin.dogan1514@icloud.com,+905553820442,Mersin,1985,K,2025-08-04,7524.89,Ayakkabı,Aktif
+A0000146,Nur,Aksoy,nur.aksoy682@hotmail.com,+905468363761,Konya,1961,K,2022-09-09,766.65,Ev Tekstili,Aktif
+A0000147,Enes,Bulut,enes.bulut545@outlook.com,+905430719909,Denizli,1955,E,2025-05-16,4084.47,Ev Tekstili,Pasif
+A0000148,Aslı,Öztürk,asli.ozturk214@gmail.com,+905427877829,İstanbul,1987,K,2022-01-16,2679.67,Giyim,Aktif
+A0000149,Serkan,Demir,serkan.demir250@outlook.com,+905415640237,İstanbul,1983,E,2020-04-16,2770.64,Ev Tekstili,Pasif
+A0000150,Can,Aslan,can.aslan136@hotmail.com,+905077504466,Adana,1975,E,2019-04-10,1007.49,Aksesuar,Aktif
+A0000151,İrem,Erdoğan,irem.erdogan1289@gmail.com,+905385975495,Denizli,1990,K,2021-06-04,6439.22,Ev Tekstili,Pasif
+A0000152,Aslı,Kara,asli.kara397@yahoo.com,+905438750066,Konya,1978,K,2025-02-05,1539.5,Aksesuar,Pasif
+A0000153,Burcu,Arslan,burcu.arslan1120@hotmail.com,+905053549606,İstanbul,1960,K,2018-04-25,1602.2,Giyim,Aktif
+A0000154,Merve,Aydın,merve.aydin271@gmail.com,+905352609550,Adana,1981,K,2018-03-28,2592.56,Ev Tekstili,Pasif
+A0000155,Ebru,Yılmaz,ebru.yilmaz1656@gmail.com,+905599037238,Konya,2005,K,2023-01-15,848.9,Ev Tekstili,Aktif
+A0000156,Zeynep,Arslan,zeynep.arslan1616@gmail.com,+905072512024,İzmir,1966,K,2022-04-07,3350.31,Ev Tekstili,Aktif
+A0000157,Seda,Demir,seda.demir1188@yahoo.com,+905381284894,Gaziantep,1979,K,2018-01-15,3518.3,Giyim,Aktif
+A0000158,Dilara,Doğan,dilara.dogan1459@yandex.com,+905527456514,İstanbul,1989,K,2019-04-29,2801.03,Aksesuar,Pasif
+A0000159,Volkan,Yılmaz,volkan.yilmaz460@gmail.com,+905068790578,İstanbul,1973,E,2025-08-30,637.68,Ev Tekstili,Aktif
+A0000160,Serkan,Kılıç,serkan.kilic287@icloud.com,+905012138759,İstanbul,2006,E,2020-11-23,546.19,Aksesuar,Pasif
+A0000161,Yasemin,Arslan,yasemin.arslan114@yahoo.com,+905531333689,Adana,2004,K,2019-03-05,1135.05,Giyim,Aktif
+A0000162,Dilara,Arslan,dilara.arslan1402@gmail.com,+905422909326,Bursa,1984,K,2023-08-06,8054.0,Ayakkabı,Pasif
+A0000163,Volkan,Doğan,volkan.dogan1416@icloud.com,+905410093692,Ankara,1994,E,2022-09-20,1672.03,Aksesuar,Aktif
+A0000164,Dilara,Bulut,dilara.bulut139@gmail.com,+905063898004,Bursa,1999,K,2025-07-08,2034.87,Giyim,Aktif
+A0000165,Tolga,Şimşek,tolga.simsek1435@outlook.com,+905517263407,Ankara,1997,E,2023-02-26,2651.74,Ayakkabı,Aktif
+A0000166,Can,Eren,can.eren186@icloud.com,+905411145846,İstanbul,1956,E,2025-04-06,472.04,Ayakkabı,Aktif
+A0000167,Fatma,Yıldırım,fatma.yildirim602@yandex.com,+905425867749,Gaziantep,1971,K,2024-09-08,2196.31,Aksesuar,Aktif
+A0000168,Sibel,Yılmaz,sibel.yilmaz445@yahoo.com,+905354373971,İstanbul,1970,K,2025-04-12,2706.09,Ayakkabı,Aktif
+A0000169,Ahmet,Koç,ahmet.koc63@yandex.com,+905333869555,Gaziantep,1972,E,2025-02-10,346.52,Giyim,Pasif
+A0000170,Cem,Korkmaz,cem.korkmaz1149@outlook.com,+905314587991,İstanbul,1957,E,2022-05-11,690.93,Aksesuar,Aktif
+A0000171,İrem,Kurt,irem.kurt1034@gmail.com,+905557279837,İzmir,1976,K,2021-02-06,2616.94,Giyim,Pasif
+A0000172,Tuğba,Bulut,tugba.bulut363@yandex.com,+905305853801,Gaziantep,1981,K,2020-08-26,4365.7,Giyim,Pasif
+A0000173,Eren,Kurt,eren.kurt1198@gmail.com,+905329539345,İstanbul,1956,E,2022-01-22,2356.79,Giyim,Aktif
+A0000174,Serkan,Korkmaz,serkan.korkmaz909@hotmail.com,+905597413653,Kayseri,1973,E,2024-08-26,2187.36,Ayakkabı,Pasif
+A0000175,Tolga,Güneş,tolga.gunes862@icloud.com,+905059962513,Trabzon,1962,E,2019-04-11,981.9,Aksesuar,Aktif
+A0000176,İrem,Özkan,irem.ozkan1468@outlook.com,+905598162231,İzmir,1975,K,2025-06-28,1472.22,Giyim,Aktif
+A0000177,Derya,Özdemir,derya.ozdemir202@outlook.com,+905068986428,İzmir,1970,K,2018-03-30,536.67,Aksesuar,Aktif
+A0000178,Derya,Yıldız,derya.yildiz1680@icloud.com,+905314522181,Ankara,1985,K,2023-10-11,1222.69,Aksesuar,Aktif
+A0000179,Kaan,Aksoy,kaan.aksoy1663@gmail.com,+905335361020,İzmir,2005,E,2023-08-13,1213.42,Aksesuar,Aktif
+A0000180,Eren,Yılmaz,eren.yilmaz739@yandex.com,+905391773116,Bursa,1957,E,2024-02-12,3140.86,Aksesuar,Aktif
+A0000181,Cem,Çetin,cem.cetin171@yandex.com,+905053322790,Ankara,1961,E,2023-09-24,851.06,Ayakkabı,Aktif
+A0000182,Emine,Bulut,emine.bulut1295@hotmail.com,+905307828279,İstanbul,1993,K,2019-06-09,1706.83,Ayakkabı,Aktif
+A0000183,Burcu,Çelik,burcu.celik431@hotmail.com,+905595528548,İzmir,2006,K,2021-02-24,2415.57,Aksesuar,Aktif
+A0000184,Volkan,Arslan,volkan.arslan1689@icloud.com,+905513822832,İstanbul,1958,E,2021-05-11,4285.12,Giyim,Aktif
+A0000185,Oğuz,Güneş,oguz.gunes1611@yandex.com,+905544305817,İstanbul,1995,E,2025-03-07,839.52,Ayakkabı,Aktif
+A0000186,Ali,Doğan,ali.dogan804@icloud.com,+905365115849,İzmir,1957,E,2021-05-08,448.47,Giyim,Aktif
+A0000187,Ali,Demir,ali.demir438@yahoo.com,+905419612767,İstanbul,1984,E,2018-02-25,198.44,Giyim,Aktif
+A0000188,Volkan,Aksoy,volkan.aksoy90@yahoo.com,+905596620140,Konya,1977,E,2018-01-08,6198.16,Giyim,Aktif
+A0000189,Emine,Türk,emine.turk1644@hotmail.com,+905316990418,İstanbul,1955,K,2019-01-02,4936.69,Ev Tekstili,Aktif
+A0000190,Murat,Korkmaz,murat.korkmaz1262@outlook.com,+905466602055,İstanbul,1986,E,2024-10-31,581.55,Ayakkabı,Aktif
+A0000191,Oğuz,Çetin,oguz.cetin188@yandex.com,+905075602444,İstanbul,1985,E,2019-12-26,583.32,Ev Tekstili,Pasif
+A0000192,İbrahim,Kılıç,ibrahim.kilic564@yandex.com,+905016826462,Ankara,1983,E,2023-01-06,743.26,Ayakkabı,Aktif
+A0000193,Melike,Yıldız,melike.yildiz1523@outlook.com,+905525778112,Bursa,1965,K,2020-09-30,310.36,Giyim,Aktif
+A0000194,Can,Tekin,can.tekin127@yahoo.com,+905068480306,Mersin,1973,E,2022-03-08,1113.42,Aksesuar,Aktif
+A0000195,Ayşe,Acar,ayse.acar1052@icloud.com,+905390730349,İstanbul,1967,K,2019-11-15,546.86,Ayakkabı,Aktif
+A0000196,Burak,Korkmaz,burak.korkmaz630@gmail.com,+905445446124,Samsun,1987,E,2024-02-05,1369.0,Ayakkabı,Aktif
+A0000197,Berk,Koç,berk.koc642@yahoo.com,+905310764962,Kayseri,1997,E,2023-04-28,1670.88,Ayakkabı,Pasif
+A0000198,Can,Yıldız,can.yildiz365@icloud.com,+905357423843,Kayseri,1988,E,2023-05-01,1706.2,Aksesuar,Aktif
+A0000199,Ebru,Erdoğan,ebru.erdogan48@yahoo.com,+905302072900,Bursa,1970,K,2018-04-28,3067.6,Giyim,Aktif
+A0000200,Gizem,Çelik,gizem.celik1631@yandex.com,+905412204077,Antalya,1981,K,2018-11-14,1851.63,Ev Tekstili,Aktif
+A0000201,İbrahim,Aksoy,ibrahim.aksoy582@outlook.com,+905331533596,Adana,1984,E,2024-02-23,730.59,Aksesuar,Aktif
+A0000202,Derya,Yıldız,derya.yildiz58@yahoo.com,+905312381992,Samsun,1967,K,2019-09-04,1474.29,Aksesuar,Aktif
+A0000203,Volkan,Aksoy,volkan.aksoy967@gmail.com,+905430259723,İstanbul,1980,E,2018-12-13,366.36,Aksesuar,Pasif
+A0000204,Tuğba,Bulut,tugba.bulut1095@yandex.com,+905301436352,İstanbul,1981,K,2020-12-15,538.95,Giyim,Aktif
+A0000205,Elif,Yılmaz,elif.yilmaz411@yandex.com,+905547307918,Ankara,1964,K,2025-06-24,2579.89,Ev Tekstili,Aktif
+A0000206,Emre,Kara,emre.kara972@yahoo.com,+905017898492,Adana,1956,E,2022-04-07,1880.19,Ev Tekstili,Aktif
+A0000207,Onur,Aslan,onur.aslan1081@icloud.com,+905309339049,Trabzon,1997,E,2025-08-31,1450.26,Aksesuar,Aktif
+A0000208,Serkan,Kurt,serkan.kurt557@yahoo.com,+905062699437,Eskişehir,1974,E,2025-04-26,1084.77,Ev Tekstili,Aktif
+A0000209,Hasan,Güneş,hasan.gunes679@hotmail.com,+905013362224,Adana,2006,E,2018-01-18,1275.77,Aksesuar,Aktif
+A0000210,Hüseyin,Özdemir,huseyin.ozdemir1363@yandex.com,+905591007471,Gaziantep,1984,E,2024-05-25,1468.01,Ayakkabı,Aktif
+A0000211,İrem,Yıldız,irem.yildiz449@icloud.com,+905364101005,İzmir,1997,K,2025-09-07,1776.06,Ev Tekstili,Aktif
+A0000212,Tuğba,Özkan,tugba.ozkan887@icloud.com,+905395555121,Mersin,1998,K,2024-01-31,1707.56,Aksesuar,Aktif
+A0000213,Murat,Polat,murat.polat93@yandex.com,+905351793132,İzmir,1985,E,2019-12-20,488.16,Giyim,Aktif
+A0000214,Onur,Arslan,onur.arslan1087@icloud.com,+905424180007,İstanbul,1990,E,2021-07-20,1474.12,Aksesuar,Pasif
+A0000215,Tuğba,Erdoğan,tugba.erdogan1007@gmail.com,+905382567155,Mersin,2003,K,2020-03-16,1921.08,Aksesuar,Aktif
+A0000216,Elif,Kaya,elif.kaya593@yahoo.com,+905079548424,Antalya,1980,K,2018-11-27,1625.61,Ev Tekstili,Aktif
+A0000217,Melike,Kılıç,melike.kilic667@yandex.com,+905332141679,Diyarbakır,1974,K,2019-08-18,2087.61,Giyim,Pasif
+A0000218,Hüseyin,Acar,huseyin.acar1202@outlook.com,+905546571430,Adana,1957,E,2022-01-31,1337.86,Ev Tekstili,Aktif
+A0000219,Derya,Aksoy,derya.aksoy789@hotmail.com,+905530718194,İstanbul,1998,K,2025-05-15,1734.91,Aksesuar,Aktif
+A0000220,Nur,Kurt,nur.kurt293@outlook.com,+905450082750,İzmir,1956,K,2023-05-17,4664.06,Ayakkabı,Pasif
+A0000221,Derya,Aydın,derya.aydin1137@icloud.com,+905596267380,Ankara,2006,K,2022-08-12,290.55,Aksesuar,Aktif
+A0000222,Hasan,Yıldız,hasan.yildiz922@outlook.com,+905429364997,Ankara,2002,E,2022-03-29,1365.78,Ayakkabı,Pasif
+A0000223,Kaan,Kaya,kaan.kaya1269@hotmail.com,+905516103122,Mersin,1998,E,2024-03-02,1494.76,Giyim,Aktif
+A0000224,İrem,Yıldız,irem.yildiz1401@gmail.com,+905558742333,Konya,1986,K,2024-12-18,8668.32,Ayakkabı,Aktif
+A0000225,Yasemin,Kılıç,yasemin.kilic911@yahoo.com,+905061901340,İzmir,1956,K,2022-09-20,685.23,Ayakkabı,Pasif
+A0000226,Onur,Yıldırım,onur.yildirim611@outlook.com,+905306287307,Adana,1999,E,2020-10-25,1949.21,Ev Tekstili,Aktif
+A0000227,Emre,Eren,emre.eren1699@outlook.com,+905459363217,Trabzon,1970,E,2021-06-07,2001.14,Ayakkabı,Aktif
+A0000228,Tuğba,Arslan,tugba.arslan1471@yahoo.com,+905320761372,İstanbul,1959,K,2024-04-15,529.62,Ayakkabı,Aktif
+A0000229,Dilara,Şimşek,dilara.simsek122@hotmail.com,+905071589615,Bursa,1989,K,2020-12-14,298.68,Ayakkabı,Pasif
+A0000230,Murat,Şimşek,murat.simsek716@outlook.com,+905391500196,İzmir,1964,E,2023-09-27,1145.85,Ev Tekstili,Aktif
+A0000231,Hüseyin,Aslan,huseyin.aslan1096@icloud.com,+905076915318,İzmir,1991,E,2019-06-17,760.15,Giyim,Pasif
+A0000232,Hasan,Polat,hasan.polat707@icloud.com,+905595710788,İstanbul,1955,E,2018-08-25,1640.15,Giyim,Aktif
+A0000233,Hasan,Aslan,hasan.aslan1207@icloud.com,+905554821108,İzmir,1970,E,2019-12-29,609.39,Aksesuar,Aktif
+A0000234,Büşra,Çelik,busra.celik394@yandex.com,+905320534743,Konya,1963,K,2021-06-04,899.82,Giyim,Aktif
+A0000235,Oğuz,Yılmaz,oguz.yilmaz1169@outlook.com,+905079671159,Bursa,2002,E,2019-09-25,2194.41,Ayakkabı,Aktif
+A0000236,Selin,Şahin,selin.sahin343@hotmail.com,+905334407082,Eskişehir,2005,K,2022-01-27,1097.12,Ayakkabı,Aktif
+A0000237,Onur,Demir,onur.demir721@icloud.com,+905527917651,Adana,1988,E,2019-02-18,2325.88,Ayakkabı,Aktif
+A0000238,Onur,Türk,onur.turk1418@outlook.com,+905356549135,İstanbul,1985,E,2024-09-02,4818.32,Giyim,Aktif
+A0000239,Derya,Koç,derya.koc278@gmail.com,+905516561811,Konya,1960,K,2018-05-06,1728.17,Aksesuar,Aktif
+A0000240,Emine,Aksoy,emine.aksoy902@gmail.com,+905395437101,Konya,1961,K,2024-09-23,743.17,Ev Tekstili,Pasif
+A0000241,Yusuf,Öztürk,yusuf.ozturk788@outlook.com,+905333496774,Konya,1974,E,2023-04-14,3327.76,Ev Tekstili,Aktif
+A0000242,Hatice,Erdoğan,hatice.erdogan585@yandex.com,+905457924632,Samsun,1983,K,2019-11-10,482.12,Giyim,Aktif
+A0000243,Sibel,Şimşek,sibel.simsek310@yandex.com,+905050582446,İzmir,1986,K,2025-08-09,740.83,Ev Tekstili,Aktif
+A0000244,Emine,Yılmaz,emine.yilmaz376@gmail.com,+905424034712,Diyarbakır,2003,K,2020-10-18,1117.67,Ayakkabı,Aktif
+A0000245,Ceren,Eren,ceren.eren517@icloud.com,+905328348809,Diyarbakır,1958,K,2018-08-03,979.75,Ayakkabı,Aktif
+A0000246,Yusuf,Özdemir,yusuf.ozdemir1368@hotmail.com,+905068543842,İstanbul,1978,E,2023-12-30,1969.82,Ev Tekstili,Aktif
+A0000247,Can,Kara,can.kara541@hotmail.com,+905308186805,İzmir,2001,E,2023-11-20,5843.89,Ayakkabı,Aktif
+A0000248,Zeynep,Eren,zeynep.eren999@gmail.com,+905545859150,Bursa,1992,K,2018-01-27,1355.69,Ev Tekstili,Aktif
+A0000249,Elif,Korkmaz,elif.korkmaz770@outlook.com,+905431984966,İzmir,1958,K,2021-01-24,752.62,Aksesuar,Pasif
+A0000250,Ebru,Güneş,ebru.gunes695@outlook.com,+905453565945,Ankara,1989,K,2022-02-06,1167.1,Ev Tekstili,Pasif
+A0000251,Fatma,Demir,fatma.demir461@yahoo.com,+905324419043,Ankara,1968,K,2021-03-10,2219.18,Aksesuar,Aktif
+A0000252,Yusuf,Erdoğan,yusuf.erdogan535@yandex.com,+905461343331,İzmir,1989,E,2020-03-12,1300.5,Ayakkabı,Aktif
+A0000253,Derya,Şimşek,derya.simsek978@icloud.com,+905422572318,Konya,1994,K,2024-12-25,1930.42,Ayakkabı,Pasif
+A0000254,Merve,Yıldız,merve.yildiz1199@icloud.com,+905559383494,İstanbul,2002,K,2021-05-31,600.36,Aksesuar,Aktif
+A0000255,Büşra,Kurt,busra.kurt990@outlook.com,+905417541441,Ankara,1985,K,2021-11-16,625.31,Aksesuar,Pasif
+A0000256,Seda,Güneş,seda.gunes1688@yahoo.com,+905529258521,İstanbul,1967,K,2023-04-29,4396.79,Aksesuar,Aktif
+A0000257,Yasemin,Öztürk,yasemin.ozturk161@outlook.com,+905302735328,Ankara,1986,K,2025-09-03,1866.04,Aksesuar,Pasif
+A0000258,Sibel,Aslan,sibel.aslan795@hotmail.com,+905368233086,İstanbul,1979,K,2019-07-27,1182.52,Giyim,Pasif
+A0000259,Sibel,Özkan,sibel.ozkan54@icloud.com,+905461520659,Adana,1969,K,2025-05-12,4557.03,Ev Tekstili,Aktif
+A0000260,Onur,Polat,onur.polat204@yahoo.com,+905437467260,Kayseri,1962,E,2025-01-24,1125.32,Ev Tekstili,Aktif
+A0000261,Elif,Türk,elif.turk629@hotmail.com,+905430941256,Trabzon,1975,K,2021-09-29,171.24,Aksesuar,Pasif
+A0000262,Berk,Korkmaz,berk.korkmaz439@yahoo.com,+905356264014,Antalya,1981,E,2020-02-13,1461.24,Aksesuar,Aktif
+A0000263,Yusuf,Çetin,yusuf.cetin1609@icloud.com,+905302746911,Antalya,1993,E,2021-06-07,3199.4,Giyim,Aktif
+A0000264,Mustafa,Doğan,mustafa.dogan368@outlook.com,+905518214718,İstanbul,1999,E,2023-04-25,765.53,Ayakkabı,Aktif
+A0000265,Pınar,Aslan,pinar.aslan631@gmail.com,+905532215652,Mersin,1987,K,2023-12-28,2142.77,Aksesuar,Aktif
+A0000266,Barış,Yıldız,baris.yildiz375@yahoo.com,+905307904079,İstanbul,1988,E,2022-01-06,1905.12,Ev Tekstili,Aktif
+A0000267,Fatma,Güneş,fatma.gunes1327@outlook.com,+905067026312,İstanbul,2005,K,2023-06-01,2963.9,Aksesuar,Pasif
+A0000268,Kaan,Aydın,kaan.aydin890@outlook.com,+905326112333,İzmir,1997,E,2020-10-13,957.16,Ayakkabı,Aktif
+A0000269,Volkan,Güneş,volkan.gunes490@hotmail.com,+905544497558,Ankara,1977,E,2021-02-15,5198.2,Giyim,Aktif
+A0000270,Enes,Koç,enes.koc1036@icloud.com,+905533187556,Adana,2005,E,2023-07-24,3008.11,Giyim,Aktif
+A0000271,Selin,Şahin,selin.sahin342@gmail.com,+905426034687,Ankara,1960,K,2019-12-02,981.5,Aksesuar,Pasif
+A0000272,Burcu,Aksoy,burcu.aksoy1130@yandex.com,+905438977547,İstanbul,2005,K,2020-06-30,917.62,Ayakkabı,Aktif
+A0000273,Hüseyin,Yıldız,huseyin.yildiz322@yandex.com,+905318354774,İstanbul,1976,E,2025-12-03,1129.43,Ev Tekstili,Aktif
+A0000274,Merve,Yıldız,merve.yildiz998@yandex.com,+905410165782,Kayseri,1961,K,2021-05-28,164.77,Aksesuar,Aktif
+A0000275,Cem,Özdemir,cem.ozdemir1672@gmail.com,+905308023179,İstanbul,1959,E,2024-05-31,1426.62,Ev Tekstili,Aktif
+A0000276,Tolga,Polat,tolga.polat331@gmail.com,+905330023999,Konya,1973,E,2021-07-20,8548.6,Aksesuar,Aktif
+A0000277,Dilara,Kılıç,dilara.kilic223@gmail.com,+905441003741,İzmir,1995,K,2023-04-23,923.96,Ayakkabı,Aktif
+A0000278,Dilara,Erdoğan,dilara.erdogan220@yahoo.com,+905064703432,İstanbul,1955,K,2021-04-16,490.94,Ayakkabı,Pasif
+A0000279,Burcu,Türk,burcu.turk588@icloud.com,+905420700660,Gaziantep,1963,K,2025-10-18,2555.36,Giyim,Aktif
+A0000280,Zeynep,Demir,zeynep.demir412@yandex.com,+905061303457,Antalya,1971,K,2025-03-07,470.7,Ev Tekstili,Aktif
+A0000281,Nur,Özdemir,nur.ozdemir27@gmail.com,+905331781008,İstanbul,2005,K,2025-11-16,1111.09,Giyim,Aktif
+A0000282,Burak,Aydın,burak.aydin1575@yahoo.com,+905382670680,Ankara,1959,E,2022-01-13,1275.27,Giyim,Pasif
+A0000283,Aslı,Yıldırım,asli.yildirim4@yahoo.com,+905323409137,İstanbul,1956,K,2020-04-20,441.76,Ayakkabı,Aktif
+A0000284,Emre,Yıldırım,emre.yildirim1608@icloud.com,+905313019456,İstanbul,1962,E,2022-07-22,146.95,Aksesuar,Aktif
+A0000285,Enes,Güneş,enes.gunes899@outlook.com,+905388611775,Ankara,1957,E,2019-08-25,1028.56,Ev Tekstili,Aktif
+A0000286,Emre,Yılmaz,emre.yilmaz1457@outlook.com,+905314911804,Konya,1958,E,2019-11-17,897.99,Ev Tekstili,Aktif
+A0000287,Ayşe,Erdoğan,ayse.erdogan384@gmail.com,+905524029895,Bursa,1977,K,2021-07-12,865.43,Aksesuar,Aktif
+A0000288,Hatice,Demir,hatice.demir1591@yandex.com,+905366755406,Diyarbakır,2001,K,2025-01-15,2849.82,Aksesuar,Aktif
+A0000289,Ayşe,Doğan,ayse.dogan463@outlook.com,+905441255496,Eskişehir,1979,K,2023-06-13,5265.49,Ev Tekstili,Aktif
+A0000290,Murat,Kaya,murat.kaya511@icloud.com,+905052257054,Ankara,1964,E,2019-01-27,527.59,Aksesuar,Aktif
+A0000291,Selin,Özdemir,selin.ozdemir941@outlook.com,+905557644480,Bursa,1957,K,2019-02-20,1150.32,Giyim,Aktif
+A0000292,Gizem,Bulut,gizem.bulut1685@yahoo.com,+905464400109,Adana,1969,K,2024-03-20,1933.43,Giyim,Aktif
+A0000293,Oğuz,Tekin,oguz.tekin1425@icloud.com,+905304405929,Mersin,1991,E,2021-01-03,187.36,Giyim,Aktif
+A0000294,Murat,Kurt,murat.kurt743@yandex.com,+905012608997,İstanbul,1976,E,2020-12-14,1676.03,Aksesuar,Pasif
+A0000295,İrem,Kurt,irem.kurt1369@outlook.com,+905426019321,İstanbul,1983,K,2018-03-01,194.12,Aksesuar,Aktif
+A0000296,Hasan,Yıldırım,hasan.yildirim662@icloud.com,+905066080415,İstanbul,1986,E,2023-01-06,2638.43,Ev Tekstili,Aktif
+A0000297,Murat,Arslan,murat.arslan1041@yandex.com,+905074964883,Ankara,1955,E,2020-09-15,450.85,Ayakkabı,Aktif
+A0000298,Yasemin,Bulut,yasemin.bulut720@outlook.com,+905327852194,Ankara,1991,K,2024-11-12,2361.25,Ayakkabı,Aktif
+A0000299,Burcu,Güneş,burcu.gunes697@icloud.com,+905355891810,Antalya,1970,K,2020-03-05,887.36,Ayakkabı,Aktif
+A0000300,Emre,Çetin,emre.cetin530@outlook.com,+905427386860,Eskişehir,1969,E,2022-03-14,3109.96,Ev Tekstili,Aktif
+A0000301,Ali,Arslan,ali.arslan971@yahoo.com,+905307547719,İstanbul,1990,E,2019-02-22,2200.48,Giyim,Pasif
+A0000302,Gizem,Kaya,gizem.kaya1634@icloud.com,+905458573152,Antalya,2006,K,2023-01-02,818.81,Ayakkabı,Pasif
+A0000303,Esra,Arslan,esra.arslan196@outlook.com,+905056639122,Bursa,1979,K,2021-07-23,630.47,Aksesuar,Aktif
+A0000304,Volkan,Arslan,volkan.arslan1142@hotmail.com,+905423316137,Antalya,1996,E,2019-12-01,1685.97,Ayakkabı,Aktif
+A0000305,Yusuf,Kara,yusuf.kara519@outlook.com,+905518591038,İstanbul,1973,E,2022-06-23,1745.37,Ayakkabı,Aktif
+A0000306,Hasan,Güneş,hasan.gunes1585@hotmail.com,+905386633698,Ankara,1958,E,2020-01-10,760.27,Ayakkabı,Aktif
+A0000307,Oğuz,Bulut,oguz.bulut1345@icloud.com,+905015642292,İstanbul,1987,E,2023-11-21,1213.79,Ayakkabı,Pasif
+A0000308,Burcu,Korkmaz,burcu.korkmaz159@yahoo.com,+905355634315,İzmir,1991,K,2022-03-07,968.16,Giyim,Pasif
+A0000309,Burak,Korkmaz,burak.korkmaz1653@yahoo.com,+905393063941,Adana,1976,E,2024-07-18,1601.01,Ev Tekstili,Aktif
+A0000310,Zeynep,Çelik,zeynep.celik247@icloud.com,+905355178487,Gaziantep,1984,K,2020-05-17,2660.42,Aksesuar,Aktif
+A0000311,Berk,Aydın,berk.aydin1647@outlook.com,+905019515380,Eskişehir,1958,E,2019-06-03,2869.81,Aksesuar,Pasif
+A0000312,Zeynep,Bulut,zeynep.bulut259@yahoo.com,+905512409139,Ankara,1985,K,2023-04-11,4094.36,Ev Tekstili,Pasif
+A0000313,Furkan,Kurt,furkan.kurt483@hotmail.com,+905359236923,İstanbul,1965,E,2020-06-21,1810.67,Ev Tekstili,Aktif
+A0000314,Seda,Koç,seda.koc1148@yahoo.com,+905599464806,İzmir,2006,K,2021-03-03,1000.21,Aksesuar,Aktif
+A0000315,Hatice,Yılmaz,hatice.yilmaz1477@outlook.com,+905354230048,Adana,2002,K,2025-05-28,5538.36,Ev Tekstili,Aktif
+A0000316,Berk,Aydın,berk.aydin1013@yandex.com,+905532810125,Konya,1989,E,2021-03-23,1271.48,Giyim,Pasif
+A0000317,Burcu,Yıldız,burcu.yildiz1004@yandex.com,+905440760953,İzmir,1957,K,2021-12-31,548.8,Ayakkabı,Pasif
+A0000318,Ceren,Doğan,ceren.dogan362@yandex.com,+905416362251,Gaziantep,1970,K,2020-06-11,261.23,Ayakkabı,Aktif
+A0000319,Hatice,Acar,hatice.acar729@gmail.com,+905362865667,İzmir,1968,K,2018-04-20,331.82,Aksesuar,Pasif
+A0000320,Burak,Yılmaz,burak.yilmaz650@outlook.com,+905526945988,Eskişehir,1979,E,2025-11-11,9543.01,Ev Tekstili,Pasif
+A0000321,Mustafa,Çelik,mustafa.celik612@gmail.com,+905454618695,Trabzon,1991,E,2023-04-23,1387.27,Giyim,Pasif
+A0000322,Kemal,Kaya,kemal.kaya726@hotmail.com,+905321323105,Diyarbakır,1975,E,2019-06-11,1310.49,Aksesuar,Aktif
+A0000323,Mustafa,Polat,mustafa.polat403@gmail.com,+905415088092,Diyarbakır,2006,E,2022-06-11,1768.16,Giyim,Pasif
+A0000324,Selin,Eren,selin.eren1377@icloud.com,+905513450694,Ankara,1962,K,2018-02-19,615.13,Ev Tekstili,Aktif
+A0000325,Barış,Demir,baris.demir756@outlook.com,+905596127602,Mersin,1962,E,2024-03-22,2642.36,Giyim,Pasif
+A0000326,Burcu,Acar,burcu.acar423@yahoo.com,+905353416947,İstanbul,1994,K,2018-04-24,980.14,Ev Tekstili,Aktif
+A0000327,Merve,Şahin,merve.sahin1139@hotmail.com,+905359337706,İstanbul,1960,K,2023-01-17,765.37,Ayakkabı,Pasif
+A0000328,Emine,Acar,emine.acar320@yandex.com,+905522086332,Ankara,1989,K,2019-02-03,2727.53,Ev Tekstili,Pasif
+A0000329,Emine,Korkmaz,emine.korkmaz1032@gmail.com,+905514245251,İstanbul,1956,K,2018-06-01,11638.95,Ayakkabı,Aktif
+A0000330,İbrahim,Özkan,ibrahim.ozkan1486@icloud.com,+905597696962,İstanbul,1971,E,2018-02-01,1267.43,Aksesuar,Aktif
+A0000331,Mehmet,Şahin,mehmet.sahin834@gmail.com,+905016893038,Samsun,2000,E,2018-10-15,1283.91,Ev Tekstili,Aktif
+A0000332,Volkan,Tekin,volkan.tekin1152@gmail.com,+905452285251,İstanbul,1965,E,2020-07-09,5501.5,Ayakkabı,Aktif
+A0000333,Hatice,Güneş,hatice.gunes826@gmail.com,+905352959821,İzmir,1997,K,2019-07-27,1109.17,Giyim,Aktif
+A0000334,Emine,Bulut,emine.bulut797@outlook.com,+905309251327,İzmir,1974,K,2021-09-30,672.46,Ayakkabı,Aktif
+A0000335,Enes,Polat,enes.polat1398@yahoo.com,+905066497181,İzmir,1998,E,2025-02-02,1479.58,Giyim,Aktif
+A0000336,Cem,Aksoy,cem.aksoy1419@yahoo.com,+905072457141,Ankara,1989,E,2018-10-30,2485.18,Ev Tekstili,Aktif
+A0000337,İbrahim,Özkan,ibrahim.ozkan673@hotmail.com,+905076972574,İstanbul,1970,E,2024-12-03,2166.41,Giyim,Aktif
+A0000338,Cem,Yıldız,cem.yildiz18@gmail.com,+905512542380,Konya,1988,E,2024-04-19,762.68,Ev Tekstili,Aktif
+A0000339,Tuğba,Çetin,tugba.cetin1147@yahoo.com,+905449064604,Gaziantep,2002,K,2023-06-02,10845.78,Aksesuar,Aktif
+A0000340,Eren,Demir,eren.demir805@icloud.com,+905308606248,İzmir,1959,E,2023-03-16,833.26,Aksesuar,Aktif
+A0000341,Dilara,Şahin,dilara.sahin1692@hotmail.com,+905384295724,Ankara,1966,K,2021-12-07,263.12,Ev Tekstili,Aktif
+A0000342,Furkan,Çetin,furkan.cetin1179@hotmail.com,+905593300597,Konya,1961,E,2018-01-07,1212.47,Aksesuar,Aktif
+A0000343,Seda,Yıldız,seda.yildiz839@outlook.com,+905466739639,İstanbul,1966,K,2021-12-20,2600.32,Aksesuar,Aktif
+A0000344,Seda,Yılmaz,seda.yilmaz1211@icloud.com,+905309668950,İzmir,1958,K,2025-05-14,1186.09,Ayakkabı,Pasif
+A0000345,Enes,Kurt,enes.kurt796@gmail.com,+905334769454,Konya,1956,E,2024-07-31,1568.74,Ev Tekstili,Pasif
+A0000346,Serkan,Öztürk,serkan.ozturk1682@icloud.com,+905075470040,Ankara,1982,E,2021-09-24,6497.74,Ev Tekstili,Aktif
+A0000347,Enes,Öztürk,enes.ozturk1103@hotmail.com,+905465900834,Kayseri,1974,E,2025-11-08,932.15,Ev Tekstili,Aktif
+A0000348,Zeynep,Kılıç,zeynep.kilic1578@yahoo.com,+905312633509,Eskişehir,1984,K,2018-06-10,956.84,Ev Tekstili,Aktif
+A0000349,Nur,Aslan,nur.aslan167@icloud.com,+905361053866,Eskişehir,1998,K,2024-06-12,972.82,Ev Tekstili,Aktif
+A0000350,Furkan,Öztürk,furkan.ozturk1054@icloud.com,+905441882768,Ankara,1959,E,2021-11-01,637.96,Ev Tekstili,Pasif
+A0000351,Burak,Eren,burak.eren1224@yahoo.com,+905556944727,İstanbul,2003,E,2025-03-17,1695.31,Giyim,Aktif
+A0000352,Furkan,Erdoğan,furkan.erdogan586@yahoo.com,+905065937676,Ankara,1988,E,2020-08-03,4373.21,Ayakkabı,Pasif
+A0000353,Fatma,Yılmaz,fatma.yilmaz651@hotmail.com,+905468658195,İzmir,1970,K,2020-06-08,4110.76,Ev Tekstili,Aktif
+A0000354,Melike,Acar,melike.acar1657@hotmail.com,+905323329686,Kayseri,1973,K,2024-05-26,1951.3,Aksesuar,Aktif
+A0000355,Ali,Polat,ali.polat240@yahoo.com,+905368789987,İstanbul,1990,E,2018-09-01,4119.57,Ayakkabı,Aktif
+A0000356,Melike,Yıldırım,melike.yildirim1246@outlook.com,+905427844340,İstanbul,1974,K,2021-04-18,286.6,Giyim,Aktif
+A0000357,Derya,Kara,derya.kara1394@yandex.com,+905068584317,İstanbul,1983,K,2018-05-31,1971.31,Ayakkabı,Pasif
+A0000358,Selin,Koç,selin.koc64@gmail.com,+905541741183,Bursa,1965,K,2019-05-07,1174.57,Aksesuar,Pasif
+A0000359,Büşra,Şahin,busra.sahin378@outlook.com,+905545568937,Trabzon,2000,K,2020-09-16,129.31,Ayakkabı,Pasif
+A0000360,Berk,Öztürk,berk.ozturk443@yandex.com,+905598921454,Samsun,1972,E,2019-12-21,337.92,Aksesuar,Aktif
+A0000361,Dilara,Kılıç,dilara.kilic895@icloud.com,+905415286808,Konya,1957,K,2025-10-02,2928.61,Aksesuar,Aktif
+A0000362,Oğuz,Yıldız,oguz.yildiz192@icloud.com,+905456172140,Bursa,1957,E,2020-07-24,344.03,Aksesuar,Aktif
+A0000363,Yusuf,Çelik,yusuf.celik1018@yandex.com,+905423114328,Ankara,2004,E,2023-10-31,1208.68,Aksesuar,Pasif
+A0000364,Seda,Özkan,seda.ozkan1553@gmail.com,+905050569834,Ankara,1984,K,2019-03-14,1859.36,Ayakkabı,Aktif
+A0000365,Onur,Şimşek,onur.simsek1252@gmail.com,+905010334510,İzmir,1955,E,2022-02-07,1039.55,Ayakkabı,Aktif
+A0000366,Ali,Kılıç,ali.kilic883@gmail.com,+905541774034,Konya,1999,E,2020-06-08,213.27,Aksesuar,Pasif
+A0000367,Ayşe,Güneş,ayse.gunes836@gmail.com,+905513943923,Antalya,1996,K,2024-05-25,325.19,Giyim,Aktif
+A0000368,Ceren,Acar,ceren.acar807@icloud.com,+905457831314,Ankara,1993,K,2021-12-04,2486.13,Giyim,Aktif
+A0000369,Fatma,Öztürk,fatma.ozturk496@yahoo.com,+905552289621,Denizli,1972,K,2025-06-03,1647.21,Aksesuar,Aktif
+A0000370,Mehmet,Özdemir,mehmet.ozdemir1448@yahoo.com,+905328958347,Mersin,1965,E,2020-02-16,591.33,Ayakkabı,Aktif
+A0000371,Furkan,Güneş,furkan.gunes881@yahoo.com,+905393423124,Ankara,1970,E,2020-02-06,5516.38,Giyim,Pasif
+A0000372,Ahmet,Bulut,ahmet.bulut597@outlook.com,+905430179348,Gaziantep,1961,E,2021-07-18,4576.45,Ev Tekstili,Aktif
+A0000373,Yasemin,Aslan,yasemin.aslan313@hotmail.com,+905534967432,İstanbul,2000,K,2025-01-26,245.09,Giyim,Aktif
+A0000374,Nur,Özdemir,nur.ozdemir261@gmail.com,+905300841624,İzmir,2003,K,2025-07-22,591.88,Giyim,Aktif
+A0000375,Murat,Kaya,murat.kaya1175@gmail.com,+905357538455,Konya,1999,E,2021-10-10,1517.91,Aksesuar,Aktif
+A0000376,Büşra,Aslan,busra.aslan87@gmail.com,+905327590667,İstanbul,1984,K,2025-11-23,954.97,Ev Tekstili,Aktif
+A0000377,Dilara,Aydın,dilara.aydin751@gmail.com,+905019287119,Kayseri,1963,K,2019-07-04,4147.7,Ayakkabı,Pasif
+A0000378,Onur,Kara,onur.kara1597@icloud.com,+905417096122,Adana,1980,E,2025-04-11,7318.36,Ev Tekstili,Aktif
+A0000379,Selin,Türk,selin.turk300@hotmail.com,+905362331723,Konya,1971,K,2025-12-03,446.45,Ev Tekstili,Aktif
+A0000380,Dilara,Arslan,dilara.arslan1661@icloud.com,+905079285042,İstanbul,1972,K,2018-10-27,173.08,Ayakkabı,Aktif
+A0000381,Melike,Yıldırım,melike.yildirim1665@yandex.com,+905386432323,İzmir,1984,K,2024-10-29,2082.04,Giyim,Pasif
+A0000382,Tuğba,Demir,tugba.demir1604@icloud.com,+905519789573,Bursa,1976,K,2021-07-25,641.87,Aksesuar,Aktif
+A0000383,Ayşe,Koç,ayse.koc643@yahoo.com,+905554447575,Bursa,2001,K,2025-06-21,1099.78,Ev Tekstili,Aktif
+A0000384,Eren,Şimşek,eren.simsek680@yandex.com,+905455924461,İzmir,1968,E,2022-11-25,297.26,Ayakkabı,Pasif
+A0000385,İrem,Arslan,irem.arslan1612@gmail.com,+905310798151,Kayseri,1964,K,2025-09-21,832.91,Aksesuar,Aktif
+A0000386,Emre,Yılmaz,emre.yilmaz1515@outlook.com,+905301698544,İzmir,1955,E,2025-01-02,3861.63,Ev Tekstili,Aktif
+A0000387,Dilara,Özkan,dilara.ozkan575@yandex.com,+905438710063,Mersin,1990,K,2019-03-12,2828.02,Ev Tekstili,Aktif
+A0000388,Onur,Tekin,onur.tekin1470@icloud.com,+905319468451,İstanbul,1990,E,2025-06-23,858.02,Ev Tekstili,Aktif
+A0000389,Volkan,Acar,volkan.acar179@outlook.com,+905391017229,İzmir,1958,E,2019-10-30,5768.0,Giyim,Aktif
+A0000390,Oğuz,Türk,oguz.turk1614@icloud.com,+905382542198,İzmir,1962,E,2018-02-14,158.31,Ev Tekstili,Aktif
+A0000391,Seda,Şahin,seda.sahin1318@yandex.com,+905381127101,İstanbul,1968,K,2024-12-26,413.4,Ayakkabı,Aktif
+A0000392,Emine,Arslan,emine.arslan1083@hotmail.com,+905450209526,Denizli,1988,K,2025-04-08,1345.1,Ayakkabı,Aktif
+A0000393,Nur,Kurt,nur.kurt1474@gmail.com,+905337730931,Mersin,1990,K,2020-03-28,1946.69,Ev Tekstili,Pasif
+A0000394,Büşra,Arslan,busra.arslan1268@gmail.com,+905058825726,Ankara,1965,K,2025-07-30,701.52,Giyim,Aktif
+A0000395,Kemal,Öztürk,kemal.ozturk299@yahoo.com,+905451216337,Gaziantep,1999,E,2021-01-01,265.61,Ev Tekstili,Aktif
+A0000396,Elif,Doğan,elif.dogan1069@yandex.com,+905053685208,İzmir,1961,K,2024-02-05,1788.45,Giyim,Pasif
+A0000397,Burak,Arslan,burak.arslan242@outlook.com,+905413992619,Adana,1989,E,2023-09-23,1648.71,Aksesuar,Aktif
+A0000398,Büşra,Yılmaz,busra.yilmaz3@outlook.com,+905065997758,Gaziantep,2000,K,2024-07-13,415.3,Aksesuar,Pasif
+A0000399,Sibel,Yıldız,sibel.yildiz1144@icloud.com,+905308585705,İstanbul,1994,K,2024-09-04,1517.85,Aksesuar,Pasif
+A0000400,Tuğba,Demir,tugba.demir424@hotmail.com,+905052814749,İstanbul,1967,K,2020-07-28,1081.79,Aksesuar,Aktif
+A0000401,Berk,Özdemir,berk.ozdemir422@icloud.com,+905014284157,İstanbul,1981,E,2018-02-14,2893.57,Ayakkabı,Pasif
+A0000402,Onur,Erdoğan,onur.erdogan1059@gmail.com,+905464194319,Ankara,1995,E,2020-01-14,409.98,Ev Tekstili,Aktif
+A0000403,Sibel,Çelik,sibel.celik466@yahoo.com,+905434619872,İzmir,1964,K,2022-03-28,624.67,Ayakkabı,Aktif
+A0000404,Seda,Güneş,seda.gunes1233@outlook.com,+905438394542,İstanbul,1974,K,2024-03-24,1517.24,Ayakkabı,Aktif
+A0000405,Merve,Aksoy,merve.aksoy427@icloud.com,+905412428014,Mersin,1967,K,2018-10-16,2054.49,Aksesuar,Aktif
+A0000406,Zeynep,Aydın,zeynep.aydin554@outlook.com,+905513266471,Eskişehir,1984,K,2019-01-12,1311.2,Ev Tekstili,Pasif
+A0000407,Sibel,Polat,sibel.polat201@icloud.com,+905390663584,İzmir,1997,K,2020-12-23,4824.07,Giyim,Pasif
+A0000408,Mustafa,Kurt,mustafa.kurt627@hotmail.com,+905326222727,Konya,2002,E,2022-12-11,1005.37,Giyim,Aktif
+A0000409,Selin,Yılmaz,selin.yilmaz660@outlook.com,+905307898132,Konya,1997,K,2023-05-20,1694.26,Ev Tekstili,Aktif
+A0000410,Selin,Çelik,selin.celik686@yahoo.com,+905391744247,İstanbul,1989,K,2025-10-18,2906.85,Ev Tekstili,Aktif
+A0000411,Nur,Polat,nur.polat312@hotmail.com,+905447526978,Denizli,1986,K,2020-12-09,363.7,Aksesuar,Pasif
+A0000412,Mustafa,Korkmaz,mustafa.korkmaz798@outlook.com,+905322401839,Gaziantep,1984,E,2018-11-17,4036.81,Ayakkabı,Aktif
+A0000413,İbrahim,Tekin,ibrahim.tekin970@yahoo.com,+905365744187,Trabzon,1977,E,2023-09-21,629.49,Ev Tekstili,Aktif
+A0000414,Tolga,Demir,tolga.demir1025@yandex.com,+905459032790,İzmir,1981,E,2025-01-04,1538.9,Ayakkabı,Aktif
+A0000415,Barış,Kılıç,baris.kilic872@yandex.com,+905071916862,İstanbul,1980,E,2022-06-12,2643.64,Ev Tekstili,Aktif
+A0000416,Ahmet,Şahin,ahmet.sahin943@yandex.com,+905337539671,Adana,1960,E,2024-12-18,1740.49,Ayakkabı,Aktif
+A0000417,Pınar,Korkmaz,pinar.korkmaz500@yahoo.com,+905013791773,İstanbul,1956,K,2021-04-22,876.43,Ev Tekstili,Aktif
+A0000418,Burak,Çelik,burak.celik896@outlook.com,+905598727423,Diyarbakır,1984,E,2018-03-17,4115.59,Aksesuar,Aktif
+A0000419,Tolga,Kaya,tolga.kaya1484@hotmail.com,+905327340789,İzmir,1975,E,2018-07-21,705.39,Ev Tekstili,Aktif
+A0000420,Pınar,Aydın,pinar.aydin124@hotmail.com,+905416022259,Kayseri,1992,K,2024-02-27,3240.02,Giyim,Aktif
+A0000421,Hasan,Çetin,hasan.cetin1286@hotmail.com,+905510635517,Denizli,1987,E,2025-04-12,942.42,Aksesuar,Aktif
+A0000422,Tuğba,Erdoğan,tugba.erdogan656@hotmail.com,+905307330403,Mersin,1982,K,2018-12-11,7243.38,Ayakkabı,Pasif
+A0000423,Berk,Güneş,berk.gunes94@yahoo.com,+905326413399,Denizli,1997,E,2025-11-21,734.85,Giyim,Aktif
+A0000424,Oğuz,Kılıç,oguz.kilic1446@yahoo.com,+905511129132,İstanbul,2004,E,2021-02-05,4424.77,Ayakkabı,Aktif
+A0000425,İrem,Acar,irem.acar285@yandex.com,+905066944591,İstanbul,1984,K,2022-12-08,4418.58,Giyim,Pasif
+A0000426,Cem,Özkan,cem.ozkan143@yandex.com,+905305024508,İstanbul,1989,E,2023-03-30,6308.72,Ayakkabı,Pasif
+A0000427,Yasemin,Şahin,yasemin.sahin1261@hotmail.com,+905016191552,Ankara,1976,K,2021-04-30,2091.65,Aksesuar,Aktif
+A0000428,Can,Şimşek,can.simsek1659@gmail.com,+905369438935,Ankara,1956,E,2020-02-14,581.36,Giyim,Aktif
+A0000429,Burcu,Çetin,burcu.cetin1294@yahoo.com,+905420452134,Bursa,1964,K,2024-09-13,206.64,Ayakkabı,Aktif
+A0000430,Dilara,Özkan,dilara.ozkan1038@hotmail.com,+905366409051,Gaziantep,1964,K,2025-02-28,1667.72,Ayakkabı,Pasif
+A0000431,Melike,Demir,melike.demir492@icloud.com,+905010226461,İstanbul,1969,K,2018-06-30,916.84,Giyim,Pasif
+A0000432,Esra,Şimşek,esra.simsek706@outlook.com,+905438783608,İstanbul,2002,K,2025-06-16,824.19,Giyim,Aktif
+A0000433,Yasemin,Aslan,yasemin.aslan856@icloud.com,+905064247385,Diyarbakır,1982,K,2025-08-08,2542.58,Ev Tekstili,Pasif
+A0000434,Esra,Kılıç,esra.kilic292@yandex.com,+905457645603,Bursa,1968,K,2019-08-02,4162.5,Aksesuar,Pasif
+A0000435,İbrahim,Aksoy,ibrahim.aksoy523@yahoo.com,+905551258174,İstanbul,2003,E,2025-10-08,389.57,Aksesuar,Aktif
+A0000436,Cem,Arslan,cem.arslan26@yahoo.com,+905011229980,Mersin,1965,E,2018-09-18,1823.4,Aksesuar,Aktif
+A0000437,Furkan,Erdoğan,furkan.erdogan226@yandex.com,+905594597354,İstanbul,1981,E,2020-02-08,1417.01,Aksesuar,Aktif
+A0000438,Berk,Yılmaz,berk.yilmaz95@yahoo.com,+905068368682,Trabzon,2004,E,2022-07-30,3990.0,Ev Tekstili,Aktif
+A0000439,Yasemin,Kurt,yasemin.kurt1335@yandex.com,+905316773762,Samsun,1965,K,2025-12-04,2769.99,Giyim,Aktif
+A0000440,Selin,Aslan,selin.aslan1382@icloud.com,+905535580812,Eskişehir,1982,K,2022-12-15,2673.33,Ayakkabı,Aktif
+A0000441,Elif,Çetin,elif.cetin703@hotmail.com,+905010232908,Eskişehir,1959,K,2021-04-09,2960.72,Giyim,Pasif
+A0000442,Gizem,Özkan,gizem.ozkan1521@outlook.com,+905411275317,Konya,1957,K,2025-12-27,3148.08,Ev Tekstili,Aktif
+A0000443,Gizem,Özkan,gizem.ozkan380@yandex.com,+905079803211,Eskişehir,1971,K,2023-06-22,841.43,Aksesuar,Aktif
+A0000444,Tuğba,Arslan,tugba.arslan961@hotmail.com,+905355851923,İstanbul,1986,K,2024-05-19,6089.07,Ayakkabı,Pasif
+A0000445,Aslı,Erdoğan,asli.erdogan571@hotmail.com,+905447006702,Adana,1993,K,2021-04-14,1558.3,Aksesuar,Aktif
+A0000446,Onur,Erdoğan,onur.erdogan1116@icloud.com,+905326464744,Adana,1997,E,2022-06-09,542.79,Aksesuar,Aktif
+A0000447,Nur,Arslan,nur.arslan1393@gmail.com,+905436275896,Denizli,1971,K,2022-06-18,3155.21,Aksesuar,Aktif
+A0000448,Enes,Bulut,enes.bulut206@icloud.com,+905397815303,Bursa,2004,E,2024-05-21,902.37,Giyim,Aktif
+A0000449,Kaan,Yıldız,kaan.yildiz74@yahoo.com,+905332079484,Kayseri,1973,E,2021-01-13,4942.72,Aksesuar,Aktif
+A0000450,Pınar,Şimşek,pinar.simsek144@outlook.com,+905460627666,İstanbul,2002,K,2021-08-06,665.79,Aksesuar,Aktif
+A0000451,Derya,Polat,derya.polat284@yandex.com,+905519190051,İstanbul,1959,K,2023-01-26,1550.05,Ayakkabı,Pasif
+A0000452,Hasan,Şimşek,hasan.simsek172@yandex.com,+905556392595,Mersin,1987,E,2022-03-05,2952.7,Giyim,Aktif
+A0000453,Cem,Polat,cem.polat761@gmail.com,+905424752619,Bursa,1998,E,2023-05-09,1211.47,Ayakkabı,Aktif
+A0000454,Selin,Kılıç,selin.kilic1136@outlook.com,+905064485555,İstanbul,1988,K,2019-03-19,1209.23,Ayakkabı,Aktif
+A0000455,Emre,Özkan,emre.ozkan132@yandex.com,+905307206596,İzmir,1968,E,2021-03-15,666.87,Ev Tekstili,Aktif
+A0000456,Aslı,Şimşek,asli.simsek573@yandex.com,+905324760466,İzmir,1971,K,2022-06-22,969.48,Aksesuar,Aktif
+A0000457,Emre,Şahin,emre.sahin178@outlook.com,+905412461876,Ankara,1961,E,2020-07-29,1280.11,Ayakkabı,Aktif
+A0000458,Ebru,Özkan,ebru.ozkan949@yahoo.com,+905381789653,Eskişehir,1981,K,2025-09-04,343.63,Ev Tekstili,Aktif
+A0000459,Merve,Çelik,merve.celik1534@gmail.com,+905533375209,İstanbul,1989,K,2021-10-30,1092.94,Ayakkabı,Aktif
+A0000460,Murat,Yıldız,murat.yildiz369@yahoo.com,+905316923906,İstanbul,1982,E,2019-12-26,2790.38,Giyim,Aktif
+A0000461,Tuğba,Güneş,tugba.gunes414@hotmail.com,+905443903268,Gaziantep,1965,K,2023-10-12,7394.5,Ayakkabı,Aktif
+A0000462,Emre,Özdemir,emre.ozdemir742@yandex.com,+905417544874,Bursa,1997,E,2018-11-15,1339.57,Aksesuar,Aktif
+A0000463,Cem,Kara,cem.kara1287@yandex.com,+905530730510,İstanbul,2001,E,2018-10-30,1266.54,Ev Tekstili,Aktif
+A0000464,Hüseyin,Doğan,huseyin.dogan418@gmail.com,+905556496501,İstanbul,1994,E,2023-07-15,923.11,Giyim,Pasif
+A0000465,Sibel,Kurt,sibel.kurt1518@icloud.com,+905079234088,Kayseri,1959,K,2025-09-16,1024.04,Ayakkabı,Aktif
+A0000466,Eren,Tekin,eren.tekin239@outlook.com,+905010336339,Bursa,1964,E,2023-07-09,1574.99,Aksesuar,Aktif
+A0000467,Onur,Yıldız,onur.yildiz1367@yahoo.com,+905452590522,İstanbul,1987,E,2023-10-02,1029.57,Ayakkabı,Aktif
+A0000468,Yusuf,Aydın,yusuf.aydin723@yandex.com,+905548983163,Adana,1966,E,2025-11-16,1853.29,Giyim,Aktif
+A0000469,Tolga,Polat,tolga.polat501@yahoo.com,+905318933635,Mersin,1967,E,2025-07-14,1655.71,Ayakkabı,Pasif
+A0000470,Hatice,Koç,hatice.koc1581@yandex.com,+905595541127,İstanbul,1997,K,2019-12-08,1629.79,Aksesuar,Aktif
+A0000471,Büşra,Tekin,busra.tekin1390@yahoo.com,+905305406692,Konya,1992,K,2022-02-24,2896.63,Giyim,Aktif
+A0000472,Volkan,Erdoğan,volkan.erdogan1696@icloud.com,+905529414687,Gaziantep,1984,E,2020-12-16,10172.98,Giyim,Aktif
+A0000473,Murat,Özdemir,murat.ozdemir734@outlook.com,+905333285571,İzmir,1987,E,2024-11-24,2332.94,Ayakkabı,Pasif
+A0000474,Eren,Çetin,eren.cetin690@gmail.com,+905411141348,Mersin,2002,E,2025-03-13,2045.57,Ayakkabı,Aktif
+A0000475,Büşra,Doğan,busra.dogan480@hotmail.com,+905446882507,Denizli,1961,K,2022-12-23,288.15,Aksesuar,Pasif
+A0000476,Emre,Doğan,emre.dogan649@hotmail.com,+905311917207,Gaziantep,1995,E,2018-07-30,2249.97,Ev Tekstili,Pasif
+A0000477,Emine,Kaya,emine.kaya1562@icloud.com,+905361171421,Mersin,1958,K,2024-10-01,602.78,Ev Tekstili,Aktif
+A0000478,Hüseyin,Doğan,huseyin.dogan1@outlook.com,+905055548545,İzmir,1973,E,2024-05-01,3607.97,Ayakkabı,Aktif
+A0000479,İbrahim,Şimşek,ibrahim.simsek1315@yandex.com,+905555374546,İzmir,2000,E,2021-07-02,3040.11,Giyim,Aktif
+A0000480,Volkan,Tekin,volkan.tekin141@yandex.com,+905440869155,İzmir,1955,E,2021-02-13,688.07,Aksesuar,Aktif
+A0000481,Gizem,Korkmaz,gizem.korkmaz131@yandex.com,+905398508296,Konya,1995,K,2024-10-20,1954.56,Aksesuar,Pasif
+A0000482,Mehmet,Çelik,mehmet.celik1133@hotmail.com,+905457067701,Bursa,1964,E,2018-02-28,3529.36,Ev Tekstili,Aktif
+A0000483,Derya,Kılıç,derya.kilic1331@hotmail.com,+905537478617,İstanbul,1995,K,2019-06-16,567.13,Ev Tekstili,Pasif
+A0000484,Burcu,Aksoy,burcu.aksoy1679@outlook.com,+905017637730,İstanbul,1969,K,2024-09-16,1427.36,Ev Tekstili,Aktif
+A0000485,Hüseyin,Yılmaz,huseyin.yilmaz1192@icloud.com,+905542610296,Ankara,1992,E,2019-11-06,405.89,Aksesuar,Aktif
+A0000486,Ayşe,Bulut,ayse.bulut715@outlook.com,+905356800337,İzmir,1969,K,2024-05-16,1758.99,Giyim,Aktif
+A0000487,Ahmet,Özkan,ahmet.ozkan508@yandex.com,+905449845389,İstanbul,1959,E,2018-11-12,5185.35,Ayakkabı,Aktif
+A0000488,Melike,Polat,melike.polat958@outlook.com,+905447386545,Trabzon,1976,K,2021-06-25,1975.32,Giyim,Aktif
+A0000489,Murat,Şimşek,murat.simsek1506@gmail.com,+905411594676,Konya,1996,E,2018-04-09,1380.51,Ev Tekstili,Pasif
+A0000490,Hasan,Doğan,hasan.dogan1298@yahoo.com,+905368464312,Eskişehir,1986,E,2024-01-17,2499.35,Ayakkabı,Aktif
+A0000491,Ahmet,Eren,ahmet.eren815@yahoo.com,+905465478590,Ankara,1997,E,2019-09-23,3201.05,Ayakkabı,Aktif
+A0000492,Hasan,Kılıç,hasan.kilic914@yandex.com,+905390787427,İstanbul,1994,E,2022-02-23,4042.72,Ayakkabı,Aktif
+A0000493,Onur,Demir,onur.demir1387@yandex.com,+905056248984,Ankara,1983,E,2020-10-11,628.24,Aksesuar,Aktif
+A0000494,Aslı,Doğan,asli.dogan962@gmail.com,+905543366096,İstanbul,2000,K,2019-03-06,5065.99,Ev Tekstili,Aktif
+A0000495,Ebru,Kaya,ebru.kaya979@yahoo.com,+905530418481,Ankara,1963,K,2023-07-30,1391.97,Ev Tekstili,Aktif
+A0000496,Büşra,Aksoy,busra.aksoy458@gmail.com,+905413179073,Gaziantep,1973,K,2023-07-29,621.23,Ayakkabı,Aktif
+A0000497,İrem,Doğan,irem.dogan1020@outlook.com,+905593843481,Adana,1993,K,2024-02-29,7731.55,Ayakkabı,Pasif
+A0000498,Pınar,Kılıç,pinar.kilic1098@icloud.com,+905449908508,Ankara,1971,K,2019-05-10,3254.45,Giyim,Pasif
+A0000499,Ebru,Tekin,ebru.tekin637@hotmail.com,+905522013664,Bursa,2003,K,2021-03-25,1721.8,Ayakkabı,Pasif
+A0000500,Fatma,Özdemir,fatma.ozdemir134@gmail.com,+905530177428,Ankara,2002,K,2024-01-24,2284.97,Giyim,Aktif
+A0000501,Gizem,Yılmaz,gizem.yilmaz1601@outlook.com,+905424261443,İstanbul,1960,K,2024-09-30,1608.24,Giyim,Aktif
+A0000502,Derya,Öztürk,derya.ozturk246@gmail.com,+905445816877,Bursa,1987,K,2023-10-11,1001.68,Ev Tekstili,Aktif
+A0000503,Aslı,Kılıç,asli.kilic1172@outlook.com,+905397023676,Samsun,1961,K,2022-12-20,817.4,Giyim,Pasif
+A0000504,Kemal,Yıldız,kemal.yildiz311@outlook.com,+905519757025,Denizli,1974,E,2023-08-12,1989.87,Aksesuar,Aktif
+A0000505,Fatma,Demir,fatma.demir882@yahoo.com,+905391222231,Ankara,2003,K,2018-06-14,775.03,Ev Tekstili,Aktif
+A0000506,Enes,Yılmaz,enes.yilmaz821@outlook.com,+905539494869,İstanbul,1978,E,2023-09-19,1258.76,Ev Tekstili,Aktif
+A0000507,Cem,Öztürk,cem.ozturk194@yandex.com,+905533194871,Ankara,1955,E,2023-08-12,718.06,Ev Tekstili,Aktif
+A0000508,Pınar,Erdoğan,pinar.erdogan1084@gmail.com,+905357934000,Trabzon,1987,K,2022-04-05,1325.49,Giyim,Aktif
+A0000509,Enes,Kaya,enes.kaya227@hotmail.com,+905326580200,İstanbul,1961,E,2023-09-03,1108.31,Ev Tekstili,Aktif
+A0000510,Dilara,Özkan,dilara.ozkan1245@gmail.com,+905540158518,İstanbul,1973,K,2019-12-16,704.84,Giyim,Aktif
+A0000511,Emine,Acar,emine.acar410@hotmail.com,+905058565462,Antalya,1983,K,2022-05-06,901.27,Giyim,Pasif
+A0000512,Onur,Aksoy,onur.aksoy1440@gmail.com,+905053823189,İstanbul,1968,E,2021-04-26,2387.3,Ev Tekstili,Aktif
+A0000513,Ahmet,Acar,ahmet.acar897@yandex.com,+905062593858,Ankara,1999,E,2018-05-23,767.96,Aksesuar,Aktif
+A0000514,Cem,Şimşek,cem.simsek50@gmail.com,+905356410392,Antalya,1965,E,2023-01-01,1191.42,Ayakkabı,Aktif
+A0000515,Hatice,Kılıç,hatice.kilic1684@yandex.com,+905461307024,Eskişehir,1974,K,2025-04-21,948.76,Giyim,Aktif
+A0000516,Volkan,Kaya,volkan.kaya113@icloud.com,+905469703911,İstanbul,2000,E,2019-05-09,5293.45,Giyim,Aktif
+A0000517,Merve,Aydın,merve.aydin1316@icloud.com,+905384616864,Denizli,1962,K,2025-11-27,1528.25,Giyim,Aktif
+A0000518,Eren,Yıldırım,eren.yildirim1379@gmail.com,+905437581692,Diyarbakır,1964,E,2025-04-29,1028.02,Ev Tekstili,Aktif
+A0000519,Murat,Yıldırım,murat.yildirim1223@yahoo.com,+905429287108,Trabzon,1967,E,2018-07-27,3528.09,Aksesuar,Pasif
+A0000520,Hüseyin,Doğan,huseyin.dogan1341@icloud.com,+905534183459,İstanbul,1972,E,2023-06-09,3322.95,Ev Tekstili,Aktif
+A0000521,Kaan,Yıldırım,kaan.yildirim77@yahoo.com,+905591753267,Gaziantep,1992,E,2025-10-14,4506.89,Aksesuar,Aktif
+A0000522,Cem,Kara,cem.kara957@yahoo.com,+905432969030,Kayseri,1984,E,2022-04-02,2327.09,Ev Tekstili,Aktif
+A0000523,Kaan,Korkmaz,kaan.korkmaz8@outlook.com,+905389063492,Samsun,1967,E,2020-12-12,516.89,Giyim,Pasif
+A0000524,Eren,Çelik,eren.celik409@outlook.com,+905429274612,İstanbul,1978,E,2018-06-21,597.54,Ev Tekstili,Aktif
+A0000525,Murat,Doğan,murat.dogan183@gmail.com,+905332120801,Mersin,1998,E,2022-05-12,2808.91,Aksesuar,Pasif
+A0000526,Mehmet,Kılıç,mehmet.kilic1161@yahoo.com,+905389744068,Konya,1967,E,2018-05-20,1043.77,Giyim,Aktif
+A0000527,Pınar,Çelik,pinar.celik216@yandex.com,+905520949451,İstanbul,2006,K,2019-03-23,1416.04,Ayakkabı,Aktif
+A0000528,Ayşe,Yıldırım,ayse.yildirim713@yandex.com,+905464658176,Ankara,1979,K,2022-08-10,991.87,Ayakkabı,Pasif
+A0000529,Gizem,Bulut,gizem.bulut893@yahoo.com,+905419562232,Ankara,2002,K,2021-05-20,4985.75,Ayakkabı,Aktif
+A0000530,Murat,Kaya,murat.kaya1154@outlook.com,+905359968076,İstanbul,1955,E,2025-12-14,2983.36,Giyim,Aktif
+A0000531,Hatice,Kaya,hatice.kaya847@gmail.com,+905558133752,Denizli,1970,K,2021-10-12,2377.96,Ayakkabı,Pasif
+A0000532,Hatice,Yılmaz,hatice.yilmaz282@yandex.com,+905523739399,İstanbul,1958,K,2019-04-20,580.56,Ayakkabı,Pasif
+A0000533,Eren,Koç,eren.koc1051@outlook.com,+905310119737,Konya,1988,E,2024-02-05,2505.34,Ev Tekstili,Aktif
+A0000534,Hatice,Erdoğan,hatice.erdogan786@yandex.com,+905074270156,İzmir,1957,K,2019-11-29,2674.47,Aksesuar,Pasif
+A0000535,Oğuz,Demir,oguz.demir166@yahoo.com,+905466127847,İstanbul,1979,E,2023-12-04,1259.66,Ev Tekstili,Pasif
+A0000536,Kemal,Yıldız,kemal.yildiz464@outlook.com,+905419767376,Antalya,1995,E,2018-12-04,3057.31,Aksesuar,Aktif
+A0000537,Emine,Acar,emine.acar241@gmail.com,+905353122881,Gaziantep,1964,K,2021-12-24,405.1,Ayakkabı,Aktif
+A0000538,Ceren,Yılmaz,ceren.yilmaz1153@outlook.com,+905076680114,İzmir,1968,K,2024-08-11,487.04,Giyim,Aktif
+A0000539,Büşra,Eren,busra.eren851@yahoo.com,+905444570758,İzmir,1978,K,2021-03-31,384.05,Aksesuar,Aktif
+A0000540,Enes,Şimşek,enes.simsek25@gmail.com,+905387291515,İstanbul,1978,E,2018-11-06,1002.61,Ev Tekstili,Aktif
+A0000541,Emre,Korkmaz,emre.korkmaz1325@gmail.com,+905337946410,İstanbul,1990,E,2021-01-07,4076.0,Aksesuar,Aktif
+A0000542,Ayşe,Acar,ayse.acar248@icloud.com,+905518496948,Kayseri,1972,K,2019-01-08,743.1,Giyim,Aktif
+A0000543,Ali,Erdoğan,ali.erdogan145@outlook.com,+905319914561,Bursa,1977,E,2020-12-13,1737.82,Aksesuar,Aktif
+A0000544,Aslı,Erdoğan,asli.erdogan952@gmail.com,+905394111006,Ankara,1969,K,2023-12-07,2097.98,Aksesuar,Aktif
+A0000545,Selin,Yıldırım,selin.yildirim381@yahoo.com,+905591838251,İstanbul,1994,K,2020-02-18,887.07,Ev Tekstili,Pasif
+A0000546,Sibel,Öztürk,sibel.ozturk829@yandex.com,+905426127435,Ankara,1960,K,2021-05-31,1298.71,Giyim,Aktif
+A0000547,Hatice,Yıldız,hatice.yildiz692@yahoo.com,+905323577288,İstanbul,1968,K,2018-07-16,1040.14,Aksesuar,Pasif
+A0000548,Emine,Acar,emine.acar1374@icloud.com,+905071867837,Eskişehir,2004,K,2025-09-13,218.52,Ayakkabı,Aktif
+A0000549,Oğuz,Kara,oguz.kara1229@outlook.com,+905332497539,İzmir,2002,E,2024-02-09,1039.73,Giyim,Aktif
+A0000550,Eren,Yıldırım,eren.yildirim193@gmail.com,+905380312236,Mersin,1978,E,2022-01-24,1090.62,Ev Tekstili,Pasif
+A0000551,Furkan,Yılmaz,furkan.yilmaz1105@icloud.com,+905423976327,Adana,1965,E,2021-05-10,311.73,Ayakkabı,Aktif
+A0000552,Kemal,Erdoğan,kemal.erdogan938@yandex.com,+905332183577,Ankara,1971,E,2020-11-03,1190.77,Ev Tekstili,Aktif
+A0000553,Ali,Kılıç,ali.kilic832@yahoo.com,+905423722827,Diyarbakır,2001,E,2020-07-17,430.48,Giyim,Aktif
+A0000554,Pınar,Şahin,pinar.sahin360@gmail.com,+905431497516,Eskişehir,2001,K,2018-09-15,271.11,Ayakkabı,Aktif
+A0000555,Ali,Demir,ali.demir563@yahoo.com,+905446591487,İzmir,1991,E,2025-07-06,1539.77,Giyim,Aktif
+A0000556,Ceren,Doğan,ceren.dogan526@yandex.com,+905441137150,İstanbul,1986,K,2022-08-12,790.3,Ev Tekstili,Pasif
+A0000557,Derya,Türk,derya.turk1062@yahoo.com,+905018227595,Konya,1979,K,2022-09-19,772.26,Ayakkabı,Pasif
+A0000558,Kaan,Aydın,kaan.aydin1008@hotmail.com,+905011133073,İstanbul,1963,E,2019-08-22,2036.2,Aksesuar,Aktif
+A0000559,Hüseyin,Doğan,huseyin.dogan929@outlook.com,+905443599855,İstanbul,1979,E,2018-12-11,2671.99,Aksesuar,Aktif
+A0000560,Ceren,Kaya,ceren.kaya578@outlook.com,+905389851106,Kayseri,1958,K,2025-05-02,1526.79,Ev Tekstili,Aktif
+A0000561,Onur,Demir,onur.demir923@icloud.com,+905069652910,İzmir,1965,E,2025-06-04,899.02,Aksesuar,Aktif
+A0000562,Murat,Şahin,murat.sahin73@hotmail.com,+905321641341,İstanbul,1986,E,2025-11-14,602.2,Ayakkabı,Aktif
+A0000563,Enes,Kaya,enes.kaya392@yahoo.com,+905360094743,İzmir,1978,E,2021-09-19,570.63,Ev Tekstili,Aktif
+A0000564,Selin,Yıldız,selin.yildiz1574@gmail.com,+905311435147,Konya,1999,K,2021-10-31,2875.76,Ev Tekstili,Aktif
+A0000565,Murat,Demir,murat.demir364@yandex.com,+905465586894,İzmir,1984,E,2019-08-05,3072.01,Giyim,Aktif
+A0000566,Hatice,Şimşek,hatice.simsek1187@outlook.com,+905592108882,Bursa,1964,K,2025-01-06,2104.81,Giyim,Aktif
+A0000567,Merve,Korkmaz,merve.korkmaz945@hotmail.com,+905073297159,İstanbul,1970,K,2021-06-09,554.07,Giyim,Aktif
+A0000568,Elif,Güneş,elif.gunes1465@yahoo.com,+905417478794,Kayseri,1971,K,2018-12-14,689.42,Aksesuar,Aktif
+A0000569,Pınar,Kaya,pinar.kaya39@gmail.com,+905528904441,Ankara,2006,K,2020-05-07,836.07,Ev Tekstili,Aktif
+A0000570,Volkan,Yılmaz,volkan.yilmaz529@outlook.com,+905308786658,İzmir,1996,E,2023-09-29,496.21,Giyim,Pasif
+A0000571,Oğuz,Kara,oguz.kara1463@gmail.com,+905317853891,Adana,2000,E,2018-10-13,2633.63,Giyim,Pasif
+A0000572,Ebru,Demir,ebru.demir150@hotmail.com,+905332450503,İzmir,1985,K,2018-02-10,710.54,Ayakkabı,Aktif
+A0000573,Emine,Kara,emine.kara1643@hotmail.com,+905381471359,Mersin,1991,K,2025-03-14,490.13,Ayakkabı,Aktif
+A0000574,Merve,Türk,merve.turk1251@icloud.com,+905418196324,Antalya,1974,K,2020-10-06,2471.53,Aksesuar,Aktif
+A0000575,Fatma,Demir,fatma.demir764@yahoo.com,+905390642625,Samsun,1977,K,2020-05-27,286.72,Aksesuar,Aktif
+A0000576,Hüseyin,Bulut,huseyin.bulut1571@icloud.com,+905329119276,Bursa,1997,E,2022-01-10,1213.62,Ev Tekstili,Pasif
+A0000577,Ahmet,Demir,ahmet.demir1669@yahoo.com,+905391727780,İstanbul,1986,E,2024-12-15,155.03,Aksesuar,Aktif
+A0000578,Berk,Şimşek,berk.simsek1346@yahoo.com,+905451983073,Adana,1959,E,2022-10-09,1927.45,Ayakkabı,Aktif
+A0000579,Gizem,Yıldırım,gizem.yildirim1546@gmail.com,+905467167702,İzmir,2005,K,2019-11-15,313.98,Aksesuar,Pasif
+A0000580,Hatice,Eren,hatice.eren916@hotmail.com,+905325336580,Denizli,1999,K,2021-07-30,718.54,Giyim,Aktif
+A0000581,Eren,Bulut,eren.bulut1660@hotmail.com,+905535928354,İstanbul,2005,E,2020-10-25,987.59,Ayakkabı,Aktif
+A0000582,Merve,Güneş,merve.gunes867@yandex.com,+905522306445,İstanbul,1995,K,2019-02-12,1468.26,Ayakkabı,Aktif
+A0000583,Ebru,Kara,ebru.kara1348@gmail.com,+905534763904,Konya,1996,K,2021-03-02,1267.1,Aksesuar,Aktif
+A0000584,Büşra,Yıldız,busra.yildiz51@outlook.com,+905520487152,Denizli,1995,K,2020-02-17,813.0,Ayakkabı,Aktif
+A0000585,Seda,Yıldırım,seda.yildirim1545@yahoo.com,+905419794239,Denizli,1974,K,2022-08-28,7723.2,Giyim,Pasif
+A0000586,Onur,Yılmaz,onur.yilmaz358@yahoo.com,+905468479459,Antalya,2001,E,2020-04-11,1435.24,Ayakkabı,Pasif
+A0000587,Selin,Çetin,selin.cetin1447@hotmail.com,+905364333712,Gaziantep,1997,K,2022-07-28,4771.21,Ev Tekstili,Pasif
+A0000588,Büşra,Özkan,busra.ozkan1439@hotmail.com,+905338716993,Adana,1966,K,2025-03-28,2083.75,Ev Tekstili,Pasif
+A0000589,Zeynep,Kılıç,zeynep.kilic1573@icloud.com,+905595266174,İstanbul,1965,K,2018-06-28,678.15,Ayakkabı,Aktif
+A0000590,İrem,Özdemir,irem.ozdemir257@yandex.com,+905591361283,Mersin,1979,K,2021-11-04,1899.61,Aksesuar,Aktif
+A0000591,İbrahim,Öztürk,ibrahim.ozturk956@yahoo.com,+905449073472,Ankara,1977,E,2024-08-15,886.67,Aksesuar,Aktif
+A0000592,Gizem,Polat,gizem.polat385@gmail.com,+905358919158,Mersin,1997,K,2019-05-01,323.14,Ayakkabı,Pasif
+A0000593,Yasemin,Korkmaz,yasemin.korkmaz988@gmail.com,+905018566536,Kayseri,1976,K,2023-03-31,1170.87,Ayakkabı,Aktif
+A0000594,Ceren,Arslan,ceren.arslan316@outlook.com,+905512782281,Trabzon,1958,K,2020-11-12,1065.05,Ayakkabı,Pasif
+A0000595,Mustafa,Aslan,mustafa.aslan294@yahoo.com,+905369296764,Denizli,1995,E,2024-11-06,899.21,Ev Tekstili,Aktif
+A0000596,Mustafa,Aksoy,mustafa.aksoy1492@hotmail.com,+905593530832,Trabzon,1967,E,2022-10-26,3976.18,Giyim,Aktif
+A0000597,Ahmet,Kılıç,ahmet.kilic1338@hotmail.com,+905368108044,İstanbul,1984,E,2019-11-02,437.1,Aksesuar,Pasif
+A0000598,İrem,Erdoğan,irem.erdogan904@icloud.com,+905325342522,İstanbul,1987,K,2018-09-06,1181.83,Ayakkabı,Pasif
+A0000599,Serkan,Aksoy,serkan.aksoy973@outlook.com,+905300260760,Bursa,1989,E,2020-08-11,4925.05,Aksesuar,Aktif
+A0000600,Merve,Çetin,merve.cetin154@outlook.com,+905316053380,İstanbul,2001,K,2024-10-20,978.56,Aksesuar,Aktif
+A0000601,Hasan,Kaya,hasan.kaya1256@gmail.com,+905595516094,Ankara,1958,E,2025-04-19,1439.77,Ev Tekstili,Aktif
+A0000602,Oğuz,Demir,oguz.demir609@yahoo.com,+905543639043,Adana,1972,E,2022-08-28,583.85,Giyim,Aktif
+A0000603,Zeynep,Doğan,zeynep.dogan121@gmail.com,+905554435912,İstanbul,1960,K,2024-06-05,2404.65,Aksesuar,Aktif
+A0000604,Barış,Bulut,baris.bulut903@outlook.com,+905461347096,Bursa,1974,E,2025-09-06,3510.82,Giyim,Aktif
+A0000605,Eren,Kılıç,eren.kilic819@yandex.com,+905514527793,İstanbul,1998,E,2021-03-19,1082.26,Ayakkabı,Pasif
+A0000606,Derya,Kara,derya.kara251@gmail.com,+905432438336,İzmir,1980,K,2018-01-22,1064.01,Ayakkabı,Aktif
+A0000607,Merve,Arslan,merve.arslan1138@yahoo.com,+905362194063,Eskişehir,1967,K,2019-04-10,489.32,Aksesuar,Aktif
+A0000608,Mehmet,Türk,mehmet.turk494@gmail.com,+905302723229,Bursa,1974,E,2018-07-17,382.78,Ev Tekstili,Aktif
+A0000609,Ceren,Eren,ceren.eren1000@hotmail.com,+905068269624,İstanbul,1984,K,2022-07-06,2607.63,Ayakkabı,Aktif
+A0000610,Furkan,Doğan,furkan.dogan85@icloud.com,+905549970968,Gaziantep,1981,E,2024-03-28,2323.58,Aksesuar,Aktif
+A0000611,Gizem,Bulut,gizem.bulut946@icloud.com,+905397544751,Konya,1970,K,2022-11-21,2324.61,Ayakkabı,Aktif
+A0000612,Zeynep,Korkmaz,zeynep.korkmaz1111@yahoo.com,+905449266896,Adana,2001,K,2024-05-01,1619.29,Ev Tekstili,Aktif
+A0000613,Sibel,Özdemir,sibel.ozdemir874@outlook.com,+905539988418,İzmir,1999,K,2024-03-03,506.79,Ev Tekstili,Aktif
+A0000614,Elif,Acar,elif.acar1605@hotmail.com,+905536035438,Gaziantep,1978,K,2025-09-19,327.18,Aksesuar,Pasif
+A0000615,Ceren,Çetin,ceren.cetin587@hotmail.com,+905350216760,İstanbul,1957,K,2025-01-09,553.72,Ayakkabı,Pasif
+A0000616,Berk,Yıldırım,berk.yildirim879@hotmail.com,+905358829982,İstanbul,1981,E,2019-07-07,1570.85,Aksesuar,Aktif
+A0000617,Yusuf,Öztürk,yusuf.ozturk100@yandex.com,+905382017042,Kayseri,1968,E,2025-10-09,1338.59,Giyim,Aktif
+A0000618,Can,Kurt,can.kurt1445@yahoo.com,+905314846120,Ankara,1967,E,2018-05-24,1126.32,Ev Tekstili,Pasif
+A0000619,İbrahim,Yıldız,ibrahim.yildiz1375@icloud.com,+905596536641,Samsun,1978,E,2020-04-11,571.57,Ev Tekstili,Aktif
+A0000620,Hatice,Acar,hatice.acar550@hotmail.com,+905366842800,İstanbul,1955,K,2020-02-23,5795.57,Giyim,Pasif
+A0000621,Tolga,Yıldırım,tolga.yildirim1235@outlook.com,+905304996081,Eskişehir,1983,E,2018-11-16,10626.15,Ev Tekstili,Aktif
+A0000622,Zeynep,Tekin,zeynep.tekin639@hotmail.com,+905396382021,İstanbul,2006,K,2021-12-06,485.47,Aksesuar,Aktif
+A0000623,İrem,Acar,irem.acar813@icloud.com,+905531404882,İstanbul,1976,K,2022-11-02,12714.31,Ev Tekstili,Aktif
+A0000624,Mehmet,Şahin,mehmet.sahin118@outlook.com,+905363717666,İzmir,2001,E,2019-08-02,1210.13,Ayakkabı,Pasif
+A0000625,Fatma,Özdemir,fatma.ozdemir1263@hotmail.com,+905384933794,Ankara,1976,K,2018-11-14,5814.14,Giyim,Aktif
+A0000626,İrem,Kurt,irem.kurt191@gmail.com,+905435608433,Eskişehir,1995,K,2025-04-28,4613.42,Ev Tekstili,Aktif
+A0000627,Gizem,Koç,gizem.koc648@icloud.com,+905526499471,Mersin,1959,K,2018-11-21,457.31,Ayakkabı,Pasif
+A0000628,Hatice,Güneş,hatice.gunes740@gmail.com,+905353214629,Ankara,1988,K,2025-04-18,1461.75,Aksesuar,Aktif
+A0000629,Cem,Polat,cem.polat572@hotmail.com,+905523025349,Bursa,1983,E,2020-10-04,879.4,Ev Tekstili,Aktif
+A0000630,Can,Acar,can.acar1193@hotmail.com,+905534699528,Ankara,1966,E,2025-08-10,1091.2,Ayakkabı,Aktif
+A0000631,Dilara,Şahin,dilara.sahin499@outlook.com,+905511832230,Ankara,1983,K,2019-09-09,235.84,Ayakkabı,Aktif
+A0000632,Eren,Polat,eren.polat1329@yahoo.com,+905432820280,İzmir,1994,E,2020-06-05,2301.79,Aksesuar,Aktif
+A0000633,Ebru,Çetin,ebru.cetin1238@hotmail.com,+905386667610,Ankara,1972,K,2023-08-18,765.32,Giyim,Aktif
+A0000634,Hasan,Yıldırım,hasan.yildirim1063@hotmail.com,+905424787069,Antalya,1983,E,2025-04-05,2036.58,Ev Tekstili,Aktif
+A0000635,Ebru,Demir,ebru.demir351@icloud.com,+905362076963,Kayseri,1968,K,2020-07-09,78.06,Giyim,Aktif
+A0000636,Yasemin,Özdemir,yasemin.ozdemir428@yandex.com,+905445641472,İstanbul,1996,K,2025-03-17,4810.14,Ayakkabı,Pasif
+A0000637,Sibel,Demir,sibel.demir1031@icloud.com,+905360817443,Konya,1959,K,2021-07-30,827.92,Aksesuar,Aktif
+A0000638,Tuğba,Özdemir,tugba.ozdemir319@yandex.com,+905359291777,Denizli,1975,K,2019-08-08,1141.34,Ev Tekstili,Aktif
+A0000639,Gizem,Tekin,gizem.tekin49@outlook.com,+905556619372,Ankara,1960,K,2022-03-22,458.59,Ev Tekstili,Pasif
+A0000640,Derya,Erdoğan,derya.erdogan652@hotmail.com,+905442117465,Ankara,1991,K,2021-08-13,550.34,Ev Tekstili,Aktif
+A0000641,Burcu,Aydın,burcu.aydin1500@icloud.com,+905323112584,Antalya,1995,K,2020-10-13,1554.13,Giyim,Aktif
+A0000642,Elif,Kılıç,elif.kilic138@hotmail.com,+905451381282,Gaziantep,1994,K,2025-11-12,2007.06,Giyim,Pasif
+A0000643,Pınar,Yılmaz,pinar.yilmaz115@yahoo.com,+905464254134,İstanbul,1955,K,2022-03-18,1626.5,Ev Tekstili,Pasif
+A0000644,Yasemin,Şimşek,yasemin.simsek398@gmail.com,+905436627714,İstanbul,1993,K,2025-09-01,965.44,Ev Tekstili,Aktif
+A0000645,Murat,Türk,murat.turk1493@yandex.com,+905389189676,Bursa,1993,E,2024-05-13,2705.51,Aksesuar,Aktif
+A0000646,Ali,Yılmaz,ali.yilmaz1306@outlook.com,+905077898678,Mersin,1989,E,2025-11-04,1477.81,Ayakkabı,Pasif
+A0000647,Gizem,Koç,gizem.koc276@yandex.com,+905339983804,Adana,1993,K,2021-03-02,751.8,Aksesuar,Pasif
+A0000648,Ceren,Yıldız,ceren.yildiz1443@yandex.com,+905397219088,Ankara,1993,K,2023-03-21,419.51,Ayakkabı,Aktif
+A0000649,Hatice,Tekin,hatice.tekin812@outlook.com,+905531989594,İstanbul,1975,K,2020-12-19,7856.96,Ev Tekstili,Aktif
+A0000650,Furkan,Erdoğan,furkan.erdogan1155@yahoo.com,+905416218843,Mersin,1991,E,2023-05-27,893.19,Aksesuar,Pasif
+A0000651,İrem,Polat,irem.polat1258@yandex.com,+905531962549,Ankara,1965,K,2020-04-28,1391.67,Giyim,Pasif
+A0000652,İrem,Türk,irem.turk814@hotmail.com,+905383141518,Eskişehir,2004,K,2025-10-28,1717.21,Aksesuar,Aktif
+A0000653,Barış,Koç,baris.koc346@gmail.com,+905412556708,Mersin,2000,E,2021-04-24,4005.59,Aksesuar,Aktif
+A0000654,Hüseyin,Yılmaz,huseyin.yilmaz994@gmail.com,+905434691899,İstanbul,1986,E,2020-12-17,3691.13,Ayakkabı,Aktif
+A0000655,Mehmet,Arslan,mehmet.arslan960@outlook.com,+905451235790,Ankara,2003,E,2021-09-28,3309.02,Aksesuar,Aktif
+A0000656,Serkan,Eren,serkan.eren309@gmail.com,+905531487853,İstanbul,1994,E,2024-04-06,287.93,Ayakkabı,Pasif
+A0000657,Fatma,Şahin,fatma.sahin1299@yahoo.com,+905438852469,Denizli,1995,K,2020-02-11,2136.8,Ayakkabı,Aktif
+A0000658,Cem,Çelik,cem.celik782@yandex.com,+905523886132,Adana,2002,E,2018-07-13,3053.57,Ayakkabı,Aktif
+A0000659,Ahmet,Öztürk,ahmet.ozturk1039@outlook.com,+905556352932,İzmir,1962,E,2021-01-06,203.52,Aksesuar,Aktif
+A0000660,Esra,Aslan,esra.aslan1411@icloud.com,+905555516543,Bursa,1971,K,2019-06-25,3298.37,Aksesuar,Pasif
+A0000661,Esra,Kılıç,esra.kilic1093@gmail.com,+905444342032,Bursa,1974,K,2019-08-11,2827.55,Aksesuar,Aktif
+A0000662,Burak,Türk,burak.turk1012@gmail.com,+905440860861,Ankara,1975,E,2022-12-06,2355.73,Giyim,Aktif
+A0000663,Selin,Özdemir,selin.ozdemir1044@yandex.com,+905413039279,Bursa,1981,K,2021-08-31,1001.62,Aksesuar,Pasif
+A0000664,Oğuz,Arslan,oguz.arslan1539@hotmail.com,+905536872041,Samsun,1996,E,2018-08-05,1452.72,Ayakkabı,Aktif
+A0000665,Ali,Kılıç,ali.kilic1497@yandex.com,+905052995656,Samsun,1984,E,2025-05-05,1662.97,Giyim,Aktif
+A0000666,Kaan,Doğan,kaan.dogan195@hotmail.com,+905448348950,Eskişehir,1963,E,2021-03-15,929.76,Ev Tekstili,Aktif
+A0000667,Emre,Erdoğan,emre.erdogan1146@icloud.com,+905069418280,Konya,1982,E,2023-04-10,308.41,Ev Tekstili,Aktif
+A0000668,Burak,Şimşek,burak.simsek1037@gmail.com,+905440462792,Diyarbakır,1996,E,2020-05-11,3412.28,Aksesuar,Aktif
+A0000669,Burak,Erdoğan,burak.erdogan1626@outlook.com,+905304642369,İstanbul,1956,E,2018-06-02,6962.0,Aksesuar,Aktif
+A0000670,Volkan,Aydın,volkan.aydin513@icloud.com,+905316061494,İstanbul,1964,E,2024-06-14,10984.39,Giyim,Aktif
+A0000671,Melike,Yıldırım,melike.yildirim295@hotmail.com,+905334473531,Kayseri,1988,K,2023-02-16,2117.11,Ayakkabı,Pasif
+A0000672,Derya,Çelik,derya.celik308@icloud.com,+905543190775,Gaziantep,1983,K,2022-08-09,4220.3,Aksesuar,Aktif
+A0000673,Ali,Aydın,ali.aydin1350@hotmail.com,+905451428276,Samsun,1969,E,2024-04-10,6061.43,Aksesuar,Aktif
+A0000674,Enes,Kaya,enes.kaya1129@yandex.com,+905449870539,Antalya,1964,E,2025-09-04,1518.38,Ev Tekstili,Aktif
+A0000675,Ali,Aydın,ali.aydin1077@yandex.com,+905365912936,Antalya,1995,E,2023-07-26,6493.7,Aksesuar,Pasif
+A0000676,Yusuf,Kurt,yusuf.kurt711@icloud.com,+905465173034,Ankara,1979,E,2018-10-27,788.56,Aksesuar,Aktif
+A0000677,Pınar,Aydın,pinar.aydin1171@yandex.com,+905051260771,Kayseri,2003,K,2018-01-31,2130.04,Aksesuar,Aktif
+A0000678,İbrahim,Özdemir,ibrahim.ozdemir1266@outlook.com,+905436283480,Adana,1974,E,2024-09-12,492.75,Ev Tekstili,Aktif
+A0000679,Mustafa,Erdoğan,mustafa.erdogan1237@icloud.com,+905327017539,Bursa,1996,E,2021-10-19,451.94,Aksesuar,Aktif
+A0000680,Esra,Kılıç,esra.kilic487@yahoo.com,+905071311580,Samsun,1986,K,2021-10-10,1057.6,Giyim,Aktif
+A0000681,Dilara,Acar,dilara.acar1516@icloud.com,+905449512893,Gaziantep,1979,K,2025-10-14,393.58,Aksesuar,Aktif
+A0000682,Burcu,Polat,burcu.polat878@yandex.com,+905390516958,Eskişehir,1979,K,2021-12-16,2007.27,Giyim,Pasif
+A0000683,Elif,Aksoy,elif.aksoy212@yandex.com,+905416596202,Ankara,1976,K,2020-09-14,2740.22,Ev Tekstili,Aktif
+A0000684,Ayşe,Aksoy,ayse.aksoy6@yandex.com,+905059250699,Mersin,1978,K,2024-03-27,648.94,Aksesuar,Aktif
+A0000685,Ebru,Demir,ebru.demir886@icloud.com,+905533427452,İzmir,1987,K,2024-05-16,6454.32,Ayakkabı,Aktif
+A0000686,Melike,Aydın,melike.aydin1565@gmail.com,+905590981061,Ankara,1965,K,2019-04-26,820.96,Ev Tekstili,Pasif
+A0000687,Emre,Acar,emre.acar260@yandex.com,+905358849777,Adana,1982,E,2024-10-07,583.26,Ayakkabı,Aktif
+A0000688,Tuğba,Bulut,tugba.bulut162@yandex.com,+905556920474,Konya,2004,K,2024-09-14,382.67,Ev Tekstili,Pasif
+A0000689,Ceren,Aksoy,ceren.aksoy142@gmail.com,+905300373158,Ankara,1997,K,2021-09-20,571.65,Aksesuar,Aktif
+A0000690,Ahmet,Güneş,ahmet.gunes341@outlook.com,+905399374916,Konya,2005,E,2022-10-08,6404.05,Ayakkabı,Pasif
+A0000691,Berk,Öztürk,berk.ozturk14@outlook.com,+905597279758,Gaziantep,1988,E,2021-12-04,421.84,Giyim,Aktif
+A0000692,Furkan,Yılmaz,furkan.yilmaz353@hotmail.com,+905333198908,Konya,1960,E,2018-09-02,4931.94,Aksesuar,Aktif
+A0000693,Burak,Güneş,burak.gunes1326@gmail.com,+905320753188,Adana,1962,E,2024-09-11,1145.89,Ayakkabı,Aktif
+A0000694,Melike,Özkan,melike.ozkan82@gmail.com,+905467753804,Ankara,2004,K,2025-10-13,1234.09,Giyim,Aktif
+A0000695,Berk,Özdemir,berk.ozdemir1365@outlook.com,+905393344649,Ankara,1966,E,2023-08-07,820.3,Giyim,Aktif
+A0000696,Dilara,Tekin,dilara.tekin170@outlook.com,+905314173066,Eskişehir,1968,K,2022-02-25,3158.18,Ayakkabı,Aktif
+A0000697,Ahmet,Demir,ahmet.demir538@yandex.com,+905443500640,İstanbul,1998,E,2023-01-15,835.21,Aksesuar,Aktif
+A0000698,Derya,Koç,derya.koc1010@yandex.com,+905016025085,Samsun,1967,K,2025-03-26,2815.59,Ayakkabı,Aktif
+A0000699,Sibel,Bulut,sibel.bulut30@hotmail.com,+905336014417,İstanbul,1957,K,2019-02-11,1855.29,Aksesuar,Pasif
+A0000700,Emine,Yıldız,emine.yildiz1165@yahoo.com,+905323445965,İstanbul,1955,K,2023-12-02,361.04,Ayakkabı,Pasif
+A0000701,Furkan,Kurt,furkan.kurt1213@icloud.com,+905424639469,Ankara,1955,E,2021-10-10,2803.01,Ayakkabı,Aktif
+A0000702,Eren,Kaya,eren.kaya366@yandex.com,+905051738767,İzmir,1969,E,2021-02-07,891.78,Giyim,Aktif
+A0000703,Hasan,Eren,hasan.eren1343@gmail.com,+905328059496,İstanbul,1978,E,2020-03-08,435.12,Aksesuar,Pasif
+A0000704,Hüseyin,Çelik,huseyin.celik1560@yandex.com,+905334480565,Bursa,1974,E,2020-08-29,1859.21,Ayakkabı,Aktif
+A0000705,Can,Şahin,can.sahin1349@yandex.com,+905388549910,Eskişehir,1978,E,2024-12-29,2545.66,Ev Tekstili,Aktif
+A0000706,Barış,Aslan,baris.aslan338@yahoo.com,+905529648370,Gaziantep,2000,E,2023-04-19,3026.54,Aksesuar,Aktif
+A0000707,Barış,Yıldız,baris.yildiz1225@yandex.com,+905064666182,Kayseri,1970,E,2022-07-16,3827.94,Aksesuar,Pasif
+A0000708,Eren,Kurt,eren.kurt676@yahoo.com,+905397631880,İzmir,1976,E,2024-03-12,3410.94,Giyim,Pasif
+A0000709,Seda,Kurt,seda.kurt1670@outlook.com,+905520711680,Ankara,1958,K,2019-06-16,325.87,Ayakkabı,Aktif
+A0000710,Pınar,Polat,pinar.polat1489@yahoo.com,+905056979726,İstanbul,1999,K,2019-05-23,1709.22,Ayakkabı,Pasif
+A0000711,Emre,Şimşek,emre.simsek603@icloud.com,+905410793517,Konya,1984,E,2023-03-20,2801.02,Giyim,Aktif
+A0000712,Tolga,Şimşek,tolga.simsek280@outlook.com,+905351218303,Konya,2006,E,2023-11-15,199.59,Ev Tekstili,Aktif
+A0000713,Nur,Türk,nur.turk1009@icloud.com,+905434504517,İzmir,1957,K,2020-06-12,997.54,Aksesuar,Aktif
+A0000714,Emine,Özdemir,emine.ozdemir768@yahoo.com,+905387274770,Gaziantep,1957,K,2024-08-11,1084.64,Aksesuar,Aktif
+A0000715,Burak,Eren,burak.eren482@outlook.com,+905303031013,İstanbul,1999,E,2024-01-07,2076.16,Ev Tekstili,Aktif
+A0000716,Furkan,Kurt,furkan.kurt83@yahoo.com,+905354866259,Antalya,1994,E,2024-07-15,671.43,Ayakkabı,Aktif
+A0000717,Fatma,Güneş,fatma.gunes912@yahoo.com,+905528546226,Mersin,1982,K,2024-11-10,525.51,Aksesuar,Pasif
+A0000718,Tuğba,Kara,tugba.kara208@outlook.com,+905446037867,İstanbul,2003,K,2019-03-22,2316.57,Ayakkabı,Pasif
+A0000719,Dilara,Kurt,dilara.kurt1490@yandex.com,+905459805028,Eskişehir,2001,K,2024-06-03,817.16,Giyim,Aktif
+A0000720,İrem,Aslan,irem.aslan1429@yahoo.com,+905065680596,Samsun,1964,K,2025-05-29,2886.54,Ev Tekstili,Aktif
+A0000721,Enes,Çetin,enes.cetin225@gmail.com,+905448856164,İstanbul,2004,E,2024-07-10,7510.75,Ev Tekstili,Aktif
+A0000722,Tolga,Özkan,tolga.ozkan1046@yahoo.com,+905517643100,İstanbul,1961,E,2018-06-04,307.04,Aksesuar,Aktif
+A0000723,Ahmet,Yılmaz,ahmet.yilmaz996@gmail.com,+905321100855,Bursa,1958,E,2022-10-28,1353.55,Aksesuar,Pasif
+A0000724,Merve,Özkan,merve.ozkan1189@yandex.com,+905074870370,Kayseri,1977,K,2021-11-04,3537.09,Aksesuar,Aktif
+A0000725,Yusuf,Erdoğan,yusuf.erdogan514@outlook.com,+905546713329,İstanbul,1974,E,2025-07-18,717.77,Ayakkabı,Pasif
+A0000726,Murat,Şahin,murat.sahin906@gmail.com,+905324035497,Trabzon,1995,E,2022-01-23,852.8,Giyim,Pasif
+A0000727,Büşra,Bulut,busra.bulut873@yahoo.com,+905424008432,Ankara,1955,K,2024-06-29,1543.08,Aksesuar,Aktif
+A0000728,Berk,Özkan,berk.ozkan1360@outlook.com,+905326934613,Ankara,1981,E,2024-01-19,1736.83,Giyim,Pasif
+A0000729,Pınar,Aslan,pinar.aslan861@gmail.com,+905590393761,Adana,1980,K,2023-05-02,4555.56,Giyim,Aktif
+A0000730,Enes,Yılmaz,enes.yilmaz877@yahoo.com,+905305126973,Antalya,1968,E,2021-03-28,4282.6,Giyim,Aktif
+A0000731,Pınar,Polat,pinar.polat1442@hotmail.com,+905530675842,Gaziantep,2002,K,2024-06-26,6788.16,Ev Tekstili,Pasif
+A0000732,Büşra,Çelik,busra.celik784@gmail.com,+905462358136,Samsun,1992,K,2020-05-18,4092.09,Giyim,Aktif
+A0000733,Kemal,Korkmaz,kemal.korkmaz1388@gmail.com,+905358716986,Gaziantep,2004,E,2023-07-18,2638.68,Ayakkabı,Aktif
+A0000734,Ali,Erdoğan,ali.erdogan664@yandex.com,+905512211412,İstanbul,1956,E,2018-12-15,2064.16,Ev Tekstili,Aktif
+A0000735,Emre,Acar,emre.acar888@outlook.com,+905303724395,Ankara,1986,E,2025-02-27,2553.51,Ev Tekstili,Pasif
+A0000736,Esra,Polat,esra.polat1407@hotmail.com,+905381041270,İstanbul,1976,K,2021-06-05,1303.59,Ev Tekstili,Aktif
+A0000737,Melike,Koç,melike.koc1028@outlook.com,+905394213707,Denizli,1960,K,2025-11-26,1289.58,Ayakkabı,Aktif
+A0000738,Sibel,Şahin,sibel.sahin1456@outlook.com,+905381417949,Ankara,1975,K,2024-10-14,595.53,Giyim,Aktif
+A0000739,Eren,Kurt,eren.kurt1337@hotmail.com,+905399873821,İstanbul,1990,E,2020-06-22,1298.39,Aksesuar,Aktif
+A0000740,Tuğba,Koç,tugba.koc993@yahoo.com,+905318243358,İstanbul,1967,K,2018-09-18,2761.83,Ev Tekstili,Pasif
+A0000741,Oğuz,Öztürk,oguz.ozturk9@hotmail.com,+905554150843,İstanbul,1965,E,2021-10-08,475.84,Giyim,Aktif
+A0000742,Kemal,Özkan,kemal.ozkan40@outlook.com,+905429806245,Ankara,1955,E,2018-12-22,1803.81,Giyim,Aktif
+A0000743,Mehmet,Özkan,mehmet.ozkan323@outlook.com,+905057686099,İstanbul,1963,E,2025-05-19,2286.82,Ayakkabı,Aktif
+A0000744,Yasemin,Eren,yasemin.eren1222@yandex.com,+905337049101,İzmir,2005,K,2025-05-24,295.23,Aksesuar,Aktif
+A0000745,Pınar,Güneş,pinar.gunes1637@yandex.com,+905443555556,Adana,1956,K,2022-09-02,659.7,Ayakkabı,Aktif
+A0000746,Burcu,Şimşek,burcu.simsek811@yandex.com,+905319649463,İzmir,2003,K,2019-05-03,588.81,Giyim,Aktif
+A0000747,Elif,Yıldız,elif.yildiz333@outlook.com,+905521243045,Kayseri,1992,K,2025-07-31,2331.36,Aksesuar,Aktif
+A0000748,Eren,Özkan,eren.ozkan1194@yandex.com,+905306422494,İzmir,1956,E,2022-10-16,5980.92,Aksesuar,Aktif
+A0000749,Burcu,Kara,burcu.kara823@yandex.com,+905395563176,Ankara,1955,K,2022-08-20,2870.6,Ev Tekstili,Aktif
+A0000750,Nur,Türk,nur.turk746@hotmail.com,+905331739605,Denizli,1974,K,2024-02-13,966.74,Aksesuar,Aktif
+A0000751,Elif,Koç,elif.koc1089@outlook.com,+905431054860,Eskişehir,1956,K,2025-08-17,1422.16,Giyim,Aktif
+A0000752,Mehmet,Yıldız,mehmet.yildiz1511@gmail.com,+905068827262,Ankara,1977,E,2019-04-22,1542.48,Ev Tekstili,Aktif
+A0000753,Elif,Polat,elif.polat1613@outlook.com,+905309179069,İstanbul,2004,K,2021-09-30,1953.82,Ayakkabı,Aktif
+A0000754,Dilara,Doğan,dilara.dogan430@yahoo.com,+905459114523,Trabzon,1963,K,2024-03-30,926.89,Aksesuar,Aktif
+A0000755,Enes,Demir,enes.demir915@gmail.com,+905016120473,Mersin,1979,E,2022-07-31,365.38,Aksesuar,Aktif
+A0000756,Derya,Kurt,derya.kurt1151@gmail.com,+905352860199,Eskişehir,1975,K,2022-10-10,585.03,Giyim,Aktif
+A0000757,Serkan,Şimşek,serkan.simsek932@outlook.com,+905426058287,İstanbul,1980,E,2018-07-31,2625.18,Ayakkabı,Aktif
+A0000758,Can,Erdoğan,can.erdogan111@outlook.com,+905303347034,Ankara,1977,E,2021-07-16,698.59,Aksesuar,Aktif
+A0000759,Emine,Kurt,emine.kurt1479@outlook.com,+905426695809,Ankara,1982,K,2018-12-02,560.32,Ev Tekstili,Aktif
+A0000760,Kaan,Güneş,kaan.gunes738@yahoo.com,+905018162360,İzmir,1977,E,2018-03-12,4565.21,Aksesuar,Aktif
+A0000761,Ali,Öztürk,ali.ozturk566@hotmail.com,+905317391543,Ankara,1992,E,2022-05-07,741.62,Aksesuar,Aktif
+A0000762,Onur,Tekin,onur.tekin927@yahoo.com,+905431689219,İstanbul,1987,E,2018-03-05,995.17,Aksesuar,Aktif
+A0000763,Ceren,Yılmaz,ceren.yilmaz1015@icloud.com,+905351868065,İzmir,1971,K,2024-07-31,655.18,Ayakkabı,Pasif
+A0000764,Barış,Arslan,baris.arslan382@yandex.com,+905519063260,Bursa,2000,E,2025-05-21,715.81,Giyim,Aktif
+A0000765,Ahmet,Türk,ahmet.turk314@outlook.com,+905596758875,İzmir,2000,E,2023-11-20,1157.38,Ev Tekstili,Pasif
+A0000766,Melike,Yılmaz,melike.yilmaz1694@yandex.com,+905559068710,Konya,1996,K,2024-01-08,6468.28,Giyim,Aktif
+A0000767,Serkan,Polat,serkan.polat1273@yandex.com,+905351818452,Ankara,1993,E,2018-04-28,1821.4,Ev Tekstili,Aktif
+A0000768,Hatice,Tekin,hatice.tekin596@outlook.com,+905357541005,Mersin,2005,K,2023-08-09,1098.87,Aksesuar,Pasif
+A0000769,Tolga,Çetin,tolga.cetin1355@yandex.com,+905537284996,İzmir,1981,E,2024-06-28,432.68,Ayakkabı,Aktif
+A0000770,Kaan,Kara,kaan.kara527@hotmail.com,+905069368413,İzmir,1989,E,2022-10-16,3169.15,Ayakkabı,Aktif
+A0000771,Burcu,Korkmaz,burcu.korkmaz1073@yandex.com,+905057672600,Ankara,1990,K,2019-07-23,910.38,Ayakkabı,Aktif
+A0000772,Dilara,Aydın,dilara.aydin301@hotmail.com,+905068462981,Ankara,1970,K,2020-09-05,1792.83,Aksesuar,Aktif
+A0000773,Tolga,Türk,tolga.turk983@icloud.com,+905459432891,Bursa,1971,E,2018-09-27,599.41,Ayakkabı,Aktif
+A0000774,Kemal,Özdemir,kemal.ozdemir207@yahoo.com,+905552315512,Konya,1979,E,2021-07-09,982.42,Ev Tekstili,Aktif
+A0000775,Dilara,Kılıç,dilara.kilic1091@icloud.com,+905384751465,İstanbul,1960,K,2020-10-28,962.67,Ayakkabı,Aktif
+A0000776,Mustafa,Güneş,mustafa.gunes1197@yahoo.com,+905520302905,Kayseri,1999,E,2021-02-07,1073.89,Ayakkabı,Aktif
+A0000777,Emine,Yılmaz,emine.yilmaz1576@yahoo.com,+905383731567,Konya,1985,K,2022-09-06,8806.22,Ayakkabı,Aktif
+A0000778,Fatma,Aydın,fatma.aydin745@gmail.com,+905382632037,Trabzon,1960,K,2024-10-07,4002.91,Ev Tekstili,Aktif
+A0000779,Derya,Aydın,derya.aydin772@hotmail.com,+905438132806,İstanbul,1995,K,2022-08-25,3139.94,Ayakkabı,Aktif
+A0000780,Cem,Şimşek,cem.simsek209@gmail.com,+905012916212,İzmir,1999,E,2022-07-05,755.4,Aksesuar,Aktif
+A0000781,Kaan,Acar,kaan.acar1687@gmail.com,+905466697583,Antalya,1987,E,2019-06-24,1607.82,Giyim,Aktif
+A0000782,Hüseyin,Türk,huseyin.turk905@yandex.com,+905057148113,İzmir,1988,E,2021-05-22,3535.99,Ev Tekstili,Aktif
+A0000783,Esra,Eren,esra.eren1195@yandex.com,+905070251758,Ankara,1994,K,2023-09-18,1641.8,Giyim,Aktif
+A0000784,Pınar,Öztürk,pinar.ozturk1249@yandex.com,+905421962842,Konya,1991,K,2022-11-05,441.8,Aksesuar,Aktif
+A0000785,Burcu,Aslan,burcu.aslan521@hotmail.com,+905530005707,Kayseri,2000,K,2023-06-23,742.9,Aksesuar,Aktif
+A0000786,Oğuz,Aslan,oguz.aslan1615@hotmail.com,+905559622077,Bursa,1992,E,2025-07-07,3691.97,Ayakkabı,Aktif
+A0000787,Mehmet,Çetin,mehmet.cetin1531@outlook.com,+905307678085,İzmir,1963,E,2022-02-22,1916.26,Giyim,Aktif
+A0000788,Kaan,Güneş,kaan.gunes340@gmail.com,+905527570826,Antalya,1974,E,2019-07-01,743.46,Ayakkabı,Pasif
+A0000789,Aslı,Şimşek,asli.simsek657@yahoo.com,+905528196864,Mersin,1994,K,2018-02-24,502.5,Ev Tekstili,Pasif
+A0000790,Enes,Kara,enes.kara1522@gmail.com,+905466821524,İstanbul,1956,E,2024-02-08,395.4,Aksesuar,Pasif
+A0000791,Ayşe,Kurt,ayse.kurt1140@outlook.com,+905525587181,Ankara,2002,K,2018-10-08,693.71,Ayakkabı,Pasif
+A0000792,İrem,Türk,irem.turk547@yahoo.com,+905456286683,İstanbul,2003,K,2023-03-14,402.63,Aksesuar,Aktif
+A0000793,Ebru,Özdemir,ebru.ozdemir1602@gmail.com,+905388224010,Ankara,1992,K,2023-01-19,3758.36,Ev Tekstili,Aktif
+A0000794,Kemal,Çetin,kemal.cetin1495@yahoo.com,+905459877675,Trabzon,2000,E,2018-02-23,1055.25,Ev Tekstili,Aktif
+A0000795,Merve,Şahin,merve.sahin675@outlook.com,+905590070865,Mersin,1996,K,2021-10-22,6970.86,Ayakkabı,Aktif
+A0000796,Merve,Erdoğan,merve.erdogan1410@yahoo.com,+905456657563,İstanbul,1986,K,2018-07-28,428.2,Giyim,Pasif
+A0000797,Barış,Öztürk,baris.ozturk181@yahoo.com,+905397942418,Adana,1964,E,2019-01-10,4407.77,Aksesuar,Aktif
+A0000798,Nur,Acar,nur.acar708@gmail.com,+905442816650,Denizli,1992,K,2018-06-03,960.41,Giyim,Aktif
+A0000799,Burak,Bulut,burak.bulut806@icloud.com,+905545426700,Gaziantep,1984,E,2018-12-07,285.53,Ev Tekstili,Aktif
+A0000800,Elif,Korkmaz,elif.korkmaz1584@yandex.com,+905525353536,Eskişehir,1989,K,2021-06-07,724.72,Ev Tekstili,Aktif
+A0000801,Aslı,Tekin,asli.tekin262@outlook.com,+905410903351,Konya,1978,K,2022-08-15,1791.69,Ayakkabı,Aktif
+A0000802,Emine,Özdemir,emine.ozdemir1441@yandex.com,+905536070305,İzmir,2001,K,2018-06-01,1021.47,Ev Tekstili,Aktif
+A0000803,Onur,Aksoy,onur.aksoy1178@yahoo.com,+905552657806,Bursa,1973,E,2021-04-24,1666.21,Giyim,Aktif
+A0000804,Tuğba,Özdemir,tugba.ozdemir334@hotmail.com,+905013509555,Antalya,1960,K,2025-03-01,12355.66,Giyim,Pasif
+A0000805,Mustafa,Koç,mustafa.koc326@yandex.com,+905313103378,Diyarbakır,1961,E,2021-04-07,2244.13,Giyim,Aktif
+A0000806,Onur,Şimşek,onur.simsek537@gmail.com,+905528771894,İstanbul,2000,E,2023-11-06,427.61,Giyim,Aktif
+A0000807,Selin,Acar,selin.acar470@outlook.com,+905428056142,Ankara,1971,K,2019-02-28,964.17,Giyim,Aktif
+A0000808,Pınar,Korkmaz,pinar.korkmaz553@yandex.com,+905420643074,Mersin,1960,K,2018-02-04,2310.04,Aksesuar,Pasif
+A0000809,Esra,Aksoy,esra.aksoy1019@hotmail.com,+905535727618,Kayseri,1992,K,2024-12-10,4688.6,Ayakkabı,Aktif
+A0000810,Büşra,Acar,busra.acar835@gmail.com,+905366402480,Ankara,1992,K,2019-08-24,965.65,Aksesuar,Aktif
+A0000811,Serkan,Yılmaz,serkan.yilmaz1303@yandex.com,+905439591982,İstanbul,1967,E,2023-02-01,1029.88,Ayakkabı,Aktif
+A0000812,Dilara,Eren,dilara.eren11@icloud.com,+905546574875,İzmir,1977,K,2023-02-17,2813.62,Aksesuar,Aktif
+A0000813,Ali,Aydın,ali.aydin252@outlook.com,+905448817835,Samsun,1997,E,2020-03-19,8327.01,Aksesuar,Aktif
+A0000814,Esra,Tekin,esra.tekin1426@outlook.com,+905364151065,Antalya,1995,K,2023-04-13,758.62,Ayakkabı,Aktif
+A0000815,Ebru,Aslan,ebru.aslan1099@hotmail.com,+905335782262,Konya,1989,K,2025-02-16,260.84,Ayakkabı,Pasif
+A0000816,Enes,Güneş,enes.gunes1413@outlook.com,+905312227420,Ankara,1959,E,2023-05-02,2872.32,Ayakkabı,Aktif
+A0000817,Mehmet,Kaya,mehmet.kaya633@yahoo.com,+905067439474,Trabzon,1985,E,2025-06-28,2081.17,Ayakkabı,Aktif
+A0000818,Gizem,Demir,gizem.demir924@yahoo.com,+905365721749,Eskişehir,1999,K,2022-07-31,1627.86,Ev Tekstili,Aktif
+A0000819,Barış,Yıldız,baris.yildiz606@hotmail.com,+905552853486,İstanbul,2002,E,2024-11-20,674.26,Ayakkabı,Aktif
+A0000820,Esra,Şahin,esra.sahin1250@outlook.com,+905399502492,Adana,2005,K,2024-12-02,1238.87,Ev Tekstili,Aktif
+A0000821,Emine,Doğan,emine.dogan1537@yahoo.com,+905537033782,Trabzon,1984,K,2023-04-13,2130.95,Aksesuar,Aktif
+A0000822,Büşra,Öztürk,busra.ozturk1115@hotmail.com,+905363391318,Eskişehir,1957,K,2022-01-04,362.01,Aksesuar,Aktif
+A0000823,Can,Polat,can.polat1451@yahoo.com,+905307494905,Ankara,1963,E,2019-07-16,2128.91,Ayakkabı,Aktif
+A0000824,Fatma,Şahin,fatma.sahin318@gmail.com,+905448478460,Trabzon,1961,K,2018-09-13,3469.07,Aksesuar,Aktif
+A0000825,Oğuz,Çetin,oguz.cetin1173@outlook.com,+905057850925,Diyarbakır,1994,E,2018-01-25,175.16,Ev Tekstili,Aktif
+A0000826,Esra,Erdoğan,esra.erdogan1162@yahoo.com,+905541681026,Mersin,1976,K,2021-10-11,463.35,Giyim,Aktif
+A0000827,Burcu,Eren,burcu.eren919@icloud.com,+905465051646,Trabzon,2003,K,2023-11-30,748.28,Ayakkabı,Aktif
+A0000828,Eren,Doğan,eren.dogan1168@gmail.com,+905597224253,Eskişehir,1987,E,2019-12-27,1311.44,Aksesuar,Aktif
+A0000829,Ali,Özdemir,ali.ozdemir70@icloud.com,+905052402237,Bursa,1959,E,2021-12-25,1002.54,Ev Tekstili,Pasif
+A0000830,Hüseyin,Şimşek,huseyin.simsek1232@icloud.com,+905455472010,Adana,1960,E,2019-06-08,810.83,Ev Tekstili,Aktif
+A0000831,Hüseyin,Özdemir,huseyin.ozdemir925@hotmail.com,+905591160174,Gaziantep,1960,E,2021-01-13,473.05,Giyim,Aktif
+A0000832,Cem,Yılmaz,cem.yilmaz404@outlook.com,+905432059516,Ankara,1958,E,2018-12-08,1376.2,Ayakkabı,Aktif
+A0000833,Gizem,Kurt,gizem.kurt1068@icloud.com,+905593796048,Bursa,1982,K,2025-07-11,1553.33,Ayakkabı,Aktif
+A0000834,Merve,Kılıç,merve.kilic1021@outlook.com,+905332898462,Ankara,1991,K,2020-07-29,2867.43,Ev Tekstili,Aktif
+A0000835,Esra,Korkmaz,esra.korkmaz984@yandex.com,+905594852136,Ankara,1993,K,2022-02-19,1058.65,Aksesuar,Aktif
+A0000836,Aslı,Bulut,asli.bulut38@icloud.com,+905543176721,Bursa,1982,K,2025-10-30,340.68,Aksesuar,Pasif
+A0000837,Emine,Tekin,emine.tekin522@icloud.com,+905532163009,Ankara,2004,K,2022-01-21,1493.85,Ev Tekstili,Pasif
+A0000838,Hüseyin,Bulut,huseyin.bulut1406@yahoo.com,+905444799691,İzmir,2001,E,2019-03-16,905.15,Ev Tekstili,Pasif
+A0000839,Gizem,Kurt,gizem.kurt37@gmail.com,+905540578394,İstanbul,1973,K,2018-06-26,490.63,Aksesuar,Aktif
+A0000840,Melike,Kaya,melike.kaya440@hotmail.com,+905469136903,Eskişehir,1963,K,2020-11-12,562.4,Giyim,Aktif
+A0000841,Hüseyin,Doğan,huseyin.dogan1667@yahoo.com,+905453969624,İstanbul,1963,E,2023-11-04,636.2,Ayakkabı,Aktif
+A0000842,Onur,Aydın,onur.aydin383@icloud.com,+905451549522,Ankara,1967,E,2021-01-02,2429.36,Ev Tekstili,Aktif
+A0000843,Burcu,Polat,burcu.polat776@gmail.com,+905557091922,Gaziantep,1993,K,2025-08-19,1306.16,Ayakkabı,Aktif
+A0000844,Onur,Korkmaz,onur.korkmaz1131@yandex.com,+905434580747,Konya,2001,E,2021-02-12,635.64,Aksesuar,Aktif
+A0000845,İbrahim,Özkan,ibrahim.ozkan1427@hotmail.com,+905441537155,İzmir,2000,E,2019-11-22,1116.33,Aksesuar,Pasif
+A0000846,Melike,Öztürk,melike.ozturk668@hotmail.com,+905515481858,Mersin,1975,K,2024-02-27,1446.42,Ayakkabı,Aktif
+A0000847,Esra,Şimşek,esra.simsek1134@yahoo.com,+905426131380,İstanbul,1991,K,2019-08-21,4372.54,Aksesuar,Aktif
+A0000848,İbrahim,Güneş,ibrahim.gunes645@icloud.com,+905399378679,Ankara,1962,E,2021-11-17,341.52,Giyim,Aktif
+A0000849,Mustafa,Polat,mustafa.polat917@gmail.com,+905459551246,İstanbul,1955,E,2023-09-11,464.85,Giyim,Pasif
+A0000850,Oğuz,Kaya,oguz.kaya1075@gmail.com,+905420433426,İzmir,1970,E,2022-05-23,646.96,Aksesuar,Aktif
+A0000851,Fatma,Korkmaz,fatma.korkmaz628@outlook.com,+905066752637,Konya,1972,K,2019-08-20,566.71,Ev Tekstili,Aktif
+A0000852,Kaan,Türk,kaan.turk373@gmail.com,+905390159911,İzmir,1997,E,2022-02-23,5155.94,Ev Tekstili,Aktif
+A0000853,Burak,Yılmaz,burak.yilmaz599@gmail.com,+905330711335,Antalya,1982,E,2021-04-13,2241.14,Giyim,Aktif
+A0000854,Eren,Doğan,eren.dogan264@hotmail.com,+905521917303,İstanbul,1966,E,2020-02-14,2244.85,Ev Tekstili,Aktif
+A0000855,Berk,Türk,berk.turk1572@outlook.com,+905531396976,Gaziantep,1986,E,2024-04-21,3770.42,Ev Tekstili,Pasif
+A0000856,Melike,Eren,melike.eren388@yahoo.com,+905330866873,İstanbul,1995,K,2025-03-13,1074.26,Giyim,Aktif
+A0000857,Fatma,Yıldırım,fatma.yildirim289@gmail.com,+905306465137,Antalya,1955,K,2023-04-30,2078.24,Ayakkabı,Aktif
+A0000858,Merve,Kurt,merve.kurt1444@gmail.com,+905380085812,Ankara,2002,K,2021-10-31,2002.87,Ev Tekstili,Aktif
+A0000859,Kemal,Türk,kemal.turk165@yahoo.com,+905544346399,Eskişehir,1958,E,2024-08-17,1088.67,Aksesuar,Aktif
+A0000860,Oğuz,Erdoğan,oguz.erdogan1226@yahoo.com,+905328838625,Ankara,1959,E,2024-02-13,2199.57,Giyim,Aktif
+A0000861,Melike,Yılmaz,melike.yilmaz1693@yandex.com,+905411249006,Konya,2000,K,2025-02-03,692.24,Giyim,Pasif
+A0000862,Onur,Çetin,onur.cetin1509@hotmail.com,+905309085689,Ankara,1991,E,2021-08-05,620.87,Ev Tekstili,Aktif
+A0000863,Furkan,Eren,furkan.eren1505@outlook.com,+905430360424,Ankara,1979,E,2024-12-24,382.9,Giyim,Aktif
+A0000864,Oğuz,Korkmaz,oguz.korkmaz123@yahoo.com,+905075477447,İzmir,1973,E,2022-07-29,235.51,Ev Tekstili,Pasif
+A0000865,Zeynep,Eren,zeynep.eren1650@icloud.com,+905331002635,Gaziantep,1981,K,2022-10-23,2055.55,Aksesuar,Pasif
+A0000866,Dilara,Çelik,dilara.celik1247@yahoo.com,+905387974475,İstanbul,1998,K,2019-07-19,186.75,Ev Tekstili,Aktif
+A0000867,Sibel,Arslan,sibel.arslan1014@icloud.com,+905546395909,Samsun,1980,K,2018-06-11,990.7,Ev Tekstili,Pasif
+A0000868,Kaan,Erdoğan,kaan.erdogan982@yahoo.com,+905062134619,Ankara,1995,E,2021-07-18,2474.68,Aksesuar,Aktif
+A0000869,İrem,Özkan,irem.ozkan1125@hotmail.com,+905310068440,İstanbul,1993,K,2021-08-30,522.59,Aksesuar,Pasif
+A0000870,Zeynep,Eren,zeynep.eren1272@icloud.com,+905054941411,Antalya,1973,K,2020-05-05,14773.02,Aksesuar,Aktif
+A0000871,Oğuz,Şahin,oguz.sahin1135@yandex.com,+905352129794,İzmir,1984,E,2019-11-23,1316.45,Ev Tekstili,Aktif
+A0000872,Dilara,Çelik,dilara.celik419@outlook.com,+905536118094,Denizli,1963,K,2023-12-27,5795.23,Giyim,Aktif
+A0000873,Hasan,Türk,hasan.turk830@yandex.com,+905453279688,Ankara,1961,E,2023-06-14,4656.56,Ayakkabı,Aktif
+A0000874,Burak,Çelik,burak.celik774@outlook.com,+905309126163,İzmir,2002,E,2019-06-15,1919.66,Aksesuar,Pasif
+A0000875,Melike,Çelik,melike.celik434@icloud.com,+905381737760,Adana,2006,K,2018-07-30,917.18,Ev Tekstili,Aktif
+A0000876,Büşra,Özkan,busra.ozkan160@yandex.com,+905454685726,Ankara,1957,K,2019-04-15,317.43,Giyim,Pasif
+A0000877,Onur,Doğan,onur.dogan303@hotmail.com,+905058297173,Antalya,1977,E,2021-09-12,1187.17,Giyim,Pasif
+A0000878,Ebru,Bulut,ebru.bulut616@yandex.com,+905063030106,Eskişehir,1956,K,2019-06-23,612.55,Ev Tekstili,Aktif
+A0000879,Ali,Demir,ali.demir1191@outlook.com,+905019369482,Denizli,1991,E,2025-05-20,1729.21,Ev Tekstili,Aktif
+A0000880,Cem,Erdoğan,cem.erdogan638@icloud.com,+905329412026,Ankara,1989,E,2025-07-17,1367.07,Aksesuar,Aktif
+A0000881,İbrahim,Yıldırım,ibrahim.yildirim1674@yahoo.com,+905423802704,İzmir,1961,E,2025-10-02,1753.69,Giyim,Aktif
+A0000882,Kemal,Tekin,kemal.tekin1001@yahoo.com,+905364032084,İstanbul,2004,E,2024-02-24,1349.0,Giyim,Pasif
+A0000883,Murat,Yılmaz,murat.yilmaz607@gmail.com,+905067350172,Samsun,1968,E,2019-08-19,1293.07,Aksesuar,Aktif
+A0000884,Aslı,Kılıç,asli.kilic436@yandex.com,+905467586118,İstanbul,1996,K,2018-10-15,1172.94,Ayakkabı,Pasif
+A0000885,Kemal,Özkan,kemal.ozkan1055@yahoo.com,+905017519849,Adana,1967,E,2024-11-15,620.51,Giyim,Aktif
+A0000886,Tolga,Kılıç,tolga.kilic1627@gmail.com,+905517161369,Konya,1970,E,2018-02-19,6899.39,Giyim,Aktif
+A0000887,Furkan,Kılıç,furkan.kilic666@gmail.com,+905016302801,Eskişehir,2002,E,2023-08-05,2090.77,Ayakkabı,Pasif
+A0000888,Murat,Güneş,murat.gunes1517@yahoo.com,+905077057501,İstanbul,1995,E,2021-07-02,2015.27,Ev Tekstili,Aktif
+A0000889,Dilara,Tekin,dilara.tekin1404@gmail.com,+905438300726,Ankara,1967,K,2022-09-01,3871.41,Giyim,Aktif
+A0000890,Onur,Yıldız,onur.yildiz1480@icloud.com,+905320762586,Adana,1981,E,2018-05-21,558.09,Aksesuar,Aktif
+A0000891,Eren,Acar,eren.acar1288@icloud.com,+905050325722,Adana,1963,E,2020-10-16,432.79,Aksesuar,Aktif
+A0000892,Ebru,Kara,ebru.kara55@hotmail.com,+905526540333,Konya,1974,K,2019-09-05,6281.04,Ev Tekstili,Aktif
+A0000893,Cem,Türk,cem.turk484@yandex.com,+905060230981,İstanbul,2005,E,2021-01-28,3518.52,Ev Tekstili,Aktif
+A0000894,Ebru,Yılmaz,ebru.yilmaz1174@yandex.com,+905310484914,İstanbul,2001,K,2020-07-03,525.9,Ev Tekstili,Aktif
+A0000895,Büşra,Kurt,busra.kurt304@yandex.com,+905429507646,İstanbul,2006,K,2025-10-19,326.27,Ev Tekstili,Aktif
+A0000896,Seda,Yıldız,seda.yildiz1184@yandex.com,+905321119601,Ankara,1977,K,2023-07-29,2573.87,Aksesuar,Pasif
+A0000897,Barış,Aydın,baris.aydin843@yahoo.com,+905444867299,İstanbul,1987,E,2019-01-02,1467.66,Ev Tekstili,Aktif
+A0000898,Volkan,Kılıç,volkan.kilic802@icloud.com,+905319880098,İstanbul,1956,E,2020-03-19,1089.1,Ayakkabı,Pasif
+A0000899,Yusuf,Korkmaz,yusuf.korkmaz1675@outlook.com,+905383062467,Gaziantep,1967,E,2024-10-27,488.93,Ev Tekstili,Pasif
+A0000900,Tuğba,Şimşek,tugba.simsek684@outlook.com,+905384991188,Antalya,1997,K,2020-12-13,1294.71,Giyim,Aktif
+A0000901,Seda,Doğan,seda.dogan156@yahoo.com,+905557931151,Antalya,1960,K,2025-02-18,1009.8,Aksesuar,Pasif
+A0000902,Fatma,Şimşek,fatma.simsek1499@yahoo.com,+905516874191,Diyarbakır,1998,K,2025-10-28,2105.75,Ayakkabı,Aktif
+A0000903,Zeynep,Yıldız,zeynep.yildiz785@icloud.com,+905531928881,İstanbul,2004,K,2022-09-23,1966.18,Giyim,Aktif
+A0000904,Emine,Tekin,emine.tekin1671@outlook.com,+905413910440,İstanbul,1963,K,2018-05-02,1782.36,Ev Tekstili,Pasif
+A0000905,İrem,Aydın,irem.aydin47@outlook.com,+905328731240,Bursa,1987,K,2019-09-22,153.43,Giyim,Aktif
+A0000906,Cem,Şimşek,cem.simsek1549@yandex.com,+905311707836,İstanbul,2003,E,2018-08-11,1115.43,Ev Tekstili,Pasif
+A0000907,Esra,Özkan,esra.ozkan1461@yahoo.com,+905559352679,İstanbul,1978,K,2020-10-02,2848.05,Ayakkabı,Pasif
+A0000908,Hatice,Demir,hatice.demir775@yandex.com,+905439726172,İzmir,1961,K,2024-03-29,8502.81,Aksesuar,Aktif
+A0000909,Zeynep,Kara,zeynep.kara1420@icloud.com,+905591701961,İstanbul,1964,K,2018-12-06,342.2,Ev Tekstili,Aktif
+A0000910,Ebru,Kaya,ebru.kaya228@outlook.com,+905463747063,Eskişehir,1983,K,2020-10-06,751.76,Giyim,Aktif
+A0000911,Hatice,Yıldız,hatice.yildiz268@hotmail.com,+905393696474,Bursa,1995,K,2024-08-26,6429.21,Aksesuar,Aktif
+A0000912,Elif,Koç,elif.koc1311@yahoo.com,+905368997180,Eskişehir,1983,K,2021-03-14,1418.74,Ayakkabı,Aktif
+A0000913,Büşra,Yıldız,busra.yildiz1236@yahoo.com,+905463872971,Adana,1998,K,2025-12-17,2872.18,Ev Tekstili,Aktif
+A0000914,Büşra,Şahin,busra.sahin76@gmail.com,+905017675314,Gaziantep,1975,K,2023-02-13,1188.54,Aksesuar,Aktif
+A0000915,Merve,Kurt,merve.kurt1186@yahoo.com,+905362434674,Bursa,1958,K,2019-06-05,735.37,Ayakkabı,Aktif
+A0000916,Seda,Şimşek,seda.simsek1056@yahoo.com,+905433620816,Bursa,1991,K,2023-05-19,1045.68,Ev Tekstili,Pasif
+A0000917,Mehmet,Koç,mehmet.koc103@gmail.com,+905305035359,İzmir,1991,E,2023-03-16,2168.05,Ev Tekstili,Aktif
+A0000918,Yusuf,Koç,yusuf.koc562@gmail.com,+905446711766,İstanbul,1960,E,2024-09-17,309.09,Aksesuar,Aktif
+A0000919,Zeynep,Aydın,zeynep.aydin852@icloud.com,+905366547391,Denizli,1962,K,2024-06-23,528.07,Ayakkabı,Aktif
+A0000920,Yusuf,Aksoy,yusuf.aksoy481@gmail.com,+905068175492,İstanbul,1961,E,2024-08-16,5389.47,Aksesuar,Aktif
+A0000921,Furkan,Şimşek,furkan.simsek614@yandex.com,+905446006786,İzmir,1976,E,2025-11-04,728.28,Ayakkabı,Aktif
+A0000922,Pınar,Korkmaz,pinar.korkmaz432@hotmail.com,+905310541989,Denizli,1967,K,2024-05-08,2585.65,Ayakkabı,Aktif
+A0000923,Onur,Eren,onur.eren281@hotmail.com,+905397696283,Antalya,1970,E,2021-11-12,12285.21,Aksesuar,Aktif
+A0000924,Hatice,Yıldız,hatice.yildiz1433@yahoo.com,+905070317190,Ankara,1988,K,2018-10-09,1028.1,Ev Tekstili,Pasif
+A0000925,Can,Aydın,can.aydin864@yahoo.com,+905365117900,Bursa,1992,E,2019-11-10,3448.39,Ev Tekstili,Aktif
+A0000926,Volkan,Demir,volkan.demir1683@yandex.com,+905453988704,Adana,1962,E,2018-09-16,1935.48,Ayakkabı,Aktif
+A0000927,Enes,Öztürk,enes.ozturk420@gmail.com,+905065387473,Bursa,1961,E,2023-11-07,4104.71,Giyim,Pasif
+A0000928,Tolga,Kaya,tolga.kaya1400@yahoo.com,+905352755961,İstanbul,1986,E,2022-10-03,429.0,Giyim,Aktif
+A0000929,Esra,Yıldız,esra.yildiz126@hotmail.com,+905073488579,Antalya,1984,K,2025-06-17,7401.06,Ayakkabı,Aktif
+A0000930,Ebru,Tekin,ebru.tekin210@icloud.com,+905388999731,Kayseri,1965,K,2024-08-06,838.08,Aksesuar,Pasif
+A0000931,Furkan,Yılmaz,furkan.yilmaz148@outlook.com,+905550489662,İzmir,1959,E,2021-06-15,1531.07,Ev Tekstili,Aktif
+A0000932,Barış,Türk,baris.turk1508@icloud.com,+905597568270,Gaziantep,1982,E,2022-05-23,2196.14,Giyim,Pasif
+A0000933,Esra,Arslan,esra.arslan1281@outlook.com,+905318480178,Adana,1972,K,2022-10-14,3515.58,Giyim,Pasif
+A0000934,Elif,Şahin,elif.sahin1487@gmail.com,+905439852399,İstanbul,1959,K,2025-07-23,506.05,Ev Tekstili,Pasif
+A0000935,Kemal,Bulut,kemal.bulut1428@yahoo.com,+905449914142,İstanbul,2004,E,2023-10-08,240.33,Ayakkabı,Aktif
+A0000936,Pınar,Özkan,pinar.ozkan68@gmail.com,+905339250244,Antalya,1955,K,2021-08-25,491.35,Giyim,Aktif
+A0000937,Cem,Aksoy,cem.aksoy997@outlook.com,+905057547558,Trabzon,1974,E,2025-03-06,2489.71,Ayakkabı,Aktif
+A0000938,Elif,Kurt,elif.kurt1016@yandex.com,+905441991778,Konya,1963,K,2019-08-26,574.14,Aksesuar,Pasif
+A0000939,Burcu,Erdoğan,burcu.erdogan441@hotmail.com,+905053148776,Konya,1984,K,2019-05-25,1483.31,Giyim,Aktif
+A0000940,Derya,Türk,derya.turk355@gmail.com,+905324842334,Antalya,1967,K,2025-05-31,1548.72,Ev Tekstili,Aktif
+A0000941,Dilara,Özdemir,dilara.ozdemir791@yandex.com,+905539968607,Antalya,1994,K,2019-07-05,4460.0,Ayakkabı,Aktif
+A0000942,Eren,Korkmaz,eren.korkmaz536@outlook.com,+905467045172,Eskişehir,2003,E,2024-05-12,1261.46,Ayakkabı,Aktif
+A0000943,Pınar,Yılmaz,pinar.yilmaz825@gmail.com,+905061366959,Antalya,1969,K,2018-09-21,982.33,Ayakkabı,Pasif
+A0000944,Dilara,Koç,dilara.koc405@yahoo.com,+905461224312,İstanbul,2003,K,2019-11-26,1164.64,Ayakkabı,Pasif
+A0000945,Tolga,Demir,tolga.demir995@outlook.com,+905300248465,Trabzon,1960,E,2024-12-07,1626.27,Aksesuar,Aktif
+A0000946,Can,Erdoğan,can.erdogan964@icloud.com,+905066897857,Adana,1971,E,2022-05-08,1225.08,Ev Tekstili,Aktif
+A0000947,Yusuf,Yıldız,yusuf.yildiz447@icloud.com,+905070689996,İstanbul,1969,E,2022-11-15,653.02,Ayakkabı,Pasif
+A0000948,Selin,Şahin,selin.sahin605@icloud.com,+905453910091,İstanbul,1986,K,2024-01-01,1401.3,Giyim,Aktif
+A0000949,Kemal,Şahin,kemal.sahin456@outlook.com,+905464732846,İstanbul,1957,E,2018-08-28,1064.05,Giyim,Aktif
+A0000950,Büşra,Çetin,busra.cetin590@gmail.com,+905321914724,Ankara,1997,K,2025-10-30,2208.52,Ev Tekstili,Aktif
+A0000951,Elif,Arslan,elif.arslan898@yandex.com,+905339195345,Denizli,1955,K,2025-06-27,619.69,Giyim,Aktif
+A0000952,Büşra,Türk,busra.turk783@yahoo.com,+905467676195,Denizli,1997,K,2021-06-16,1568.19,Aksesuar,Aktif
+A0000953,Ahmet,Öztürk,ahmet.ozturk1227@icloud.com,+905319872856,İstanbul,2001,E,2021-06-05,2188.72,Ayakkabı,Aktif
+A0000954,Emine,Türk,emine.turk1101@hotmail.com,+905063113943,İstanbul,1985,K,2023-03-18,325.89,Giyim,Aktif
+A0000955,Ahmet,Kılıç,ahmet.kilic336@hotmail.com,+905381519312,Gaziantep,1978,E,2025-07-29,1064.5,Giyim,Aktif
+A0000956,Gizem,Güneş,gizem.gunes232@yahoo.com,+905446473039,Diyarbakır,1993,K,2025-09-06,2496.97,Aksesuar,Aktif
+A0000957,Fatma,Güneş,fatma.gunes453@yahoo.com,+905410234393,İstanbul,1990,K,2021-11-01,759.37,Ev Tekstili,Aktif
+A0000958,Nur,Kaya,nur.kaya885@yahoo.com,+905514678912,İstanbul,1958,K,2021-05-17,5971.48,Giyim,Pasif
+A0000959,Melike,Öztürk,melike.ozturk152@gmail.com,+905554664426,Mersin,1982,K,2023-07-28,1558.24,Giyim,Aktif
+A0000960,Esra,Türk,esra.turk1569@yahoo.com,+905512112459,İstanbul,1957,K,2024-05-23,2998.65,Giyim,Pasif
+A0000961,Hasan,Yıldırım,hasan.yildirim540@yandex.com,+905466843405,İstanbul,1978,E,2024-08-23,1990.0,Ev Tekstili,Aktif
+A0000962,Esra,Kara,esra.kara1619@yahoo.com,+905059320332,Antalya,1992,K,2019-05-17,213.16,Ev Tekstili,Aktif
+A0000963,Hüseyin,Özkan,huseyin.ozkan1066@outlook.com,+905055566994,Ankara,2001,E,2022-11-29,5679.57,Ev Tekstili,Aktif
+A0000964,Ayşe,Yıldız,ayse.yildiz1389@yandex.com,+905395257643,Ankara,1986,K,2022-12-06,1171.12,Ayakkabı,Pasif
+A0000965,Tuğba,Şahin,tugba.sahin1113@icloud.com,+905303751833,İstanbul,1971,K,2018-01-26,8325.57,Giyim,Aktif
+A0000966,Oğuz,Yıldırım,oguz.yildirim1119@yandex.com,+905060157380,İstanbul,2000,E,2020-02-23,2661.77,Ayakkabı,Aktif
+A0000967,Tuğba,Demir,tugba.demir674@hotmail.com,+905442890509,İzmir,1996,K,2019-11-26,3360.16,Giyim,Pasif
+A0000968,Tuğba,Acar,tugba.acar1259@yandex.com,+905446047289,Ankara,1989,K,2022-03-28,207.71,Ev Tekstili,Aktif
+A0000969,Hatice,Yıldırım,hatice.yildirim379@icloud.com,+905359150763,Eskişehir,1973,K,2019-07-06,1936.68,Giyim,Aktif
+A0000970,Berk,Özdemir,berk.ozdemir737@outlook.com,+905019626662,İstanbul,1988,E,2021-03-22,581.87,Giyim,Aktif
+A0000971,Barış,Aksoy,baris.aksoy748@gmail.com,+905064037101,Ankara,1955,E,2020-09-25,1894.77,Aksesuar,Aktif
+A0000972,Berk,Yılmaz,berk.yilmaz357@yandex.com,+905055926008,Mersin,1990,E,2025-09-26,988.12,Giyim,Aktif
+A0000973,İbrahim,Yıldız,ibrahim.yildiz574@outlook.com,+905442844951,Diyarbakır,1961,E,2019-12-27,1052.96,Aksesuar,Aktif
+A0000974,Dilara,Korkmaz,dilara.korkmaz689@yandex.com,+905551169369,Ankara,1995,K,2020-03-26,225.29,Ev Tekstili,Aktif
+A0000975,Kemal,Çetin,kemal.cetin525@icloud.com,+905389461881,İstanbul,1988,E,2019-04-11,4929.18,Aksesuar,Pasif
+A0000976,Burcu,Korkmaz,burcu.korkmaz1606@yahoo.com,+905447807699,Ankara,1956,K,2025-11-11,737.71,Ev Tekstili,Aktif
+A0000977,Hüseyin,Eren,huseyin.eren744@yahoo.com,+905390754008,İzmir,2002,E,2018-09-22,7643.6,Giyim,Aktif
+A0000978,Seda,Yılmaz,seda.yilmaz509@gmail.com,+905332933243,Antalya,1991,K,2024-11-18,579.14,Giyim,Aktif
+A0000979,Onur,Aslan,onur.aslan486@yahoo.com,+905058701576,Bursa,1972,E,2021-05-26,383.84,Ayakkabı,Aktif
+A0000980,Dilara,Acar,dilara.acar625@gmail.com,+905054578579,Antalya,2003,K,2018-06-24,769.48,Aksesuar,Aktif
+A0000981,Ayşe,Öztürk,ayse.ozturk80@yahoo.com,+905454914977,Adana,1993,K,2020-04-11,3130.49,Ayakkabı,Aktif
+A0000982,Mehmet,Türk,mehmet.turk889@gmail.com,+905528682757,Mersin,1985,E,2021-07-12,1089.37,Giyim,Pasif
+A0000983,Berk,Yıldız,berk.yildiz1333@gmail.com,+905019162330,Gaziantep,1969,E,2018-10-14,1430.86,Aksesuar,Pasif
+A0000984,Oğuz,Kara,oguz.kara926@yahoo.com,+905390834424,Ankara,1977,E,2025-08-26,2711.03,Ayakkabı,Aktif
+A0000985,Nur,Kılıç,nur.kilic1118@outlook.com,+905078022520,İstanbul,1974,K,2023-11-25,950.14,Ev Tekstili,Aktif
+A0000986,Berk,Kara,berk.kara125@outlook.com,+905070885673,Denizli,2006,E,2025-04-28,1379.05,Aksesuar,Pasif
+A0000987,Eren,Tekin,eren.tekin1244@hotmail.com,+905364363753,Ankara,1992,E,2023-04-03,1789.13,Ayakkabı,Pasif
+A0000988,Onur,Kaya,onur.kaya542@icloud.com,+905338365125,Mersin,1974,E,2019-03-02,1067.68,Ayakkabı,Aktif
+A0000989,Ceren,Kaya,ceren.kaya1011@yahoo.com,+905074094247,İstanbul,1976,K,2019-08-08,1847.39,Ayakkabı,Aktif
+A0000990,Mehmet,Aslan,mehmet.aslan1538@hotmail.com,+905540145257,İstanbul,1986,E,2024-12-17,1487.63,Aksesuar,Aktif
+A0000991,Mustafa,Çetin,mustafa.cetin1359@hotmail.com,+905449054608,İstanbul,1978,E,2021-02-28,1356.87,Aksesuar,Aktif
+A0000992,Tolga,Acar,tolga.acar900@hotmail.com,+905456691208,İstanbul,2005,E,2024-02-21,2225.7,Ev Tekstili,Aktif
+A0000993,Ayşe,Güneş,ayse.gunes589@yandex.com,+905453732083,İzmir,1993,K,2024-02-24,266.12,Ayakkabı,Aktif
+A0000994,Furkan,Yıldız,furkan.yildiz757@yahoo.com,+905430521695,İzmir,1972,E,2023-08-17,3492.88,Ev Tekstili,Aktif
+A0000995,Esra,Acar,esra.acar1519@icloud.com,+905442005206,İstanbul,1973,K,2019-08-20,736.84,Aksesuar,Aktif
+A0000996,Enes,Tekin,enes.tekin1378@gmail.com,+905524980620,İstanbul,1965,E,2019-06-25,317.36,Giyim,Aktif
+A0000997,Hatice,Şimşek,hatice.simsek787@yahoo.com,+905397174976,İzmir,2006,K,2019-05-27,10213.17,Aksesuar,Pasif
+A0000998,Gizem,Aydın,gizem.aydin678@icloud.com,+905305723706,Denizli,1965,K,2024-10-18,1031.37,Giyim,Aktif
+A0000999,Pınar,Aslan,pinar.aslan759@outlook.com,+905466819141,Adana,1971,K,2018-07-18,1194.39,Ev Tekstili,Pasif
+A0001000,Cem,Kara,cem.kara454@gmail.com,+905057455497,İzmir,1994,E,2023-03-08,2406.38,Aksesuar,Aktif
